@@ -1,0 +1,32 @@
+# id: nego
+# titre: Négociation et chiffres
+Sales rose by ten percent last quarter. | Les ventes ont augmenté de dix pour cent au dernier trimestre.
+Profits dropped sharply in March. | Les bénéfices ont fortement chuté en mars.
+The figures are in line with our forecast. | Les chiffres sont conformes à nos prévisions.
+We broke even after two years. | Nous avons atteint le seuil de rentabilité au bout de deux ans.
+We need to cut costs without hurting quality. | Nous devons réduire les coûts sans nuire à la qualité.
+What's your best price? | Quel est votre meilleur prix ?
+That's over our budget. | Cela dépasse notre budget.
+Is there any room for negotiation? | Y a-t-il une marge de négociation ?
+We could offer a discount on larger orders. | Nous pourrions proposer une remise sur les commandes plus importantes.
+Let's meet halfway. | Coupons la poire en deux.
+That's our final offer. | C'est notre dernière offre.
+I'll need to run it by my boss. | Je dois en parler à mon responsable.
+We have a deal. | Marché conclu.
+Let's put it in writing. | Mettons cela par écrit.
+The contract is due to expire in June. | Le contrat doit expirer en juin.
+We'd like to renew the agreement. | Nous aimerions renouveler l'accord.
+What are the payment terms? | Quelles sont les conditions de paiement ?
+The invoice is thirty days overdue. | La facture a trente jours de retard.
+We're facing strong competition. | Nous faisons face à une forte concurrence.
+Our market share has doubled. | Notre part de marché a doublé.
+It's a win-win situation. | C'est une situation gagnant-gagnant.
+What's the bottom line? | Quel est le résultat au final ?
+We can't afford to lose this client. | Nous ne pouvons pas nous permettre de perdre ce client.
+In the long run, it will pay off. | À long terme, ce sera payant.
+Let's weigh the pros and cons. | Pesons le pour et le contre.
+The risk outweighs the benefit. | Le risque l'emporte sur l'avantage.
+We're willing to compromise on the delivery date. | Nous sommes prêts à faire un compromis sur la date de livraison.
+Could you give me a rough estimate? | Pourriez-vous me donner une estimation approximative ?
+Prices are likely to go up next year. | Les prix vont probablement augmenter l'an prochain.
+I'll think it over and let you know. | Je vais y réfléchir et je vous tiens au courant.

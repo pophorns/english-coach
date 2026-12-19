@@ -1,0 +1,158 @@
+{
+ "schema": 1,
+ "id": "quot",
+ "niveau": "A2",
+ "titre": "Vie quotidienne",
+ "elements": [
+  {
+   "id": "quot-001",
+   "en": "What do you do for a living?",
+   "fr": "Que faites-vous dans la vie ?"
+  },
+  {
+   "id": "quot-002",
+   "en": "I work in finance.",
+   "fr": "Je travaille dans la finance."
+  },
+  {
+   "id": "quot-003",
+   "en": "How long have you been here?",
+   "fr": "Depuis combien de temps êtes-vous ici ?"
+  },
+  {
+   "id": "quot-004",
+   "en": "I've been here for three days.",
+   "fr": "Je suis ici depuis trois jours."
+  },
+  {
+   "id": "quot-005",
+   "en": "Is this your first time here?",
+   "fr": "C'est la première fois que vous venez ici ?"
+  },
+  {
+   "id": "quot-006",
+   "en": "What do you like to do in your free time?",
+   "fr": "Qu'aimez-vous faire pendant votre temps libre ?"
+  },
+  {
+   "id": "quot-007",
+   "en": "I enjoy hiking and cooking.",
+   "fr": "J'aime la randonnée et la cuisine."
+  },
+  {
+   "id": "quot-008",
+   "en": "Are you married?",
+   "fr": "Êtes-vous marié ?"
+  },
+  {
+   "id": "quot-009",
+   "en": "I have two children.",
+   "fr": "J'ai deux enfants."
+  },
+  {
+   "id": "quot-010",
+   "en": "It's really hot today, isn't it?",
+   "fr": "Il fait vraiment chaud aujourd'hui, n'est-ce pas ?"
+  },
+  {
+   "id": "quot-011",
+   "en": "It looks like it's going to rain.",
+   "fr": "On dirait qu'il va pleuvoir."
+  },
+  {
+   "id": "quot-012",
+   "en": "What are you doing this weekend?",
+   "fr": "Que faites-vous ce week-end ?"
+  },
+  {
+   "id": "quot-013",
+   "en": "Do you want to grab a coffee?",
+   "fr": "Voulez-vous prendre un café ?"
+  },
+  {
+   "id": "quot-014",
+   "en": "That sounds great.",
+   "fr": "Ça me paraît très bien."
+  },
+  {
+   "id": "quot-015",
+   "en": "I'd love to, but I can't.",
+   "fr": "J'aimerais beaucoup, mais je ne peux pas."
+  },
+  {
+   "id": "quot-016",
+   "en": "What time should we meet?",
+   "fr": "À quelle heure se retrouve-t-on ?"
+  },
+  {
+   "id": "quot-017",
+   "en": "Let's meet at seven in front of the hotel.",
+   "fr": "Retrouvons-nous à sept heures devant l'hôtel."
+  },
+  {
+   "id": "quot-018",
+   "en": "Sorry I'm late.",
+   "fr": "Désolé d'être en retard."
+  },
+  {
+   "id": "quot-019",
+   "en": "Don't worry about it.",
+   "fr": "Ne vous en faites pas."
+  },
+  {
+   "id": "quot-020",
+   "en": "I'm just looking, thanks.",
+   "fr": "Je regarde seulement, merci."
+  },
+  {
+   "id": "quot-021",
+   "en": "Do you have this in a larger size?",
+   "fr": "Avez-vous ceci dans une taille plus grande ?"
+  },
+  {
+   "id": "quot-022",
+   "en": "Can I try it on?",
+   "fr": "Puis-je l'essayer ?"
+  },
+  {
+   "id": "quot-023",
+   "en": "It's too expensive for me.",
+   "fr": "C'est trop cher pour moi."
+  },
+  {
+   "id": "quot-024",
+   "en": "I'll take it.",
+   "fr": "Je le prends."
+  },
+  {
+   "id": "quot-025",
+   "en": "I'm tired. I didn't sleep well.",
+   "fr": "Je suis fatigué. J'ai mal dormi."
+  },
+  {
+   "id": "quot-026",
+   "en": "I'm hungry. Let's get something to eat.",
+   "fr": "J'ai faim. Allons manger quelque chose."
+  },
+  {
+   "id": "quot-027",
+   "en": "What's the matter?",
+   "fr": "Qu'est-ce qui ne va pas ?"
+  },
+  {
+   "id": "quot-028",
+   "en": "I'm not sure yet.",
+   "fr": "Je ne suis pas encore sûr."
+  },
+  {
+   "id": "quot-029",
+   "en": "It depends on the weather.",
+   "fr": "Ça dépend du temps qu'il fera."
+  },
+  {
+   "id": "quot-030",
+   "en": "Take care!",
+   "fr": "Prenez soin de vous !"
+  }
+ ]
+}

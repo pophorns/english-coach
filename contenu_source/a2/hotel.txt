@@ -1,0 +1,32 @@
+# id: hotel
+# titre: Hôtel
+I have a reservation under the name Martin. | J'ai une réservation au nom de Martin.
+I'd like to check in, please. | Je voudrais m'enregistrer, s'il vous plaît.
+What time is check-out? | À quelle heure faut-il libérer la chambre ?
+Is breakfast included? | Le petit-déjeuner est-il inclus ?
+What time is breakfast served? | À quelle heure est servi le petit-déjeuner ?
+Do you have a room available for tonight? | Avez-vous une chambre libre pour ce soir ?
+I'd like a room with a king-size bed. | Je voudrais une chambre avec un très grand lit.
+How much is the room per night? | Combien coûte la chambre par nuit ?
+Can I pay by credit card? | Puis-je payer par carte bancaire ?
+What's the Wi-Fi password? | Quel est le mot de passe du Wi-Fi ?
+The air conditioning doesn't work. | La climatisation ne fonctionne pas.
+There's no hot water in my room. | Il n'y a pas d'eau chaude dans ma chambre.
+Could I have an extra towel? | Pourrais-je avoir une serviette supplémentaire ?
+Could you call a taxi for me? | Pourriez-vous m'appeler un taxi ?
+Can I leave my luggage here until this afternoon? | Puis-je laisser mes bagages ici jusqu'à cet après-midi ?
+My room is too noisy. Can I change rooms? | Ma chambre est trop bruyante. Puis-je changer de chambre ?
+I lost my room key. | J'ai perdu la clé de ma chambre.
+Is there a gym in the hotel? | Y a-t-il une salle de sport dans l'hôtel ?
+Which floor is my room on? | À quel étage se trouve ma chambre ?
+The elevator is on your left. | L'ascenseur est sur votre gauche.
+I'd like to stay one more night. | Je voudrais rester une nuit de plus.
+Could I get a wake-up call at six? | Pourrais-je être réveillé à six heures ?
+Is there a parking lot nearby? | Y a-t-il un parking à proximité ?
+Can you recommend a good restaurant around here? | Pouvez-vous me recommander un bon restaurant dans le coin ?
+I'd like to check out, please. | Je voudrais régler ma note, s'il vous plaît.
+Could I have the receipt? | Pourrais-je avoir le reçu ?
+There's a mistake on my bill. | Il y a une erreur sur ma facture.
+I didn't have anything from the minibar. | Je n'ai rien pris dans le minibar.
+Is the front desk open all night? | La réception est-elle ouverte toute la nuit ?
+We really enjoyed our stay. | Nous avons beaucoup apprécié notre séjour.

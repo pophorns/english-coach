@@ -1,0 +1,158 @@
+{
+ "schema": 1,
+ "id": "trans",
+ "niveau": "A2",
+ "titre": "Transports et directions",
+ "elements": [
+  {
+   "id": "trans-001",
+   "en": "How do I get downtown?",
+   "fr": "Comment aller au centre-ville ?"
+  },
+  {
+   "id": "trans-002",
+   "en": "Is it far from here?",
+   "fr": "Est-ce loin d'ici ?"
+  },
+  {
+   "id": "trans-003",
+   "en": "It's a ten-minute walk.",
+   "fr": "C'est à dix minutes à pied."
+  },
+  {
+   "id": "trans-004",
+   "en": "Go straight and turn left at the light.",
+   "fr": "Allez tout droit et tournez à gauche au feu."
+  },
+  {
+   "id": "trans-005",
+   "en": "It's on the corner, next to the bank.",
+   "fr": "C'est au coin, à côté de la banque."
+  },
+  {
+   "id": "trans-006",
+   "en": "You can't miss it.",
+   "fr": "Vous ne pouvez pas le manquer."
+  },
+  {
+   "id": "trans-007",
+   "en": "I'm lost. Can you show me on the map?",
+   "fr": "Je suis perdu. Pouvez-vous me montrer sur la carte ?"
+  },
+  {
+   "id": "trans-008",
+   "en": "Where is the nearest subway station?",
+   "fr": "Où est la station de métro la plus proche ?"
+  },
+  {
+   "id": "trans-009",
+   "en": "Which line goes to the airport?",
+   "fr": "Quelle ligne va à l'aéroport ?"
+  },
+  {
+   "id": "trans-010",
+   "en": "Do I need to change trains?",
+   "fr": "Dois-je changer de train ?"
+  },
+  {
+   "id": "trans-011",
+   "en": "Where can I buy a ticket?",
+   "fr": "Où puis-je acheter un billet ?"
+  },
+  {
+   "id": "trans-012",
+   "en": "What time does the next train leave?",
+   "fr": "À quelle heure part le prochain train ?"
+  },
+  {
+   "id": "trans-013",
+   "en": "Which platform does it leave from?",
+   "fr": "De quel quai part-il ?"
+  },
+  {
+   "id": "trans-014",
+   "en": "Does this bus stop near the museum?",
+   "fr": "Ce bus s'arrête-t-il près du musée ?"
+  },
+  {
+   "id": "trans-015",
+   "en": "Could you tell me when to get off?",
+   "fr": "Pourriez-vous me dire quand descendre ?"
+  },
+  {
+   "id": "trans-016",
+   "en": "I'd like to rent a car for three days.",
+   "fr": "Je voudrais louer une voiture pour trois jours."
+  },
+  {
+   "id": "trans-017",
+   "en": "Is insurance included?",
+   "fr": "L'assurance est-elle incluse ?"
+  },
+  {
+   "id": "trans-018",
+   "en": "Where is the nearest gas station?",
+   "fr": "Où est la station-service la plus proche ?"
+  },
+  {
+   "id": "trans-019",
+   "en": "The car broke down.",
+   "fr": "La voiture est tombée en panne."
+  },
+  {
+   "id": "trans-020",
+   "en": "I have a flat tire.",
+   "fr": "J'ai un pneu crevé."
+  },
+  {
+   "id": "trans-021",
+   "en": "Can you take me to this address?",
+   "fr": "Pouvez-vous m'emmener à cette adresse ?"
+  },
+  {
+   "id": "trans-022",
+   "en": "How much is the fare to the airport?",
+   "fr": "Combien coûte la course jusqu'à l'aéroport ?"
+  },
+  {
+   "id": "trans-023",
+   "en": "Please stop here.",
+   "fr": "Arrêtez-vous ici, s'il vous plaît."
+  },
+  {
+   "id": "trans-024",
+   "en": "I'm in a hurry.",
+   "fr": "Je suis pressé."
+  },
+  {
+   "id": "trans-025",
+   "en": "There's a lot of traffic this morning.",
+   "fr": "Il y a beaucoup de circulation ce matin."
+  },
+  {
+   "id": "trans-026",
+   "en": "Is this seat free?",
+   "fr": "Cette place est-elle libre ?"
+  },
+  {
+   "id": "trans-027",
+   "en": "I missed my train.",
+   "fr": "J'ai raté mon train."
+  },
+  {
+   "id": "trans-028",
+   "en": "The train is running twenty minutes late.",
+   "fr": "Le train a vingt minutes de retard."
+  },
+  {
+   "id": "trans-029",
+   "en": "Where can I park?",
+   "fr": "Où puis-je me garer ?"
+  },
+  {
+   "id": "trans-030",
+   "en": "How long does it take to get there?",
+   "fr": "Combien de temps faut-il pour y aller ?"
+  }
+ ]
+}

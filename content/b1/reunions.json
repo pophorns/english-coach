@@ -1,0 +1,158 @@
+{
+ "schema": 1,
+ "id": "reun",
+ "niveau": "B1",
+ "titre": "Réunions de travail",
+ "elements": [
+  {
+   "id": "reun-001",
+   "en": "Let's get started.",
+   "fr": "Commençons."
+  },
+  {
+   "id": "reun-002",
+   "en": "Thanks for joining on such short notice.",
+   "fr": "Merci de vous être joints à nous dans un délai si court."
+  },
+  {
+   "id": "reun-003",
+   "en": "Can everyone hear me?",
+   "fr": "Est-ce que tout le monde m'entend ?"
+  },
+  {
+   "id": "reun-004",
+   "en": "You're on mute.",
+   "fr": "Votre micro est coupé."
+  },
+  {
+   "id": "reun-005",
+   "en": "Let me share my screen.",
+   "fr": "Je vais partager mon écran."
+  },
+  {
+   "id": "reun-006",
+   "en": "The purpose of this meeting is to review the budget.",
+   "fr": "Le but de cette réunion est de passer le budget en revue."
+  },
+  {
+   "id": "reun-007",
+   "en": "Let's go over the agenda.",
+   "fr": "Passons en revue l'ordre du jour."
+  },
+  {
+   "id": "reun-008",
+   "en": "Could you walk us through the figures?",
+   "fr": "Pourriez-vous nous présenter les chiffres en détail ?"
+  },
+  {
+   "id": "reun-009",
+   "en": "I'd like to add something.",
+   "fr": "J'aimerais ajouter quelque chose."
+  },
+  {
+   "id": "reun-010",
+   "en": "Sorry to interrupt, but I have a question.",
+   "fr": "Désolé de vous interrompre, mais j'ai une question."
+  },
+  {
+   "id": "reun-011",
+   "en": "Could you elaborate on that?",
+   "fr": "Pourriez-vous développer ce point ?"
+  },
+  {
+   "id": "reun-012",
+   "en": "I see your point, but I disagree.",
+   "fr": "Je comprends votre point de vue, mais je ne suis pas d'accord."
+  },
+  {
+   "id": "reun-013",
+   "en": "That makes sense.",
+   "fr": "C'est logique."
+  },
+  {
+   "id": "reun-014",
+   "en": "We're running out of time.",
+   "fr": "Nous allons manquer de temps."
+  },
+  {
+   "id": "reun-015",
+   "en": "Let's move on to the next item.",
+   "fr": "Passons au point suivant."
+  },
+  {
+   "id": "reun-016",
+   "en": "Let's come back to that later.",
+   "fr": "Revenons-y plus tard."
+  },
+  {
+   "id": "reun-017",
+   "en": "Who's going to take care of this?",
+   "fr": "Qui va s'en occuper ?"
+  },
+  {
+   "id": "reun-018",
+   "en": "I'll look into it and get back to you.",
+   "fr": "Je vais me renseigner et je reviens vers vous."
+  },
+  {
+   "id": "reun-019",
+   "en": "What's the deadline?",
+   "fr": "Quelle est l'échéance ?"
+  },
+  {
+   "id": "reun-020",
+   "en": "We need to meet the deadline.",
+   "fr": "Nous devons respecter l'échéance."
+  },
+  {
+   "id": "reun-021",
+   "en": "We're behind schedule.",
+   "fr": "Nous sommes en retard sur le planning."
+  },
+  {
+   "id": "reun-022",
+   "en": "We're on track.",
+   "fr": "Nous sommes dans les temps."
+  },
+  {
+   "id": "reun-023",
+   "en": "Let's schedule a follow-up meeting.",
+   "fr": "Planifions une réunion de suivi."
+  },
+  {
+   "id": "reun-024",
+   "en": "Does Thursday work for you?",
+   "fr": "Jeudi vous convient-il ?"
+  },
+  {
+   "id": "reun-025",
+   "en": "I have another meeting at three.",
+   "fr": "J'ai une autre réunion à quinze heures."
+  },
+  {
+   "id": "reun-026",
+   "en": "To sum up, we agreed on three points.",
+   "fr": "Pour résumer, nous nous sommes mis d'accord sur trois points."
+  },
+  {
+   "id": "reun-027",
+   "en": "I'll send out the minutes this afternoon.",
+   "fr": "J'enverrai le compte rendu cet après-midi."
+  },
+  {
+   "id": "reun-028",
+   "en": "Are we all on the same page?",
+   "fr": "Sommes-nous tous sur la même longueur d'onde ?"
+  },
+  {
+   "id": "reun-029",
+   "en": "Is there anything else we need to discuss?",
+   "fr": "Y a-t-il autre chose dont nous devons discuter ?"
+  },
+  {
+   "id": "reun-030",
+   "en": "Thanks, everyone. That was very productive.",
+   "fr": "Merci à tous. C'était très productif."
+  }
+ ]
+}

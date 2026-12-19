@@ -1,0 +1,158 @@
+{
+ "schema": 1,
+ "id": "sante",
+ "niveau": "B1",
+ "titre": "Santé et urgences",
+ "elements": [
+  {
+   "id": "sante-001",
+   "en": "I don't feel well.",
+   "fr": "Je ne me sens pas bien."
+  },
+  {
+   "id": "sante-002",
+   "en": "I need to see a doctor.",
+   "fr": "J'ai besoin de voir un médecin."
+  },
+  {
+   "id": "sante-003",
+   "en": "Where is the nearest pharmacy?",
+   "fr": "Où est la pharmacie la plus proche ?"
+  },
+  {
+   "id": "sante-004",
+   "en": "I have a headache.",
+   "fr": "J'ai mal à la tête."
+  },
+  {
+   "id": "sante-005",
+   "en": "I have a sore throat and a fever.",
+   "fr": "J'ai mal à la gorge et de la fièvre."
+  },
+  {
+   "id": "sante-006",
+   "en": "My stomach hurts.",
+   "fr": "J'ai mal au ventre."
+  },
+  {
+   "id": "sante-007",
+   "en": "I feel dizzy.",
+   "fr": "J'ai la tête qui tourne."
+  },
+  {
+   "id": "sante-008",
+   "en": "I've been coughing for three days.",
+   "fr": "Je tousse depuis trois jours."
+  },
+  {
+   "id": "sante-009",
+   "en": "I'm allergic to penicillin.",
+   "fr": "Je suis allergique à la pénicilline."
+  },
+  {
+   "id": "sante-010",
+   "en": "I take this medication every day.",
+   "fr": "Je prends ce médicament tous les jours."
+  },
+  {
+   "id": "sante-011",
+   "en": "Do I need a prescription?",
+   "fr": "Ai-je besoin d'une ordonnance ?"
+  },
+  {
+   "id": "sante-012",
+   "en": "How often should I take it?",
+   "fr": "À quelle fréquence dois-je le prendre ?"
+  },
+  {
+   "id": "sante-013",
+   "en": "Take one pill twice a day.",
+   "fr": "Prenez un comprimé deux fois par jour."
+  },
+  {
+   "id": "sante-014",
+   "en": "I twisted my ankle.",
+   "fr": "Je me suis tordu la cheville."
+  },
+  {
+   "id": "sante-015",
+   "en": "I cut my finger.",
+   "fr": "Je me suis coupé le doigt."
+  },
+  {
+   "id": "sante-016",
+   "en": "Call an ambulance!",
+   "fr": "Appelez une ambulance !"
+  },
+  {
+   "id": "sante-017",
+   "en": "It's an emergency.",
+   "fr": "C'est une urgence."
+  },
+  {
+   "id": "sante-018",
+   "en": "There's been an accident.",
+   "fr": "Il y a eu un accident."
+  },
+  {
+   "id": "sante-019",
+   "en": "Someone stole my wallet.",
+   "fr": "Quelqu'un m'a volé mon portefeuille."
+  },
+  {
+   "id": "sante-020",
+   "en": "I lost my passport.",
+   "fr": "J'ai perdu mon passeport."
+  },
+  {
+   "id": "sante-021",
+   "en": "I need to report a theft.",
+   "fr": "Je dois déclarer un vol."
+  },
+  {
+   "id": "sante-022",
+   "en": "Where is the police station?",
+   "fr": "Où est le commissariat ?"
+  },
+  {
+   "id": "sante-023",
+   "en": "I need to contact my embassy.",
+   "fr": "Je dois contacter mon ambassade."
+  },
+  {
+   "id": "sante-024",
+   "en": "Do you have travel insurance?",
+   "fr": "Avez-vous une assurance voyage ?"
+  },
+  {
+   "id": "sante-025",
+   "en": "Does it hurt when I press here?",
+   "fr": "Est-ce que ça fait mal quand j'appuie ici ?"
+  },
+  {
+   "id": "sante-026",
+   "en": "You need to get some rest.",
+   "fr": "Vous devez vous reposer."
+  },
+  {
+   "id": "sante-027",
+   "en": "I'm feeling much better today.",
+   "fr": "Je me sens beaucoup mieux aujourd'hui."
+  },
+  {
+   "id": "sante-028",
+   "en": "Is it serious?",
+   "fr": "Est-ce grave ?"
+  },
+  {
+   "id": "sante-029",
+   "en": "I'd like to make an appointment.",
+   "fr": "Je voudrais prendre rendez-vous."
+  },
+  {
+   "id": "sante-030",
+   "en": "Help!",
+   "fr": "Au secours !"
+  }
+ ]
+}

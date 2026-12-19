@@ -3,6 +3,7 @@
 import { afficherBanc } from './banc.js';
 import { afficherAccueil } from './accueil.js';
 import { afficherSeance } from './seance.js';
+import { afficherTestNiveau } from './niveau.js';
 import { arreter } from './voix.js';
 
 const vue = document.getElementById('vue');
@@ -13,6 +14,7 @@ const ecrans = {
   '/': afficherAccueil,
   '/seance': afficherSeance,
   '/seance-plus': (el) => afficherSeance(el, { supplement: 5 }),
+  '/test': afficherTestNiveau,
   '/banc': afficherBanc,
 };
 

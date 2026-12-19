@@ -1,0 +1,32 @@
+# id: quot
+# titre: Vie quotidienne
+What do you do for a living? | Que faites-vous dans la vie ?
+I work in finance. | Je travaille dans la finance.
+How long have you been here? | Depuis combien de temps êtes-vous ici ?
+I've been here for three days. | Je suis ici depuis trois jours.
+Is this your first time here? | C'est la première fois que vous venez ici ?
+What do you like to do in your free time? | Qu'aimez-vous faire pendant votre temps libre ?
+I enjoy hiking and cooking. | J'aime la randonnée et la cuisine.
+Are you married? | Êtes-vous marié ?
+I have two children. | J'ai deux enfants.
+It's really hot today, isn't it? | Il fait vraiment chaud aujourd'hui, n'est-ce pas ?
+It looks like it's going to rain. | On dirait qu'il va pleuvoir.
+What are you doing this weekend? | Que faites-vous ce week-end ?
+Do you want to grab a coffee? | Voulez-vous prendre un café ?
+That sounds great. | Ça me paraît très bien.
+I'd love to, but I can't. | J'aimerais beaucoup, mais je ne peux pas.
+What time should we meet? | À quelle heure se retrouve-t-on ?
+Let's meet at seven in front of the hotel. | Retrouvons-nous à sept heures devant l'hôtel.
+Sorry I'm late. | Désolé d'être en retard.
+Don't worry about it. | Ne vous en faites pas.
+I'm just looking, thanks. | Je regarde seulement, merci.
+Do you have this in a larger size? | Avez-vous ceci dans une taille plus grande ?
+Can I try it on? | Puis-je l'essayer ?
+It's too expensive for me. | C'est trop cher pour moi.
+I'll take it. | Je le prends.
+I'm tired. I didn't sleep well. | Je suis fatigué. J'ai mal dormi.
+I'm hungry. Let's get something to eat. | J'ai faim. Allons manger quelque chose.
+What's the matter? | Qu'est-ce qui ne va pas ?
+I'm not sure yet. | Je ne suis pas encore sûr.
+It depends on the weather. | Ça dépend du temps qu'il fera.
+Take care! | Prenez soin de vous !

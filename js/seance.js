@@ -4,6 +4,7 @@ import { tout, poser, lire, ecrire } from './db.js';
 import { chargerContenu } from './contenu.js';
 import { composerSeance, creerCartes, noter, debutDuJour, JOUR } from './planif.js';
 import { dire, arreter } from './voix.js';
+import { elementsAApprendre, ecarter } from './parcours.js';
 
 const NOTES = [
   { note: 1, texte: 'À revoir', classe: 'n1' },
@@ -56,9 +57,10 @@ export async function afficherSeance(vue, { supplement = 0 } = {}) {
   const contenu = await chargerContenu();
   const cartes = await tout('cartes');
   const dejaFaits = supplement ? 0 : await nouveauxDuJour();
+  const proposables = await elementsAApprendre(contenu);
   const { revues, nouveaux } = composerSeance({
     cartes,
-    elements: contenu.elements,
+    elements: proposables,
     maintenant: Date.now(),
     nouveauxParJour: supplement || undefined,
     nouveauxDejaFaits: dejaFaits,
@@ -69,7 +71,11 @@ export async function afficherSeance(vue, { supplement = 0 } = {}) {
     ...revues.map((c) => ({ genre: 'carte', carte: c })),
     ...nouveaux.map((e) => ({ genre: 'decouverte', element: e })),
   ];
-  const stats = { reponses: 0, reussies: 0, decouvertes: 0, debut: Date.now() };
+  // Réserve : nouveautés suivantes, pour remplacer celles marquées « Je connais déjà ».
+  const dejaConnus = new Set(cartes.map((c) => c.element));
+  const prevus = new Set(nouveaux.map((e) => e.id));
+  const reserve = proposables.filter((e) => !dejaConnus.has(e.id) && !prevus.has(e.id));
+  const stats = { reponses: 0, reussies: 0, decouvertes: 0, ecartes: 0, debut: Date.now() };
   let faits = 0;
 
   const audioDe = (e, exemple) => ({ fichier: exemple ? e.audio_ex || null : e.audio || null });
@@ -88,7 +94,9 @@ export async function afficherSeance(vue, { supplement = 0 } = {}) {
     return haut;
   }
 
+  // Renvoie le bloc d'exemple, ou rien si l'élément n'a pas d'exemple (phrase complète).
   function blocExemple(e) {
+    if (!e.ex_en) return '';
     const bloc = el('div', 'exemple');
     bloc.append(el('div', 'ex-en', e.ex_en), el('div', 'ex-fr', e.ex_fr));
     bloc.append(bouton('Écouter l\'exemple', 'petit', () => ecouter(e, { exemple: true })));
@@ -115,7 +123,7 @@ export async function afficherSeance(vue, { supplement = 0 } = {}) {
   // --- Découverte d'un nouvel élément ---
   function afficherDecouverte(e) {
     const c = el('section', 'carte fiche');
-    c.append(el('div', 'etiquette', 'Nouveau'), el('div', 'anglais', e.en), el('div', 'francais', e.fr), boutonsEcoute(e), blocExemple(e));
+    c.append(el('div', 'etiquette', `Nouveau · ${e.niveau}`), el('div', 'anglais', e.en), el('div', 'francais', e.fr), boutonsEcoute(e), blocExemple(e));
     c.append(
       bouton('Continuer', 'principal large', async () => {
         const [ecoute, prod] = creerCartes(e, Date.now());
@@ -125,6 +133,16 @@ export async function afficherSeance(vue, { supplement = 0 } = {}) {
         faits++;
         // La carte d'écoute revient un peu plus loin dans la même séance.
         file.splice(Math.min(3, file.length), 0, { genre: 'carte', carte: ecoute });
+        suivant();
+      })
+    );
+    c.append(
+      bouton('Je connais déjà', 'large', async () => {
+        // Écarté pour de bon : jamais proposé, remplacé par la nouveauté suivante.
+        await ecarter(e.id);
+        stats.ecartes++;
+        const suivante = reserve.shift();
+        if (suivante) file.push({ genre: 'decouverte', element: suivante });
         suivant();
       })
     );
@@ -194,7 +212,7 @@ export async function afficherSeance(vue, { supplement = 0 } = {}) {
   async function afficherFin() {
     const minutes = Math.max(1, Math.round((Date.now() - stats.debut) / 60000));
     const c = el('section', 'carte fiche');
-    if (!stats.reponses && !stats.decouvertes) {
+    if (!stats.reponses && !stats.decouvertes && !stats.ecartes) {
       c.append(el('h1', '', 'Rien à réviser pour l\'instant'), el('p', 'aide', 'Toutes vos révisions du jour sont faites. Revenez demain.'));
     } else {
       const taux = stats.reponses ? Math.round((stats.reussies / stats.reponses) * 100) : 100;
@@ -203,7 +221,7 @@ export async function afficherSeance(vue, { supplement = 0 } = {}) {
       c.append(el('h1', '', 'Séance terminée'));
       const liste = el('ul', 'bilan');
       liste.append(
-        el('li', '', `${stats.decouvertes} nouveauté${stats.decouvertes > 1 ? 's' : ''}`),
+        el('li', '', `${stats.decouvertes} nouveauté${stats.decouvertes > 1 ? 's' : ''}` + (stats.ecartes ? `, ${stats.ecartes} déjà connue${stats.ecartes > 1 ? 's' : ''}` : '')),
         el('li', '', `${stats.reponses} réponse${stats.reponses > 1 ? 's' : ''}, ${taux} % réussies`),
         el('li', '', `${minutes} minute${minutes > 1 ? 's' : ''}`),
         el('li', '', `Demain : ${demain} carte${demain > 1 ? 's' : ''} à réviser`)

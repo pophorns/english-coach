@@ -1,0 +1,158 @@
+{
+ "schema": 1,
+ "id": "expr",
+ "niveau": "B2",
+ "titre": "Expressions de tous les jours",
+ "elements": [
+  {
+   "id": "expr-001",
+   "en": "I ran into an old friend yesterday.",
+   "fr": "J'ai croisé un vieil ami hier."
+  },
+  {
+   "id": "expr-002",
+   "en": "I can't figure out how this works.",
+   "fr": "Je n'arrive pas à comprendre comment ça marche."
+  },
+  {
+   "id": "expr-003",
+   "en": "We ran out of time.",
+   "fr": "Nous avons manqué de temps."
+  },
+  {
+   "id": "expr-004",
+   "en": "Something came up, so I can't make it.",
+   "fr": "J'ai eu un imprévu, je ne peux donc pas venir."
+  },
+  {
+   "id": "expr-005",
+   "en": "Let's call it a day.",
+   "fr": "Arrêtons-nous là pour aujourd'hui."
+  },
+  {
+   "id": "expr-006",
+   "en": "I'll keep that in mind.",
+   "fr": "Je garderai cela à l'esprit."
+  },
+  {
+   "id": "expr-007",
+   "en": "It turned out to be a mistake.",
+   "fr": "Il s'est avéré que c'était une erreur."
+  },
+  {
+   "id": "expr-008",
+   "en": "I'm getting used to the time difference.",
+   "fr": "Je m'habitue au décalage horaire."
+  },
+  {
+   "id": "expr-009",
+   "en": "We get along very well.",
+   "fr": "Nous nous entendons très bien."
+  },
+  {
+   "id": "expr-010",
+   "en": "He showed up an hour late.",
+   "fr": "Il est arrivé avec une heure de retard."
+  },
+  {
+   "id": "expr-011",
+   "en": "I can't put up with this noise anymore.",
+   "fr": "Je ne supporte plus ce bruit."
+  },
+  {
+   "id": "expr-012",
+   "en": "They called off the meeting.",
+   "fr": "Ils ont annulé la réunion."
+  },
+  {
+   "id": "expr-013",
+   "en": "We had to put off the trip.",
+   "fr": "Nous avons dû reporter le voyage."
+  },
+  {
+   "id": "expr-014",
+   "en": "I'm trying to cut down on sugar.",
+   "fr": "J'essaie de réduire le sucre."
+  },
+  {
+   "id": "expr-015",
+   "en": "She came up with a great idea.",
+   "fr": "Elle a trouvé une excellente idée."
+  },
+  {
+   "id": "expr-016",
+   "en": "Could you fill me in on what happened?",
+   "fr": "Pourriez-vous me mettre au courant de ce qui s'est passé ?"
+  },
+  {
+   "id": "expr-017",
+   "en": "I'll take care of it right away.",
+   "fr": "Je m'en occupe tout de suite."
+  },
+  {
+   "id": "expr-018",
+   "en": "It's not a big deal.",
+   "fr": "Ce n'est pas grave."
+  },
+  {
+   "id": "expr-019",
+   "en": "Better safe than sorry.",
+   "fr": "Mieux vaut prévenir que guérir."
+  },
+  {
+   "id": "expr-020",
+   "en": "So far, so good.",
+   "fr": "Jusqu'ici, tout va bien."
+  },
+  {
+   "id": "expr-021",
+   "en": "I'm running late.",
+   "fr": "Je suis en retard."
+  },
+  {
+   "id": "expr-022",
+   "en": "Let's play it by ear.",
+   "fr": "On verra sur le moment."
+  },
+  {
+   "id": "expr-023",
+   "en": "That rings a bell.",
+   "fr": "Ça me dit quelque chose."
+  },
+  {
+   "id": "expr-024",
+   "en": "I'm fed up with waiting.",
+   "fr": "J'en ai assez d'attendre."
+  },
+  {
+   "id": "expr-025",
+   "en": "It's on the tip of my tongue.",
+   "fr": "Je l'ai sur le bout de la langue."
+  },
+  {
+   "id": "expr-026",
+   "en": "You can count on me.",
+   "fr": "Vous pouvez compter sur moi."
+  },
+  {
+   "id": "expr-027",
+   "en": "I'd better get going.",
+   "fr": "Je ferais mieux d'y aller."
+  },
+  {
+   "id": "expr-028",
+   "en": "It slipped my mind.",
+   "fr": "Ça m'est sorti de la tête."
+  },
+  {
+   "id": "expr-029",
+   "en": "Hang in there!",
+   "fr": "Tenez bon !"
+  },
+  {
+   "id": "expr-030",
+   "en": "Long time no see!",
+   "fr": "Ça fait longtemps !"
+  }
+ ]
+}

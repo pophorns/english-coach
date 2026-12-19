@@ -1,0 +1,158 @@
+{
+ "schema": 1,
+ "id": "hotel",
+ "niveau": "A2",
+ "titre": "Hôtel",
+ "elements": [
+  {
+   "id": "hotel-001",
+   "en": "I have a reservation under the name Martin.",
+   "fr": "J'ai une réservation au nom de Martin."
+  },
+  {
+   "id": "hotel-002",
+   "en": "I'd like to check in, please.",
+   "fr": "Je voudrais m'enregistrer, s'il vous plaît."
+  },
+  {
+   "id": "hotel-003",
+   "en": "What time is check-out?",
+   "fr": "À quelle heure faut-il libérer la chambre ?"
+  },
+  {
+   "id": "hotel-004",
+   "en": "Is breakfast included?",
+   "fr": "Le petit-déjeuner est-il inclus ?"
+  },
+  {
+   "id": "hotel-005",
+   "en": "What time is breakfast served?",
+   "fr": "À quelle heure est servi le petit-déjeuner ?"
+  },
+  {
+   "id": "hotel-006",
+   "en": "Do you have a room available for tonight?",
+   "fr": "Avez-vous une chambre libre pour ce soir ?"
+  },
+  {
+   "id": "hotel-007",
+   "en": "I'd like a room with a king-size bed.",
+   "fr": "Je voudrais une chambre avec un très grand lit."
+  },
+  {
+   "id": "hotel-008",
+   "en": "How much is the room per night?",
+   "fr": "Combien coûte la chambre par nuit ?"
+  },
+  {
+   "id": "hotel-009",
+   "en": "Can I pay by credit card?",
+   "fr": "Puis-je payer par carte bancaire ?"
+  },
+  {
+   "id": "hotel-010",
+   "en": "What's the Wi-Fi password?",
+   "fr": "Quel est le mot de passe du Wi-Fi ?"
+  },
+  {
+   "id": "hotel-011",
+   "en": "The air conditioning doesn't work.",
+   "fr": "La climatisation ne fonctionne pas."
+  },
+  {
+   "id": "hotel-012",
+   "en": "There's no hot water in my room.",
+   "fr": "Il n'y a pas d'eau chaude dans ma chambre."
+  },
+  {
+   "id": "hotel-013",
+   "en": "Could I have an extra towel?",
+   "fr": "Pourrais-je avoir une serviette supplémentaire ?"
+  },
+  {
+   "id": "hotel-014",
+   "en": "Could you call a taxi for me?",
+   "fr": "Pourriez-vous m'appeler un taxi ?"
+  },
+  {
+   "id": "hotel-015",
+   "en": "Can I leave my luggage here until this afternoon?",
+   "fr": "Puis-je laisser mes bagages ici jusqu'à cet après-midi ?"
+  },
+  {
+   "id": "hotel-016",
+   "en": "My room is too noisy. Can I change rooms?",
+   "fr": "Ma chambre est trop bruyante. Puis-je changer de chambre ?"
+  },
+  {
+   "id": "hotel-017",
+   "en": "I lost my room key.",
+   "fr": "J'ai perdu la clé de ma chambre."
+  },
+  {
+   "id": "hotel-018",
+   "en": "Is there a gym in the hotel?",
+   "fr": "Y a-t-il une salle de sport dans l'hôtel ?"
+  },
+  {
+   "id": "hotel-019",
+   "en": "Which floor is my room on?",
+   "fr": "À quel étage se trouve ma chambre ?"
+  },
+  {
+   "id": "hotel-020",
+   "en": "The elevator is on your left.",
+   "fr": "L'ascenseur est sur votre gauche."
+  },
+  {
+   "id": "hotel-021",
+   "en": "I'd like to stay one more night.",
+   "fr": "Je voudrais rester une nuit de plus."
+  },
+  {
+   "id": "hotel-022",
+   "en": "Could I get a wake-up call at six?",
+   "fr": "Pourrais-je être réveillé à six heures ?"
+  },
+  {
+   "id": "hotel-023",
+   "en": "Is there a parking lot nearby?",
+   "fr": "Y a-t-il un parking à proximité ?"
+  },
+  {
+   "id": "hotel-024",
+   "en": "Can you recommend a good restaurant around here?",
+   "fr": "Pouvez-vous me recommander un bon restaurant dans le coin ?"
+  },
+  {
+   "id": "hotel-025",
+   "en": "I'd like to check out, please.",
+   "fr": "Je voudrais régler ma note, s'il vous plaît."
+  },
+  {
+   "id": "hotel-026",
+   "en": "Could I have the receipt?",
+   "fr": "Pourrais-je avoir le reçu ?"
+  },
+  {
+   "id": "hotel-027",
+   "en": "There's a mistake on my bill.",
+   "fr": "Il y a une erreur sur ma facture."
+  },
+  {
+   "id": "hotel-028",
+   "en": "I didn't have anything from the minibar.",
+   "fr": "Je n'ai rien pris dans le minibar."
+  },
+  {
+   "id": "hotel-029",
+   "en": "Is the front desk open all night?",
+   "fr": "La réception est-elle ouverte toute la nuit ?"
+  },
+  {
+   "id": "hotel-030",
+   "en": "We really enjoyed our stay.",
+   "fr": "Nous avons beaucoup apprécié notre séjour."
+  }
+ ]
+}

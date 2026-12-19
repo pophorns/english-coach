@@ -1,0 +1,158 @@
+{
+ "schema": 1,
+ "id": "tel",
+ "niveau": "B1",
+ "titre": "Téléphone et e-mails",
+ "elements": [
+  {
+   "id": "tel-001",
+   "en": "May I speak to Mr. Johnson, please?",
+   "fr": "Puis-je parler à M. Johnson, s'il vous plaît ?"
+  },
+  {
+   "id": "tel-002",
+   "en": "Who's calling, please?",
+   "fr": "C'est de la part de qui ?"
+  },
+  {
+   "id": "tel-003",
+   "en": "This is Richard from the Paris office.",
+   "fr": "C'est Richard, du bureau de Paris."
+  },
+  {
+   "id": "tel-004",
+   "en": "Hold on a moment, please.",
+   "fr": "Un instant, s'il vous plaît."
+  },
+  {
+   "id": "tel-005",
+   "en": "I'll put you through.",
+   "fr": "Je vous le passe."
+  },
+  {
+   "id": "tel-006",
+   "en": "I'm afraid she's not available right now.",
+   "fr": "Je crains qu'elle ne soit pas disponible pour le moment."
+  },
+  {
+   "id": "tel-007",
+   "en": "Would you like to leave a message?",
+   "fr": "Voulez-vous laisser un message ?"
+  },
+  {
+   "id": "tel-008",
+   "en": "Could you ask him to call me back?",
+   "fr": "Pourriez-vous lui demander de me rappeler ?"
+  },
+  {
+   "id": "tel-009",
+   "en": "I'm calling about your email.",
+   "fr": "Je vous appelle au sujet de votre e-mail."
+  },
+  {
+   "id": "tel-010",
+   "en": "Sorry, the connection is bad.",
+   "fr": "Désolé, la ligne est mauvaise."
+  },
+  {
+   "id": "tel-011",
+   "en": "You're breaking up.",
+   "fr": "Je vous entends par intermittence."
+  },
+  {
+   "id": "tel-012",
+   "en": "Could you spell that for me?",
+   "fr": "Pourriez-vous me l'épeler ?"
+  },
+  {
+   "id": "tel-013",
+   "en": "Let me check and call you back.",
+   "fr": "Je vérifie et je vous rappelle."
+  },
+  {
+   "id": "tel-014",
+   "en": "I'll call you back in ten minutes.",
+   "fr": "Je vous rappelle dans dix minutes."
+  },
+  {
+   "id": "tel-015",
+   "en": "Sorry, I have the wrong number.",
+   "fr": "Désolé, je me suis trompé de numéro."
+  },
+  {
+   "id": "tel-016",
+   "en": "I'm writing to follow up on our conversation.",
+   "fr": "Je vous écris pour faire suite à notre conversation."
+  },
+  {
+   "id": "tel-017",
+   "en": "Please find the report attached.",
+   "fr": "Veuillez trouver le rapport en pièce jointe."
+  },
+  {
+   "id": "tel-018",
+   "en": "I forgot to attach the file.",
+   "fr": "J'ai oublié de joindre le fichier."
+  },
+  {
+   "id": "tel-019",
+   "en": "Could you send me the details by email?",
+   "fr": "Pourriez-vous m'envoyer les détails par e-mail ?"
+  },
+  {
+   "id": "tel-020",
+   "en": "I'll forward you the message.",
+   "fr": "Je vous transfère le message."
+  },
+  {
+   "id": "tel-021",
+   "en": "Please let me know if you have any questions.",
+   "fr": "N'hésitez pas à me dire si vous avez des questions."
+  },
+  {
+   "id": "tel-022",
+   "en": "I look forward to hearing from you.",
+   "fr": "Dans l'attente de votre réponse."
+  },
+  {
+   "id": "tel-023",
+   "en": "Thank you for your quick reply.",
+   "fr": "Merci pour votre réponse rapide."
+  },
+  {
+   "id": "tel-024",
+   "en": "Sorry for the late reply.",
+   "fr": "Désolé pour cette réponse tardive."
+  },
+  {
+   "id": "tel-025",
+   "en": "Just a quick reminder about tomorrow's meeting.",
+   "fr": "Juste un petit rappel pour la réunion de demain."
+  },
+  {
+   "id": "tel-026",
+   "en": "Could you confirm by Friday?",
+   "fr": "Pourriez-vous confirmer d'ici vendredi ?"
+  },
+  {
+   "id": "tel-027",
+   "en": "I'll be out of the office until Monday.",
+   "fr": "Je serai absent du bureau jusqu'à lundi."
+  },
+  {
+   "id": "tel-028",
+   "en": "Please keep me posted.",
+   "fr": "Tenez-moi au courant, s'il vous plaît."
+  },
+  {
+   "id": "tel-029",
+   "en": "I'll get back to you as soon as possible.",
+   "fr": "Je reviens vers vous dès que possible."
+  },
+  {
+   "id": "tel-030",
+   "en": "Thanks in advance for your help.",
+   "fr": "Merci d'avance pour votre aide."
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+# id: sante
+# titre: Santé et urgences
+I don't feel well. | Je ne me sens pas bien.
+I need to see a doctor. | J'ai besoin de voir un médecin.
+Where is the nearest pharmacy? | Où est la pharmacie la plus proche ?
+I have a headache. | J'ai mal à la tête.
+I have a sore throat and a fever. | J'ai mal à la gorge et de la fièvre.
+My stomach hurts. | J'ai mal au ventre.
+I feel dizzy. | J'ai la tête qui tourne.
+I've been coughing for three days. | Je tousse depuis trois jours.
+I'm allergic to penicillin. | Je suis allergique à la pénicilline.
+I take this medication every day. | Je prends ce médicament tous les jours.
+Do I need a prescription? | Ai-je besoin d'une ordonnance ?
+How often should I take it? | À quelle fréquence dois-je le prendre ?
+Take one pill twice a day. | Prenez un comprimé deux fois par jour.
+I twisted my ankle. | Je me suis tordu la cheville.
+I cut my finger. | Je me suis coupé le doigt.
+Call an ambulance! | Appelez une ambulance !
+It's an emergency. | C'est une urgence.
+There's been an accident. | Il y a eu un accident.
+Someone stole my wallet. | Quelqu'un m'a volé mon portefeuille.
+I lost my passport. | J'ai perdu mon passeport.
+I need to report a theft. | Je dois déclarer un vol.
+Where is the police station? | Où est le commissariat ?
+I need to contact my embassy. | Je dois contacter mon ambassade.
+Do you have travel insurance? | Avez-vous une assurance voyage ?
+Does it hurt when I press here? | Est-ce que ça fait mal quand j'appuie ici ?
+You need to get some rest. | Vous devez vous reposer.
+I'm feeling much better today. | Je me sens beaucoup mieux aujourd'hui.
+Is it serious? | Est-ce grave ?
+I'd like to make an appointment. | Je voudrais prendre rendez-vous.
+Help! | Au secours !

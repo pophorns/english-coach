@@ -1,7 +1,18 @@
 {
   "schema": 1,
+  "niveaux": ["A1", "A2", "B1", "B2"],
   "themes": [
     { "id": "conv", "niveau": "A1", "titre": "Conversation courante", "fichier": "content/a1/conversation.json" },
-    { "id": "aero", "niveau": "A1", "titre": "Aéroport", "fichier": "content/a1/aeroport.json" }
+    { "id": "aero", "niveau": "A1", "titre": "Aéroport", "fichier": "content/a1/aeroport.json" },
+    { "id": "quot", "niveau": "A2", "titre": "Vie quotidienne", "fichier": "content/a2/quotidien.json" },
+    { "id": "hotel", "niveau": "A2", "titre": "Hôtel", "fichier": "content/a2/hotel.json" },
+    { "id": "resto", "niveau": "A2", "titre": "Restaurant", "fichier": "content/a2/restaurant.json" },
+    { "id": "trans", "niveau": "A2", "titre": "Transports et directions", "fichier": "content/a2/transports.json" },
+    { "id": "opin", "niveau": "B1", "titre": "Donner son avis, discuter", "fichier": "content/b1/opinions.json" },
+    { "id": "reun", "niveau": "B1", "titre": "Réunions de travail", "fichier": "content/b1/reunions.json" },
+    { "id": "tel", "niveau": "B1", "titre": "Téléphone et e-mails", "fichier": "content/b1/telephone.json" },
+    { "id": "sante", "niveau": "B1", "titre": "Santé et urgences", "fichier": "content/b1/sante.json" },
+    { "id": "expr", "niveau": "B2", "titre": "Expressions de tous les jours", "fichier": "content/b2/expressions.json" },
+    { "id": "nego", "niveau": "B2", "titre": "Négociation et chiffres", "fichier": "content/b2/negociation.json" }
   ]
 }

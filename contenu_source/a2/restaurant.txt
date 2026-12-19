@@ -1,0 +1,32 @@
+# id: resto
+# titre: Restaurant
+A table for two, please. | Une table pour deux, s'il vous plaît.
+Do you have a reservation? | Avez-vous une réservation ?
+Could we see the menu, please? | Pourrions-nous voir la carte, s'il vous plaît ?
+What do you recommend? | Que recommandez-vous ?
+Are you ready to order? | Avez-vous choisi ?
+We need a few more minutes. | Il nous faut encore quelques minutes.
+I'll have the chicken with rice. | Je vais prendre le poulet avec du riz.
+I'd like my steak well done. | Je voudrais mon steak bien cuit.
+Can I get you something to drink? | Je vous sers quelque chose à boire ?
+Just water for me, please. | Juste de l'eau pour moi, s'il vous plaît.
+Still or sparkling water? | Eau plate ou gazeuse ?
+I'm allergic to nuts. | Je suis allergique aux fruits à coque.
+Does this dish contain meat? | Ce plat contient-il de la viande ?
+I'm a vegetarian. | Je suis végétarien.
+Is it spicy? | Est-ce épicé ?
+Could we have some more bread? | Pourrions-nous avoir encore du pain ?
+This isn't what I ordered. | Ce n'est pas ce que j'ai commandé.
+My food is cold. | Mon plat est froid.
+Everything was delicious. | Tout était délicieux.
+Would you like some dessert? | Voulez-vous un dessert ?
+I'm full, thank you. | Je n'ai plus faim, merci.
+Could we have the check, please? | Pourrions-nous avoir l'addition, s'il vous plaît ?
+Is the tip included? | Le service est-il compris ?
+Can we pay separately? | Pouvons-nous payer séparément ?
+Keep the change. | Gardez la monnaie.
+For here or to go? | Sur place ou à emporter ?
+I'd like a coffee to go. | Je voudrais un café à emporter.
+How long is the wait? | Combien de temps faut-il attendre ?
+What's today's special? | Quel est le plat du jour ?
+Enjoy your meal! | Bon appétit !

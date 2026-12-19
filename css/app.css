@@ -138,3 +138,8 @@ button.petit { min-height: 36px; font-size: 14px; margin-top: 6px; }
 .theme { margin-top: 12px; }
 .theme-titre { font-weight: 600; }
 .theme .barre { margin-top: 4px; }
+
+/* ---------- Test de niveau (étape 1.2) ---------- */
+.choix { display: flex; flex-direction: column; gap: 8px; margin-top: 12px; }
+.choix-bouton { text-align: left; min-height: 52px; font-size: 17px; line-height: 1.3; padding: 10px 14px; }
+.choix-bouton.discret { color: var(--doux); text-align: center; }

@@ -4,7 +4,8 @@ Application personnelle d'apprentissage de l'anglais pour Richard (francophone, 
 
 ## But
 
-- Parler couramment et comprendre une conversation à l'étranger. Priorité : compréhension orale, les autres compétences avancent en parallèle.
+- Communiquer tous les jours et approcher un anglais courant, dans tous les contextes : quotidien, voyage et professionnel (précisé par Richard le 2026-12-19). Priorité : compréhension orale, les autres compétences avancent en parallèle.
+- Richard n'est PAS un débutant complet : ne jamais lui servir du contenu de base (« hello », « goodbye ») sans passer par le test de niveau. Il attend du volume, de la diversité et du contenu d'adulte, pas un échantillon.
 - Un coach sérieux, pas un jeu. Séances de 10 à 15 minutes, lancées quand l'utilisateur le décide (pas de rappel).
 - Interface et explications en français. Contenu en anglais, accent américain de référence, accents variés pour l'écoute.
 
@@ -33,7 +34,8 @@ Application personnelle d'apprentissage de l'anglais pour Richard (francophone, 
 - Tout en français : interface, commentaires, noms de fonctions et de variables.
 - Tout fichier ajouté à l'application doit être ajouté à la liste `FICHIERS` de `sw.js`, sinon il manque hors-ligne.
 - Chaque déploiement augmente `APP_VERSION`.
-- Contenu pédagogique dans des fichiers JSON séparés du code (`content/`, à venir), original, jamais copié.
+- Contenu pédagogique séparé du code, original, jamais copié. Pour en ajouter : ajouter des lignes À LA FIN d'un fichier de `contenu_source/` (jamais au milieu : les identifiants suivent l'ordre des lignes), lancer `python outils/construire_contenu.py`, inscrire tout nouveau thème dans `content/index.json` et `sw.js`.
+- Ne pas nommer un fichier de `js/` `test-…` ou `….test.js` : Node le prendrait pour un test.
 - Tests automatiques sur la logique (révisions, notes) avec `node --test` (à partir de l'étape 1.1).
 - Une étape à la fois, testée sur l'iPhone avant la suivante.
 
@@ -54,7 +56,12 @@ js/voix.js            audio : fichier préenregistré sinon voix du téléphone
 js/accueil.js         écran d'accueil
 js/seance.js          écran de séance
 js/banc.js            banc d'essai iPhone (étape 1.0)
-content/              contenu pédagogique (index.json + un fichier par thème)
+js/positionnement.js  test de niveau : tirage des questions, niveau de départ (pur, testé)
+js/niveau.js          écran du test de niveau
+js/parcours.js        niveau de départ et éléments écartés
+contenu_source/       contenu écrit à la main, une ligne par élément (anglais | français)
+content/              contenu servi à l'application (index.json + un JSON par thème),
+                      fabriqué par outils/construire_contenu.py (thèmes A1 écrits directement en JSON)
 tests/                tests automatiques (lancer : node --test)
 icons/, audio/        ressources (générées par outils/generer_ressources.py)
 outils/               scripts Python de fabrication
@@ -63,13 +70,16 @@ outils/               scripts Python de fabrication
 ## État
 
 - Étape 1.0 (coquille + banc d'essai) : validée sur l'iPhone le 2026-12-19.
-- Étape 1.1 (version 1.1.0, 2026-12-19) : deux thèmes A1 (conversation courante, aéroport, 40 éléments chacun), révisions FSRS-6, séance du jour, 25 tests automatiques. Vérifiée en local sur PC. À tester sur l'iPhone.
+- Version 1.1.0 (2026-12-19) : révisions FSRS-6 et séance du jour. Rejetée telle quelle par Richard : contenu trop élémentaire (80 expressions A1) et pas de test de niveau.
+- Version 1.2.0 (2026-12-19) : test de niveau adaptatif, bouton « Je connais déjà », 12 thèmes et 380 éléments de A1 à B2 (quotidien, voyage, professionnel). 32 tests automatiques. Vérifiée en local sur PC. À tester sur l'iPhone.
 - Site : https://pophorns.github.io/english-coach/ (dépôt public `pophorns/english-coach`, GitHub Pages, branche `main`). Aucune donnée personnelle ni clé dans les fichiers ; commits avec l'adresse `noreply` de GitHub.
-- Suite : audio préenregistré (outil à choisir avec Richard), 1.2 test de positionnement, 1.3 tableau de bord + sauvegarde.
+- Suite : grossir le contenu au niveau trouvé par le test (plusieurs centaines d'éléments par niveau, dialogues à écouter), audio préenregistré (outil à choisir avec Richard), grammaire, conjugaison, compréhension orale, tableau de bord + sauvegarde.
 
 ## Règles pédagogiques en place (1.1)
 
 - Chaque élément donne deux cartes : `ecoute` (on entend l'anglais, on doit comprendre) et `prod` (on lit le français, on dit l'anglais). La carte `prod` n'arrive que le lendemain de la découverte.
+- Test de niveau (`js/niveau.js`, calcul dans `js/positionnement.js`) : 8 questions à choix multiple par niveau, moitié écoute, moitié lecture ; niveau acquis à 80 % ; arrêt au premier niveau non acquis, qui devient le niveau de départ. Il retire des révisions les cartes des niveaux inférieurs. Il mesure la compréhension de phrases, pas la grammaire ni l'oral.
+- Nouveautés proposées seulement à partir du niveau de départ, niveau par niveau, en alternant les thèmes. « Je connais déjà » écarte un élément pour de bon (`js/parcours.js`).
 - 8 nouveautés par jour au plus (bouton « 5 de plus » quand la séance est finie), 60 révisions au plus par séance.
 - Auto-évaluation à quatre notes : À revoir (revient 5 min plus tard, dans la séance), Difficile, Bien, Facile.
 - Rétention visée 90 %, intervalle maximal 365 jours. « Maîtrisé » = stabilité de 21 jours ou plus.

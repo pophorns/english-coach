@@ -1,0 +1,158 @@
+{
+ "schema": 1,
+ "id": "opin",
+ "niveau": "B1",
+ "titre": "Donner son avis, discuter",
+ "elements": [
+  {
+   "id": "opin-001",
+   "en": "What do you think about it?",
+   "fr": "Qu'en pensez-vous ?"
+  },
+  {
+   "id": "opin-002",
+   "en": "In my opinion, it's a good idea.",
+   "fr": "À mon avis, c'est une bonne idée."
+  },
+  {
+   "id": "opin-003",
+   "en": "I totally agree with you.",
+   "fr": "Je suis tout à fait d'accord avec vous."
+  },
+  {
+   "id": "opin-004",
+   "en": "I'm not so sure about that.",
+   "fr": "Je n'en suis pas si sûr."
+  },
+  {
+   "id": "opin-005",
+   "en": "It depends on the situation.",
+   "fr": "Ça dépend de la situation."
+  },
+  {
+   "id": "opin-006",
+   "en": "As far as I know, nothing has changed.",
+   "fr": "Autant que je sache, rien n'a changé."
+  },
+  {
+   "id": "opin-007",
+   "en": "To be honest, I didn't like it.",
+   "fr": "Pour être honnête, je n'ai pas aimé."
+  },
+  {
+   "id": "opin-008",
+   "en": "I see what you mean.",
+   "fr": "Je vois ce que vous voulez dire."
+  },
+  {
+   "id": "opin-009",
+   "en": "That's not what I meant.",
+   "fr": "Ce n'est pas ce que je voulais dire."
+  },
+  {
+   "id": "opin-010",
+   "en": "Let me put it another way.",
+   "fr": "Laissez-moi le dire autrement."
+  },
+  {
+   "id": "opin-011",
+   "en": "What I mean is that we need more time.",
+   "fr": "Ce que je veux dire, c'est qu'il nous faut plus de temps."
+  },
+  {
+   "id": "opin-012",
+   "en": "I had no idea.",
+   "fr": "Je n'en avais aucune idée."
+  },
+  {
+   "id": "opin-013",
+   "en": "Are you kidding?",
+   "fr": "Vous plaisantez ?"
+  },
+  {
+   "id": "opin-014",
+   "en": "That's a good point.",
+   "fr": "C'est une bonne remarque."
+  },
+  {
+   "id": "opin-015",
+   "en": "On the one hand it's cheaper, but on the other hand it's slower.",
+   "fr": "D'un côté c'est moins cher, mais de l'autre c'est plus lent."
+  },
+  {
+   "id": "opin-016",
+   "en": "I used to think the same thing.",
+   "fr": "Avant, je pensais la même chose."
+  },
+  {
+   "id": "opin-017",
+   "en": "I changed my mind.",
+   "fr": "J'ai changé d'avis."
+  },
+  {
+   "id": "opin-018",
+   "en": "It's up to you.",
+   "fr": "C'est à vous de décider."
+  },
+  {
+   "id": "opin-019",
+   "en": "I don't mind.",
+   "fr": "Ça m'est égal."
+  },
+  {
+   "id": "opin-020",
+   "en": "It doesn't matter.",
+   "fr": "Ça n'a pas d'importance."
+  },
+  {
+   "id": "opin-021",
+   "en": "It's not worth it.",
+   "fr": "Ça n'en vaut pas la peine."
+  },
+  {
+   "id": "opin-022",
+   "en": "I'd rather stay home tonight.",
+   "fr": "Je préférerais rester à la maison ce soir."
+  },
+  {
+   "id": "opin-023",
+   "en": "You should give it a try.",
+   "fr": "Vous devriez essayer."
+  },
+  {
+   "id": "opin-024",
+   "en": "If I were you, I would wait.",
+   "fr": "À votre place, j'attendrais."
+  },
+  {
+   "id": "opin-025",
+   "en": "I wish I had more time.",
+   "fr": "J'aimerais avoir plus de temps."
+  },
+  {
+   "id": "opin-026",
+   "en": "I'm looking forward to the weekend.",
+   "fr": "J'attends le week-end avec impatience."
+  },
+  {
+   "id": "opin-027",
+   "en": "I can't wait to see you.",
+   "fr": "J'ai hâte de vous voir."
+  },
+  {
+   "id": "opin-028",
+   "en": "It was better than I expected.",
+   "fr": "C'était mieux que ce à quoi je m'attendais."
+  },
+  {
+   "id": "opin-029",
+   "en": "What a shame!",
+   "fr": "Quel dommage !"
+  },
+  {
+   "id": "opin-030",
+   "en": "Sorry, I didn't catch that.",
+   "fr": "Désolé, je n'ai pas saisi."
+  }
+ ]
+}

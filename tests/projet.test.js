@@ -25,12 +25,16 @@ test('contenu : chaque thème existe, les identifiants sont uniques, aucun champ
   for (const t of index.themes) {
     const theme = lireJson(t.fichier);
     assert.equal(theme.id, t.id, t.fichier);
+    assert.equal(theme.niveau, t.niveau, t.fichier);
+    assert.ok(index.niveaux.includes(t.niveau), `${t.fichier} : niveau inconnu ${t.niveau}`);
     assert.ok(theme.elements.length > 0, t.fichier);
     for (const e of theme.elements) {
       assert.ok(e.id.startsWith(t.id + '-'), `${e.id} doit commencer par ${t.id}-`);
       assert.ok(!vus.has(e.id), 'identifiant en double : ' + e.id);
       vus.add(e.id);
-      for (const champ of ['en', 'fr', 'ex_en', 'ex_fr']) {
+      // « en » et « fr » obligatoires ; l'exemple est facultatif mais va toujours par deux.
+      assert.equal('ex_en' in e, 'ex_fr' in e, `${e.id} : exemple incomplet`);
+      for (const champ of ['en', 'fr', ...('ex_en' in e ? ['ex_en', 'ex_fr'] : [])]) {
         assert.ok(typeof e[champ] === 'string' && e[champ].trim().length > 0, `${e.id} : champ ${champ} vide`);
         assert.equal(e[champ], e[champ].trim(), `${e.id} : espaces en trop dans ${champ}`);
       }

@@ -1,0 +1,158 @@
+{
+ "schema": 1,
+ "id": "resto",
+ "niveau": "A2",
+ "titre": "Restaurant",
+ "elements": [
+  {
+   "id": "resto-001",
+   "en": "A table for two, please.",
+   "fr": "Une table pour deux, s'il vous plaît."
+  },
+  {
+   "id": "resto-002",
+   "en": "Do you have a reservation?",
+   "fr": "Avez-vous une réservation ?"
+  },
+  {
+   "id": "resto-003",
+   "en": "Could we see the menu, please?",
+   "fr": "Pourrions-nous voir la carte, s'il vous plaît ?"
+  },
+  {
+   "id": "resto-004",
+   "en": "What do you recommend?",
+   "fr": "Que recommandez-vous ?"
+  },
+  {
+   "id": "resto-005",
+   "en": "Are you ready to order?",
+   "fr": "Avez-vous choisi ?"
+  },
+  {
+   "id": "resto-006",
+   "en": "We need a few more minutes.",
+   "fr": "Il nous faut encore quelques minutes."
+  },
+  {
+   "id": "resto-007",
+   "en": "I'll have the chicken with rice.",
+   "fr": "Je vais prendre le poulet avec du riz."
+  },
+  {
+   "id": "resto-008",
+   "en": "I'd like my steak well done.",
+   "fr": "Je voudrais mon steak bien cuit."
+  },
+  {
+   "id": "resto-009",
+   "en": "Can I get you something to drink?",
+   "fr": "Je vous sers quelque chose à boire ?"
+  },
+  {
+   "id": "resto-010",
+   "en": "Just water for me, please.",
+   "fr": "Juste de l'eau pour moi, s'il vous plaît."
+  },
+  {
+   "id": "resto-011",
+   "en": "Still or sparkling water?",
+   "fr": "Eau plate ou gazeuse ?"
+  },
+  {
+   "id": "resto-012",
+   "en": "I'm allergic to nuts.",
+   "fr": "Je suis allergique aux fruits à coque."
+  },
+  {
+   "id": "resto-013",
+   "en": "Does this dish contain meat?",
+   "fr": "Ce plat contient-il de la viande ?"
+  },
+  {
+   "id": "resto-014",
+   "en": "I'm a vegetarian.",
+   "fr": "Je suis végétarien."
+  },
+  {
+   "id": "resto-015",
+   "en": "Is it spicy?",
+   "fr": "Est-ce épicé ?"
+  },
+  {
+   "id": "resto-016",
+   "en": "Could we have some more bread?",
+   "fr": "Pourrions-nous avoir encore du pain ?"
+  },
+  {
+   "id": "resto-017",
+   "en": "This isn't what I ordered.",
+   "fr": "Ce n'est pas ce que j'ai commandé."
+  },
+  {
+   "id": "resto-018",
+   "en": "My food is cold.",
+   "fr": "Mon plat est froid."
+  },
+  {
+   "id": "resto-019",
+   "en": "Everything was delicious.",
+   "fr": "Tout était délicieux."
+  },
+  {
+   "id": "resto-020",
+   "en": "Would you like some dessert?",
+   "fr": "Voulez-vous un dessert ?"
+  },
+  {
+   "id": "resto-021",
+   "en": "I'm full, thank you.",
+   "fr": "Je n'ai plus faim, merci."
+  },
+  {
+   "id": "resto-022",
+   "en": "Could we have the check, please?",
+   "fr": "Pourrions-nous avoir l'addition, s'il vous plaît ?"
+  },
+  {
+   "id": "resto-023",
+   "en": "Is the tip included?",
+   "fr": "Le service est-il compris ?"
+  },
+  {
+   "id": "resto-024",
+   "en": "Can we pay separately?",
+   "fr": "Pouvons-nous payer séparément ?"
+  },
+  {
+   "id": "resto-025",
+   "en": "Keep the change.",
+   "fr": "Gardez la monnaie."
+  },
+  {
+   "id": "resto-026",
+   "en": "For here or to go?",
+   "fr": "Sur place ou à emporter ?"
+  },
+  {
+   "id": "resto-027",
+   "en": "I'd like a coffee to go.",
+   "fr": "Je voudrais un café à emporter."
+  },
+  {
+   "id": "resto-028",
+   "en": "How long is the wait?",
+   "fr": "Combien de temps faut-il attendre ?"
+  },
+  {
+   "id": "resto-029",
+   "en": "What's today's special?",
+   "fr": "Quel est le plat du jour ?"
+  },
+  {
+   "id": "resto-030",
+   "en": "Enjoy your meal!",
+   "fr": "Bon appétit !"
+  }
+ ]
+}

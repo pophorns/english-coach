@@ -1,0 +1,32 @@
+# id: reun
+# titre: Réunions de travail
+Let's get started. | Commençons.
+Thanks for joining on such short notice. | Merci de vous être joints à nous dans un délai si court.
+Can everyone hear me? | Est-ce que tout le monde m'entend ?
+You're on mute. | Votre micro est coupé.
+Let me share my screen. | Je vais partager mon écran.
+The purpose of this meeting is to review the budget. | Le but de cette réunion est de passer le budget en revue.
+Let's go over the agenda. | Passons en revue l'ordre du jour.
+Could you walk us through the figures? | Pourriez-vous nous présenter les chiffres en détail ?
+I'd like to add something. | J'aimerais ajouter quelque chose.
+Sorry to interrupt, but I have a question. | Désolé de vous interrompre, mais j'ai une question.
+Could you elaborate on that? | Pourriez-vous développer ce point ?
+I see your point, but I disagree. | Je comprends votre point de vue, mais je ne suis pas d'accord.
+That makes sense. | C'est logique.
+We're running out of time. | Nous allons manquer de temps.
+Let's move on to the next item. | Passons au point suivant.
+Let's come back to that later. | Revenons-y plus tard.
+Who's going to take care of this? | Qui va s'en occuper ?
+I'll look into it and get back to you. | Je vais me renseigner et je reviens vers vous.
+What's the deadline? | Quelle est l'échéance ?
+We need to meet the deadline. | Nous devons respecter l'échéance.
+We're behind schedule. | Nous sommes en retard sur le planning.
+We're on track. | Nous sommes dans les temps.
+Let's schedule a follow-up meeting. | Planifions une réunion de suivi.
+Does Thursday work for you? | Jeudi vous convient-il ?
+I have another meeting at three. | J'ai une autre réunion à quinze heures.
+To sum up, we agreed on three points. | Pour résumer, nous nous sommes mis d'accord sur trois points.
+I'll send out the minutes this afternoon. | J'enverrai le compte rendu cet après-midi.
+Are we all on the same page? | Sommes-nous tous sur la même longueur d'onde ?
+Is there anything else we need to discuss? | Y a-t-il autre chose dont nous devons discuter ?
+Thanks, everyone. That was very productive. | Merci à tous. C'était très productif.

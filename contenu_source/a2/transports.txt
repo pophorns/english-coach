@@ -1,0 +1,32 @@
+# id: trans
+# titre: Transports et directions
+How do I get downtown? | Comment aller au centre-ville ?
+Is it far from here? | Est-ce loin d'ici ?
+It's a ten-minute walk. | C'est à dix minutes à pied.
+Go straight and turn left at the light. | Allez tout droit et tournez à gauche au feu.
+It's on the corner, next to the bank. | C'est au coin, à côté de la banque.
+You can't miss it. | Vous ne pouvez pas le manquer.
+I'm lost. Can you show me on the map? | Je suis perdu. Pouvez-vous me montrer sur la carte ?
+Where is the nearest subway station? | Où est la station de métro la plus proche ?
+Which line goes to the airport? | Quelle ligne va à l'aéroport ?
+Do I need to change trains? | Dois-je changer de train ?
+Where can I buy a ticket? | Où puis-je acheter un billet ?
+What time does the next train leave? | À quelle heure part le prochain train ?
+Which platform does it leave from? | De quel quai part-il ?
+Does this bus stop near the museum? | Ce bus s'arrête-t-il près du musée ?
+Could you tell me when to get off? | Pourriez-vous me dire quand descendre ?
+I'd like to rent a car for three days. | Je voudrais louer une voiture pour trois jours.
+Is insurance included? | L'assurance est-elle incluse ?
+Where is the nearest gas station? | Où est la station-service la plus proche ?
+The car broke down. | La voiture est tombée en panne.
+I have a flat tire. | J'ai un pneu crevé.
+Can you take me to this address? | Pouvez-vous m'emmener à cette adresse ?
+How much is the fare to the airport? | Combien coûte la course jusqu'à l'aéroport ?
+Please stop here. | Arrêtez-vous ici, s'il vous plaît.
+I'm in a hurry. | Je suis pressé.
+There's a lot of traffic this morning. | Il y a beaucoup de circulation ce matin.
+Is this seat free? | Cette place est-elle libre ?
+I missed my train. | J'ai raté mon train.
+The train is running twenty minutes late. | Le train a vingt minutes de retard.
+Where can I park? | Où puis-je me garer ?
+How long does it take to get there? | Combien de temps faut-il pour y aller ?

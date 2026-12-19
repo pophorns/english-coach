@@ -1,0 +1,158 @@
+{
+ "schema": 1,
+ "id": "nego",
+ "niveau": "B2",
+ "titre": "Négociation et chiffres",
+ "elements": [
+  {
+   "id": "nego-001",
+   "en": "Sales rose by ten percent last quarter.",
+   "fr": "Les ventes ont augmenté de dix pour cent au dernier trimestre."
+  },
+  {
+   "id": "nego-002",
+   "en": "Profits dropped sharply in March.",
+   "fr": "Les bénéfices ont fortement chuté en mars."
+  },
+  {
+   "id": "nego-003",
+   "en": "The figures are in line with our forecast.",
+   "fr": "Les chiffres sont conformes à nos prévisions."
+  },
+  {
+   "id": "nego-004",
+   "en": "We broke even after two years.",
+   "fr": "Nous avons atteint le seuil de rentabilité au bout de deux ans."
+  },
+  {
+   "id": "nego-005",
+   "en": "We need to cut costs without hurting quality.",
+   "fr": "Nous devons réduire les coûts sans nuire à la qualité."
+  },
+  {
+   "id": "nego-006",
+   "en": "What's your best price?",
+   "fr": "Quel est votre meilleur prix ?"
+  },
+  {
+   "id": "nego-007",
+   "en": "That's over our budget.",
+   "fr": "Cela dépasse notre budget."
+  },
+  {
+   "id": "nego-008",
+   "en": "Is there any room for negotiation?",
+   "fr": "Y a-t-il une marge de négociation ?"
+  },
+  {
+   "id": "nego-009",
+   "en": "We could offer a discount on larger orders.",
+   "fr": "Nous pourrions proposer une remise sur les commandes plus importantes."
+  },
+  {
+   "id": "nego-010",
+   "en": "Let's meet halfway.",
+   "fr": "Coupons la poire en deux."
+  },
+  {
+   "id": "nego-011",
+   "en": "That's our final offer.",
+   "fr": "C'est notre dernière offre."
+  },
+  {
+   "id": "nego-012",
+   "en": "I'll need to run it by my boss.",
+   "fr": "Je dois en parler à mon responsable."
+  },
+  {
+   "id": "nego-013",
+   "en": "We have a deal.",
+   "fr": "Marché conclu."
+  },
+  {
+   "id": "nego-014",
+   "en": "Let's put it in writing.",
+   "fr": "Mettons cela par écrit."
+  },
+  {
+   "id": "nego-015",
+   "en": "The contract is due to expire in June.",
+   "fr": "Le contrat doit expirer en juin."
+  },
+  {
+   "id": "nego-016",
+   "en": "We'd like to renew the agreement.",
+   "fr": "Nous aimerions renouveler l'accord."
+  },
+  {
+   "id": "nego-017",
+   "en": "What are the payment terms?",
+   "fr": "Quelles sont les conditions de paiement ?"
+  },
+  {
+   "id": "nego-018",
+   "en": "The invoice is thirty days overdue.",
+   "fr": "La facture a trente jours de retard."
+  },
+  {
+   "id": "nego-019",
+   "en": "We're facing strong competition.",
+   "fr": "Nous faisons face à une forte concurrence."
+  },
+  {
+   "id": "nego-020",
+   "en": "Our market share has doubled.",
+   "fr": "Notre part de marché a doublé."
+  },
+  {
+   "id": "nego-021",
+   "en": "It's a win-win situation.",
+   "fr": "C'est une situation gagnant-gagnant."
+  },
+  {
+   "id": "nego-022",
+   "en": "What's the bottom line?",
+   "fr": "Quel est le résultat au final ?"
+  },
+  {
+   "id": "nego-023",
+   "en": "We can't afford to lose this client.",
+   "fr": "Nous ne pouvons pas nous permettre de perdre ce client."
+  },
+  {
+   "id": "nego-024",
+   "en": "In the long run, it will pay off.",
+   "fr": "À long terme, ce sera payant."
+  },
+  {
+   "id": "nego-025",
+   "en": "Let's weigh the pros and cons.",
+   "fr": "Pesons le pour et le contre."
+  },
+  {
+   "id": "nego-026",
+   "en": "The risk outweighs the benefit.",
+   "fr": "Le risque l'emporte sur l'avantage."
+  },
+  {
+   "id": "nego-027",
+   "en": "We're willing to compromise on the delivery date.",
+   "fr": "Nous sommes prêts à faire un compromis sur la date de livraison."
+  },
+  {
+   "id": "nego-028",
+   "en": "Could you give me a rough estimate?",
+   "fr": "Pourriez-vous me donner une estimation approximative ?"
+  },
+  {
+   "id": "nego-029",
+   "en": "Prices are likely to go up next year.",
+   "fr": "Les prix vont probablement augmenter l'an prochain."
+  },
+  {
+   "id": "nego-030",
+   "en": "I'll think it over and let you know.",
+   "fr": "Je vais y réfléchir et je vous tiens au courant."
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+# id: tel
+# titre: Téléphone et e-mails
+May I speak to Mr. Johnson, please? | Puis-je parler à M. Johnson, s'il vous plaît ?
+Who's calling, please? | C'est de la part de qui ?
+This is Richard from the Paris office. | C'est Richard, du bureau de Paris.
+Hold on a moment, please. | Un instant, s'il vous plaît.
+I'll put you through. | Je vous le passe.
+I'm afraid she's not available right now. | Je crains qu'elle ne soit pas disponible pour le moment.
+Would you like to leave a message? | Voulez-vous laisser un message ?
+Could you ask him to call me back? | Pourriez-vous lui demander de me rappeler ?
+I'm calling about your email. | Je vous appelle au sujet de votre e-mail.
+Sorry, the connection is bad. | Désolé, la ligne est mauvaise.
+You're breaking up. | Je vous entends par intermittence.
+Could you spell that for me? | Pourriez-vous me l'épeler ?
+Let me check and call you back. | Je vérifie et je vous rappelle.
+I'll call you back in ten minutes. | Je vous rappelle dans dix minutes.
+Sorry, I have the wrong number. | Désolé, je me suis trompé de numéro.
+I'm writing to follow up on our conversation. | Je vous écris pour faire suite à notre conversation.
+Please find the report attached. | Veuillez trouver le rapport en pièce jointe.
+I forgot to attach the file. | J'ai oublié de joindre le fichier.
+Could you send me the details by email? | Pourriez-vous m'envoyer les détails par e-mail ?
+I'll forward you the message. | Je vous transfère le message.
+Please let me know if you have any questions. | N'hésitez pas à me dire si vous avez des questions.
+I look forward to hearing from you. | Dans l'attente de votre réponse.
+Thank you for your quick reply. | Merci pour votre réponse rapide.
+Sorry for the late reply. | Désolé pour cette réponse tardive.
+Just a quick reminder about tomorrow's meeting. | Juste un petit rappel pour la réunion de demain.
+Could you confirm by Friday? | Pourriez-vous confirmer d'ici vendredi ?
+I'll be out of the office until Monday. | Je serai absent du bureau jusqu'à lundi.
+Please keep me posted. | Tenez-moi au courant, s'il vous plaît.
+I'll get back to you as soon as possible. | Je reviens vers vous dès que possible.
+Thanks in advance for your help. | Merci d'avance pour votre aide.
