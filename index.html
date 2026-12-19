@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>English Coach</title>
+  <meta name="theme-color" content="#0f172a">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Coach">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <header class="entete">
+    <a href="#/" class="titre">English Coach</a>
+    <span id="etat-reseau" class="pastille"></span>
+  </header>
+  <div id="bandeau-maj" class="bandeau" hidden>
+    Nouvelle version disponible.
+    <button id="btn-maj">Mettre à jour</button>
+  </div>
+  <main id="vue"></main>
+  <footer class="pied">Version <span id="version"></span></footer>
+
+  <script src="version.js"></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
