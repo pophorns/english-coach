@@ -46,17 +46,46 @@ sw.js                 service worker (cache hors-ligne)
 manifest.webmanifest  description de l'application installable
 css/app.css           styles
 js/app.js             navigation, réseau, mise à jour
-js/db.js              accès à IndexedDB
+js/db.js              accès à IndexedDB (magasins kv, cartes, journal)
+js/fsrs.js            calcul des révisions espacées FSRS-6 (pur, testé)
+js/planif.js          notation d'une carte et composition de la séance (pur, testé)
+js/contenu.js         chargement du contenu JSON
+js/voix.js            audio : fichier préenregistré sinon voix du téléphone
+js/accueil.js         écran d'accueil
+js/seance.js          écran de séance
 js/banc.js            banc d'essai iPhone (étape 1.0)
+content/              contenu pédagogique (index.json + un fichier par thème)
+tests/                tests automatiques (lancer : node --test)
 icons/, audio/        ressources (générées par outils/generer_ressources.py)
 outils/               scripts Python de fabrication
 ```
 
 ## État
 
-- Étape 1.0 (coquille + banc d'essai) : écrite et vérifiée en local sur PC le 2026-12-19. Déployée le 2026-12-19 sur https://pophorns.github.io/english-coach/ (dépôt public `pophorns/english-coach`, GitHub Pages, branche `main`). Pas encore testée sur l'iPhone (iPhone 14, iOS 27.2.1) : attendre le rapport du banc d'essai.
-- Dépôt public : aucune donnée personnelle ni clé dans les fichiers ; commits signés avec l'adresse `noreply` de GitHub.
-- Suite : 1.1 vocabulaire A1 + FSRS, 1.2 test de positionnement, 1.3 tableau de bord + sauvegarde.
+- Étape 1.0 (coquille + banc d'essai) : validée sur l'iPhone le 2026-12-19.
+- Étape 1.1 (version 1.1.0, 2026-12-19) : deux thèmes A1 (conversation courante, aéroport, 40 éléments chacun), révisions FSRS-6, séance du jour, 25 tests automatiques. Vérifiée en local sur PC. À tester sur l'iPhone.
+- Site : https://pophorns.github.io/english-coach/ (dépôt public `pophorns/english-coach`, GitHub Pages, branche `main`). Aucune donnée personnelle ni clé dans les fichiers ; commits avec l'adresse `noreply` de GitHub.
+- Suite : audio préenregistré (outil à choisir avec Richard), 1.2 test de positionnement, 1.3 tableau de bord + sauvegarde.
+
+## Règles pédagogiques en place (1.1)
+
+- Chaque élément donne deux cartes : `ecoute` (on entend l'anglais, on doit comprendre) et `prod` (on lit le français, on dit l'anglais). La carte `prod` n'arrive que le lendemain de la découverte.
+- 8 nouveautés par jour au plus (bouton « 5 de plus » quand la séance est finie), 60 révisions au plus par séance.
+- Auto-évaluation à quatre notes : À revoir (revient 5 min plus tard, dans la séance), Difficile, Bien, Facile.
+- Rétention visée 90 %, intervalle maximal 365 jours. « Maîtrisé » = stabilité de 21 jours ou plus.
+- FSRS-6 : paramètres par défaut et formules relus sur le wiki officiel le 2026-12-19, sauf la stabilité après oubli, reprise de mémoire (voir l'en-tête de `js/fsrs.js`).
+- Audio : pour l'instant la voix du téléphone (Samantha). Un élément pourra porter `audio` et `audio_ex` (chemins de fichiers) : `js/voix.js` les joue en priorité.
+- Contenu écrit par Claude, sans relecture par un natif.
+
+## Résultats du banc d'essai (iPhone 14, iOS 27.2.1, application installée, 2026-12-19)
+
+- Marche : cache hors-ligne (12 fichiers), IndexedDB (stockage séparé de celui de Safari), son préenregistré, voix du système, micro (format `audio/mp4`, AAC), sauvegarde d'un enregistrement dans la base, enchaînement modèle → micro → réécoute automatique → modèle sans nouvel appui et sans grésillement, export par partage puis import par « Choisir un fichier ».
+- Ne marche pas : reconnaissance vocale du navigateur (erreur `aborted` en application installée ; irrégulière dans Safari) → non utilisée. Stockage protégé contre la purge : non accordé → l'export régulier est indispensable.
+- Voix anglaises utiles : Samantha (en-US), Daniel (en-GB), Karen (en-AU), Moira (en-IE), Rishi (en-IN), Tessa (en-ZA). Les autres sont des voix gadgets à filtrer.
+- Pas encore vérifié : mode avion dans l'application installée (vérifié seulement dans Safari).
+- Défaut connu du banc : le cadre du rapport ne se sélectionne pas à la main sur iPhone → prévoir un envoi par partage.
+- Installation sur iOS 27 : dans Safari, l'icône à traits horizontaux à gauche de l'adresse → Partager → « Sur l'écran d'accueil ». Il n'y a plus de bouton carré avec flèche dans la barre.
+- Richard veut des consignes très concrètes, étape par étape, sans vocabulaire technique.
 
 ## Points à surveiller (relevés le 2026-12-19, rapports de bugs, non testés sur l'appareil)
 

@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "themes": [
+    { "id": "conv", "niveau": "A1", "titre": "Conversation courante", "fichier": "content/a1/conversation.json" },
+    { "id": "aero", "niveau": "A1", "titre": "Aéroport", "fichier": "content/a1/aeroport.json" }
+  ]
+}

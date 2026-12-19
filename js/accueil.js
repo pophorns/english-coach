@@ -1,0 +1,71 @@
+// Écran d'accueil : séance du jour et avancement par thème.
+import { tout } from './db.js';
+import { chargerContenu } from './contenu.js';
+import { composerSeance, estMaitrisee } from './planif.js';
+import { nouveauxDuJour } from './seance.js';
+
+function el(balise, classe, texte) {
+  const e = document.createElement(balise);
+  if (classe) e.className = classe;
+  if (texte !== undefined) e.textContent = texte;
+  return e;
+}
+
+function lien(texte, classe, cible) {
+  const a = el('a', classe, texte);
+  a.href = cible;
+  return a;
+}
+
+const pluriel = (n, mot) => `${n} ${mot}${n > 1 ? 's' : ''}`;
+
+export async function afficherAccueil(vue) {
+  const contenu = await chargerContenu();
+  const cartes = await tout('cartes');
+  const { revues, nouveaux } = composerSeance({
+    cartes,
+    elements: contenu.elements,
+    maintenant: Date.now(),
+    nouveauxDejaFaits: await nouveauxDuJour(),
+  });
+
+  // --- Séance du jour ---
+  const seance = el('section', 'carte');
+  seance.append(el('h1', '', 'Séance du jour'));
+  if (revues.length || nouveaux.length) {
+    // Estimation : 15 s par révision, 60 s par nouveauté (découverte + première écoute).
+    const minutes = Math.max(1, Math.round((revues.length * 15 + nouveaux.length * 60) / 60));
+    seance.append(el('p', 'aide', `${pluriel(revues.length, 'révision')} · ${pluriel(nouveaux.length, 'nouveauté')} · environ ${minutes} min`));
+    seance.append(lien('Commencer', 'bouton principal large', '#/seance'));
+  } else {
+    seance.append(el('p', 'aide', 'Séance du jour terminée. Revenez demain pour vos révisions.'));
+    const connus = new Set(cartes.map((c) => c.element));
+    if (contenu.elements.some((e) => !connus.has(e.id))) seance.append(lien('Apprendre 5 nouveautés de plus', 'bouton large', '#/seance-plus'));
+  }
+  vue.append(seance);
+
+  // --- Avancement par thème ---
+  const parElement = new Map();
+  for (const c of cartes) if (c.type === 'ecoute') parElement.set(c.element, c);
+  const themes = el('section', 'carte');
+  themes.append(el('h2', '', 'Thèmes'));
+  for (const t of contenu.themes) {
+    const vus = t.elements.filter((e) => parElement.has(e.id)).length;
+    const maitrises = t.elements.filter((e) => parElement.has(e.id) && estMaitrisee(parElement.get(e.id))).length;
+    const ligne = el('div', 'theme');
+    ligne.append(el('div', 'theme-titre', `${t.titre} (${t.niveau})`));
+    ligne.append(el('div', 'aide', `${vus} / ${t.elements.length} découverts · ${pluriel(maitrises, 'maîtrisé')}`));
+    const barre = el('div', 'barre');
+    const rempli = el('div', 'barre-rempli');
+    rempli.style.width = Math.round((vus / t.elements.length) * 100) + '%';
+    barre.append(rempli);
+    ligne.append(barre);
+    themes.append(ligne);
+  }
+  vue.append(themes);
+
+  // --- Outils ---
+  const outils = el('section', 'carte');
+  outils.append(el('h2', '', 'Outils'), lien('Banc d\'essai iPhone ›', 'lien-discret', '#/banc'));
+  vue.append(outils);
+}

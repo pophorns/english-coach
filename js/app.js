@@ -1,6 +1,9 @@
 // Point d'entrée : navigation entre les écrans, état du réseau,
 // installation du service worker et mise à jour de l'application.
 import { afficherBanc } from './banc.js';
+import { afficherAccueil } from './accueil.js';
+import { afficherSeance } from './seance.js';
+import { arreter } from './voix.js';
 
 const vue = document.getElementById('vue');
 document.getElementById('version').textContent = self.APP_VERSION;
@@ -8,26 +11,28 @@ document.getElementById('version').textContent = self.APP_VERSION;
 // ---------- Navigation (adresse du type #/banc) ----------
 const ecrans = {
   '/': afficherAccueil,
+  '/seance': afficherSeance,
+  '/seance-plus': (el) => afficherSeance(el, { supplement: 5 }),
   '/banc': afficherBanc,
 };
 
-function naviguer() {
+async function naviguer() {
   const chemin = location.hash.replace(/^#/, '') || '/';
+  arreter(); // coupe tout son en cours en changeant d'écran
   vue.innerHTML = '';
-  (ecrans[chemin] || afficherAccueil)(vue);
   window.scrollTo(0, 0);
+  try {
+    await (ecrans[chemin] || afficherAccueil)(vue);
+  } catch (e) {
+    console.error(e);
+    vue.innerHTML = '';
+    const p = document.createElement('p');
+    p.className = 'carte';
+    p.textContent = 'Une erreur est survenue : ' + (e && e.message ? e.message : e);
+    vue.append(p);
+  }
 }
 window.addEventListener('hashchange', naviguer);
-
-function afficherAccueil(el) {
-  el.innerHTML = `
-    <h1>Bienvenue</h1>
-    <p class="aide">Étape 1.0 : vérification de ce que l'iPhone permet. Les leçons arrivent à l'étape 1.1.</p>
-    <a class="carte lien-carte" href="#/banc">
-      <h2>Banc d'essai iPhone ›</h2>
-      <p class="aide">Micro, voix, son, stockage, hors-ligne, sauvegarde.</p>
-    </a>`;
-}
 
 // ---------- État du réseau ----------
 const pastille = document.getElementById('etat-reseau');

@@ -22,7 +22,7 @@ Puis ouvrir `http://localhost:8490`.
 ## Installer sur iPhone
 
 1. Ouvrir l'adresse du site dans **Safari**.
-2. Bouton Partager, puis **Sur l'écran d'accueil**.
+2. En bas, dans la barre d'adresse, toucher la petite icône à traits horizontaux à gauche de l'adresse, puis **Partager**, puis **Sur l'écran d'accueil**, puis **Ajouter** (chemin constaté sur iOS 27).
 3. Ouvrir l'application depuis son icône, une première fois avec du réseau.
 4. Elle fonctionne ensuite sans connexion.
 

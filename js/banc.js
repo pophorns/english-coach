@@ -470,7 +470,22 @@ function zoneRapport(parent) {
       b.textContent = 'Copie refusée : copiez le texte ci-dessous';
     }
   });
-  sec.querySelector('.actions').append(b);
+  // Envoi par la feuille de partage : sur iPhone, le cadre ne se sélectionne pas à la main.
+  const partager = document.createElement('button');
+  partager.textContent = 'Envoyer le rapport (partage)';
+  partager.addEventListener('click', async () => {
+    zone.value = construire();
+    if (!navigator.share) {
+      partager.textContent = 'Partage non disponible';
+      return;
+    }
+    try {
+      await navigator.share({ title: 'Rapport banc d\'essai', text: zone.value });
+    } catch (e) {
+      /* partage annulé : rien à faire */
+    }
+  });
+  sec.querySelector('.actions').append(b, partager);
   sec.append(zone);
   parent.append(sec);
 }
