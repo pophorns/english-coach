@@ -54,7 +54,8 @@ outils/               scripts Python de fabrication
 
 ## État
 
-- Étape 1.0 (coquille + banc d'essai) : écrite et vérifiée en local sur PC le 2026-12-19. Pas encore déployée ni testée sur l'iPhone (iPhone 14, iOS 27.2.1).
+- Étape 1.0 (coquille + banc d'essai) : écrite et vérifiée en local sur PC le 2026-12-19. Déployée le 2026-12-19 sur https://pophorns.github.io/english-coach/ (dépôt public `pophorns/english-coach`, GitHub Pages, branche `main`). Pas encore testée sur l'iPhone (iPhone 14, iOS 27.2.1) : attendre le rapport du banc d'essai.
+- Dépôt public : aucune donnée personnelle ni clé dans les fichiers ; commits signés avec l'adresse `noreply` de GitHub.
 - Suite : 1.1 vocabulaire A1 + FSRS, 1.2 test de positionnement, 1.3 tableau de bord + sauvegarde.
 
 ## Points à surveiller (relevés le 2026-12-19, rapports de bugs, non testés sur l'appareil)

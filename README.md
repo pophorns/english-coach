@@ -2,6 +2,8 @@
 
 Application web installable (PWA) d'apprentissage de l'anglais, qui fonctionne sans réseau.
 
+Adresse : https://pophorns.github.io/english-coach/ (dépôt public `pophorns/english-coach`, GitHub Pages sur la branche `main`).
+
 ## Essayer sur le PC
 
 ```powershell
@@ -14,7 +16,7 @@ Puis ouvrir `http://localhost:8490`.
 
 1. Augmenter le numéro dans `version.js`.
 2. Si un fichier a été ajouté, l'ajouter à la liste `FICHIERS` de `sw.js`.
-3. Envoyer les fichiers sur l'hébergement (procédure à compléter quand l'hébergement sera choisi).
+3. Envoyer les fichiers : `git add -A`, `git commit -m "…"`, `git push`. GitHub Pages republie le site en une minute environ.
 4. Sur le téléphone : ouvrir l'application avec du réseau, puis appuyer sur « Mettre à jour » quand le bandeau apparaît.
 
 ## Installer sur iPhone
