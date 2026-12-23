@@ -1,17 +1,31 @@
 // Audio de l'anglais : joue un fichier préenregistré s'il existe,
 // sinon fait lire le texte par la voix du téléphone (hors-ligne).
+import { lire, ecrire, supprimer } from './db.js';
 
 // Vraies voix américaines connues, par ordre de préférence. Les voix « gadgets »
 // de l'iPhone (Cloches, Zarvox, Murmure…) ne sont jamais choisies.
 const VOIX_PREFEREES = ['Samantha', 'Ava', 'Allison', 'Susan', 'Evan', 'Nathan', 'Tom', 'Aaron', 'Nicky', 'Zoe', 'Google US English', 'Microsoft Aria', 'Microsoft Jenny', 'Microsoft Zira', 'Microsoft David'];
 
+// Voix « gadgets » de l'iPhone, écartées de la liste proposée.
+const VOIX_GADGETS = ['Albert', 'Bad News', 'Bahh', 'Bells', 'Boing', 'Bubbles', 'Cellos', 'Good News', 'Jester', 'Organ', 'Superstar', 'Trinoids', 'Whisper', 'Wobble', 'Zarvox'];
+
 let voixChoisie = null;
 let lecteur = null;
+// Voix choisie par l'utilisateur dans l'écran « Voix » : { uri, nom }, ou null (choix automatique).
+let preference = null;
+
+const langue = (v) => (v.lang || '').replace('_', '-').toLowerCase();
 
 function choisirVoix() {
   if (!('speechSynthesis' in window)) return;
-  const toutes = speechSynthesis.getVoices().filter((v) => v.lang && v.lang.replace('_', '-').toLowerCase() === 'en-us');
+  const dispo = speechSynthesis.getVoices();
   voixChoisie = null;
+  if (preference) {
+    // La voix choisie peut avoir disparu (supprimée dans les réglages) : on retombe alors sur le choix automatique.
+    voixChoisie = dispo.find((v) => v.voiceURI === preference.uri) || dispo.find((v) => v.name === preference.nom) || null;
+    if (voixChoisie) return;
+  }
+  const toutes = dispo.filter((v) => langue(v) === 'en-us');
   for (const nom of VOIX_PREFEREES) {
     const v = toutes.find((x) => x.name.startsWith(nom));
     if (v) {
@@ -26,18 +40,51 @@ if ('speechSynthesis' in window) {
   speechSynthesis.addEventListener('voiceschanged', choisirVoix);
 }
 
+// Relit la préférence enregistrée au démarrage.
+const pret = lire('kv', 'voix')
+  .then((v) => {
+    preference = v || null;
+    choisirVoix();
+  })
+  .catch(() => {});
+
+// Voix anglaises du téléphone, américaines d'abord, sans les voix gadgets.
+export function listerVoix() {
+  if (!('speechSynthesis' in window)) return [];
+  return speechSynthesis
+    .getVoices()
+    .filter((v) => langue(v).startsWith('en') && !VOIX_GADGETS.some((g) => v.name.startsWith(g)))
+    .sort((a, b) => (langue(b) === 'en-us') - (langue(a) === 'en-us') || langue(a).localeCompare(langue(b)) || a.name.localeCompare(b.name));
+}
+
+// Voix utilisée en ce moment (objet du navigateur) et indication « choisie par l'utilisateur ».
+export async function voixActuelle() {
+  await pret;
+  if (!voixChoisie) choisirVoix();
+  return { voix: voixChoisie, choisie: !!preference && !!voixChoisie && (voixChoisie.voiceURI === preference.uri || voixChoisie.name === preference.nom) };
+}
+
+// Enregistre la voix choisie. Sans argument : retour au choix automatique.
+export async function choisir(voix = null) {
+  preference = voix ? { uri: voix.voiceURI, nom: voix.name } : null;
+  if (preference) await ecrire('kv', 'voix', preference);
+  else await supprimer('kv', 'voix');
+  choisirVoix();
+}
+
 export function arreter() {
   if ('speechSynthesis' in window) speechSynthesis.cancel();
   if (lecteur) lecteur.pause();
 }
 
-function lireParLaVoix(texte, lent) {
+function lireParLaVoix(texte, lent, voixForcee = null) {
   return new Promise((resolve) => {
     if (!('speechSynthesis' in window)) return resolve(false);
     if (!voixChoisie) choisirVoix();
+    const voix = voixForcee || voixChoisie;
     const u = new SpeechSynthesisUtterance(texte);
-    if (voixChoisie) u.voice = voixChoisie;
-    u.lang = 'en-US';
+    if (voix) u.voice = voix;
+    u.lang = voix ? voix.lang.replace('_', '-') : 'en-US';
     u.rate = lent ? 0.7 : 0.95;
     u.onend = () => resolve(true);
     u.onerror = () => resolve(false);
@@ -56,10 +103,17 @@ function lireFichier(chemin, lent) {
   });
 }
 
+// Fait entendre une voix précise, pour la comparer aux autres dans l'écran « Voix ».
+export function essayer(voix, texte) {
+  arreter();
+  return lireParLaVoix(texte, false, voix);
+}
+
 // Dit un texte anglais. « fichier » (facultatif) est le chemin d'un audio préenregistré.
 // Renvoie une promesse terminée à la fin de la lecture. Ne lève jamais d'erreur.
 export async function dire(texte, { lent = false, fichier = null } = {}) {
   arreter();
+  await pret;
   if (fichier && (await lireFichier(fichier, lent))) return true;
   return lireParLaVoix(texte, lent);
 }

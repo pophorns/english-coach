@@ -25,6 +25,7 @@ const FICHIERS = [
   'js/parcours.js',
   'js/positionnement.js',
   'js/niveau.js',
+  'js/reglage-voix.js',
   'content/index.json',
   'content/a1/conversation.json',
   'content/a1/aeroport.json',

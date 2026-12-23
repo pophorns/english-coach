@@ -92,6 +92,6 @@ export async function afficherAccueil(vue) {
 
   // --- Outils ---
   const outils = el('section', 'carte');
-  outils.append(el('h2', '', 'Outils'), lien('Banc d\'essai iPhone ›', 'lien-discret', '#/banc'));
+  outils.append(el('h2', '', 'Outils'), lien('Changer la voix ›', 'lien-discret', '#/voix'), el('br'), lien('Banc d\'essai iPhone ›', 'lien-discret', '#/banc'));
   vue.append(outils);
 }

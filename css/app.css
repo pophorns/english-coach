@@ -143,3 +143,7 @@ button.petit { min-height: 36px; font-size: 14px; margin-top: 6px; }
 .choix { display: flex; flex-direction: column; gap: 8px; margin-top: 12px; }
 .choix-bouton { text-align: left; min-height: 52px; font-size: 17px; line-height: 1.3; padding: 10px 14px; }
 .choix-bouton.discret { color: var(--doux); text-align: center; }
+
+/* ---------- Choix de la voix (1.5) ---------- */
+.voix-ligne { margin-top: 14px; padding-top: 10px; border-top: 1px solid rgba(128, 128, 128, 0.25); }
+.voix-ligne .actions { margin: 4px 0 0; }
