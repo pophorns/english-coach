@@ -30,3 +30,33 @@ There's a mistake on my bill. | Il y a une erreur sur ma facture.
 I didn't have anything from the minibar. | Je n'ai rien pris dans le minibar.
 Is the front desk open all night? | La réception est-elle ouverte toute la nuit ?
 We really enjoyed our stay. | Nous avons beaucoup apprécié notre séjour.
+I booked a room online. | J'ai réservé une chambre en ligne.
+Here is my confirmation number. | Voici mon numéro de confirmation.
+Could I see your ID, please? | Pourrais-je voir votre pièce d'identité, s'il vous plaît ?
+Could you fill out this form? | Pourriez-vous remplir ce formulaire ?
+Your room is on the third floor. | Votre chambre est au troisième étage.
+Is early check-in possible? | Est-il possible d'arriver plus tôt ?
+Could I have a late check-out? | Pourrais-je libérer la chambre plus tard ?
+I'd like a quiet room. | Je voudrais une chambre calme.
+Does the room have a view? | La chambre a-t-elle une vue ?
+Is there a safe in the room? | Y a-t-il un coffre dans la chambre ?
+The key card doesn't work. | La carte de la chambre ne fonctionne pas.
+The TV isn't working. | La télévision ne marche pas.
+The light in the bathroom is broken. | La lumière de la salle de bains est cassée.
+The room hasn't been cleaned. | La chambre n'a pas été nettoyée.
+Could you send someone to fix it? | Pourriez-vous envoyer quelqu'un pour le réparer ?
+Could I have another pillow? | Pourrais-je avoir un autre oreiller ?
+Where is breakfast served? | Où est servi le petit-déjeuner ?
+Is room service available? | Y a-t-il un service en chambre ?
+Do you have a laundry service? | Avez-vous un service de blanchisserie ?
+Is the pool open? | La piscine est-elle ouverte ?
+How do I get to the airport from here? | Comment aller à l'aéroport d'ici ?
+Is there a shuttle to the airport? | Y a-t-il une navette pour l'aéroport ?
+Could you book a table for us? | Pourriez-vous nous réserver une table ?
+Do you have a map of the city? | Avez-vous un plan de la ville ?
+Can I pay in cash? | Puis-je payer en espèces ?
+Is tax included? | Les taxes sont-elles incluses ?
+Could you charge it to my room? | Pourriez-vous le mettre sur ma note ?
+I'm checking out tomorrow morning. | Je pars demain matin.
+I left something in my room. | J'ai laissé quelque chose dans ma chambre.
+Thank you for your help. | Merci pour votre aide.

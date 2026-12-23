@@ -1,48 +1,438 @@
 {
-  "schema": 1,
-  "id": "conv",
-  "niveau": "A1",
-  "titre": "Conversation courante",
-  "elements": [
-    { "id": "conv-001", "en": "Hello", "fr": "Bonjour", "ex_en": "Hello, my name is Richard.", "ex_fr": "Bonjour, je m'appelle Richard." },
-    { "id": "conv-002", "en": "Good morning", "fr": "Bonjour (le matin)", "ex_en": "Good morning! Did you sleep well?", "ex_fr": "Bonjour ! Avez-vous bien dormi ?" },
-    { "id": "conv-003", "en": "Good evening", "fr": "Bonsoir", "ex_en": "Good evening. A table for two, please.", "ex_fr": "Bonsoir. Une table pour deux, s'il vous plaît." },
-    { "id": "conv-004", "en": "Goodbye", "fr": "Au revoir", "ex_en": "Goodbye, see you tomorrow.", "ex_fr": "Au revoir, à demain." },
-    { "id": "conv-005", "en": "See you later", "fr": "À plus tard", "ex_en": "I have to go. See you later!", "ex_fr": "Je dois y aller. À plus tard !" },
-    { "id": "conv-006", "en": "Please", "fr": "S'il vous plaît", "ex_en": "A coffee, please.", "ex_fr": "Un café, s'il vous plaît." },
-    { "id": "conv-007", "en": "Thank you", "fr": "Merci", "ex_en": "Thank you for your help.", "ex_fr": "Merci pour votre aide." },
-    { "id": "conv-008", "en": "You're welcome", "fr": "De rien", "ex_en": "You're welcome. It was a pleasure.", "ex_fr": "De rien. C'était un plaisir." },
-    { "id": "conv-009", "en": "Excuse me", "fr": "Excusez-moi (pour attirer l'attention)", "ex_en": "Excuse me, where is the restroom?", "ex_fr": "Excusez-moi, où sont les toilettes ?" },
-    { "id": "conv-010", "en": "I'm sorry", "fr": "Je suis désolé", "ex_en": "I'm sorry, I'm late.", "ex_fr": "Je suis désolé, je suis en retard." },
-    { "id": "conv-011", "en": "Yes", "fr": "Oui", "ex_en": "Yes, I would like that.", "ex_fr": "Oui, j'aimerais bien." },
-    { "id": "conv-012", "en": "No", "fr": "Non", "ex_en": "No, thank you.", "ex_fr": "Non, merci." },
-    { "id": "conv-013", "en": "Maybe", "fr": "Peut-être", "ex_en": "Maybe tomorrow.", "ex_fr": "Peut-être demain." },
-    { "id": "conv-014", "en": "How are you?", "fr": "Comment allez-vous ?", "ex_en": "Hi Anna, how are you?", "ex_fr": "Salut Anna, comment vas-tu ?" },
-    { "id": "conv-015", "en": "I'm fine", "fr": "Je vais bien", "ex_en": "I'm fine, thank you. And you?", "ex_fr": "Je vais bien, merci. Et vous ?" },
-    { "id": "conv-016", "en": "What's your name?", "fr": "Comment vous appelez-vous ?", "ex_en": "Hello! What's your name?", "ex_fr": "Bonjour ! Comment vous appelez-vous ?" },
-    { "id": "conv-017", "en": "My name is Richard", "fr": "Je m'appelle Richard", "ex_en": "My name is Richard. I'm from France.", "ex_fr": "Je m'appelle Richard. Je viens de France." },
-    { "id": "conv-018", "en": "Nice to meet you", "fr": "Enchanté", "ex_en": "Nice to meet you, Anna.", "ex_fr": "Enchanté, Anna." },
-    { "id": "conv-019", "en": "Where are you from?", "fr": "D'où venez-vous ?", "ex_en": "Your accent is nice. Where are you from?", "ex_fr": "Votre accent est joli. D'où venez-vous ?" },
-    { "id": "conv-020", "en": "I'm from France", "fr": "Je viens de France", "ex_en": "I'm from France, near Paris.", "ex_fr": "Je viens de France, près de Paris." },
-    { "id": "conv-021", "en": "I don't understand", "fr": "Je ne comprends pas", "ex_en": "I'm sorry, I don't understand.", "ex_fr": "Je suis désolé, je ne comprends pas." },
-    { "id": "conv-022", "en": "Can you repeat that?", "fr": "Pouvez-vous répéter ?", "ex_en": "Can you repeat that, please?", "ex_fr": "Pouvez-vous répéter, s'il vous plaît ?" },
-    { "id": "conv-023", "en": "Can you speak more slowly?", "fr": "Pouvez-vous parler plus lentement ?", "ex_en": "Can you speak more slowly, please?", "ex_fr": "Pouvez-vous parler plus lentement, s'il vous plaît ?" },
-    { "id": "conv-024", "en": "I speak a little English", "fr": "Je parle un peu anglais", "ex_en": "I speak a little English, but I'm learning.", "ex_fr": "Je parle un peu anglais, mais j'apprends." },
-    { "id": "conv-025", "en": "What does this mean?", "fr": "Qu'est-ce que ça veut dire ?", "ex_en": "What does this word mean?", "ex_fr": "Que veut dire ce mot ?" },
-    { "id": "conv-026", "en": "How do you say this in English?", "fr": "Comment dit-on ça en anglais ?", "ex_en": "Excuse me, how do you say this in English?", "ex_fr": "Excusez-moi, comment dit-on ça en anglais ?" },
-    { "id": "conv-027", "en": "I don't know", "fr": "Je ne sais pas", "ex_en": "I don't know the answer.", "ex_fr": "Je ne connais pas la réponse." },
-    { "id": "conv-028", "en": "Of course", "fr": "Bien sûr", "ex_en": "Of course, you can sit here.", "ex_fr": "Bien sûr, vous pouvez vous asseoir ici." },
-    { "id": "conv-029", "en": "No problem", "fr": "Pas de problème", "ex_en": "No problem, take your time.", "ex_fr": "Pas de problème, prenez votre temps." },
-    { "id": "conv-030", "en": "I need help", "fr": "J'ai besoin d'aide", "ex_en": "Excuse me, I need help.", "ex_fr": "Excusez-moi, j'ai besoin d'aide." },
-    { "id": "conv-031", "en": "Can you help me?", "fr": "Pouvez-vous m'aider ?", "ex_en": "Can you help me with my bag?", "ex_fr": "Pouvez-vous m'aider avec mon sac ?" },
-    { "id": "conv-032", "en": "Where is the train station?", "fr": "Où est la gare ?", "ex_en": "Excuse me, where is the train station?", "ex_fr": "Excusez-moi, où est la gare ?" },
-    { "id": "conv-033", "en": "How much is it?", "fr": "Combien ça coûte ?", "ex_en": "How much is it for one night?", "ex_fr": "Combien ça coûte pour une nuit ?" },
-    { "id": "conv-034", "en": "What time is it?", "fr": "Quelle heure est-il ?", "ex_en": "Excuse me, what time is it?", "ex_fr": "Excusez-moi, quelle heure est-il ?" },
-    { "id": "conv-035", "en": "today", "fr": "aujourd'hui", "ex_en": "I'm very busy today.", "ex_fr": "Je suis très occupé aujourd'hui." },
-    { "id": "conv-036", "en": "tomorrow", "fr": "demain", "ex_en": "We leave tomorrow morning.", "ex_fr": "Nous partons demain matin." },
-    { "id": "conv-037", "en": "yesterday", "fr": "hier", "ex_en": "I arrived yesterday.", "ex_fr": "Je suis arrivé hier." },
-    { "id": "conv-038", "en": "now", "fr": "maintenant", "ex_en": "I have to leave now.", "ex_fr": "Je dois partir maintenant." },
-    { "id": "conv-039", "en": "I would like a glass of water", "fr": "Je voudrais un verre d'eau", "ex_en": "I would like a glass of water, please.", "ex_fr": "Je voudrais un verre d'eau, s'il vous plaît." },
-    { "id": "conv-040", "en": "Have a nice day", "fr": "Bonne journée", "ex_en": "Thank you, have a nice day!", "ex_fr": "Merci, bonne journée !" }
-  ]
+ "schema": 1,
+ "id": "conv",
+ "niveau": "A1",
+ "titre": "Conversation courante",
+ "elements": [
+  {
+   "id": "conv-001",
+   "en": "Hello",
+   "fr": "Bonjour",
+   "ex_en": "Hello, my name is Richard.",
+   "ex_fr": "Bonjour, je m'appelle Richard."
+  },
+  {
+   "id": "conv-002",
+   "en": "Good morning",
+   "fr": "Bonjour (le matin)",
+   "ex_en": "Good morning! Did you sleep well?",
+   "ex_fr": "Bonjour ! Avez-vous bien dormi ?"
+  },
+  {
+   "id": "conv-003",
+   "en": "Good evening",
+   "fr": "Bonsoir",
+   "ex_en": "Good evening. A table for two, please.",
+   "ex_fr": "Bonsoir. Une table pour deux, s'il vous plaît."
+  },
+  {
+   "id": "conv-004",
+   "en": "Goodbye",
+   "fr": "Au revoir",
+   "ex_en": "Goodbye, see you tomorrow.",
+   "ex_fr": "Au revoir, à demain."
+  },
+  {
+   "id": "conv-005",
+   "en": "See you later",
+   "fr": "À plus tard",
+   "ex_en": "I have to go. See you later!",
+   "ex_fr": "Je dois y aller. À plus tard !"
+  },
+  {
+   "id": "conv-006",
+   "en": "Please",
+   "fr": "S'il vous plaît",
+   "ex_en": "A coffee, please.",
+   "ex_fr": "Un café, s'il vous plaît."
+  },
+  {
+   "id": "conv-007",
+   "en": "Thank you",
+   "fr": "Merci",
+   "ex_en": "Thank you for your help.",
+   "ex_fr": "Merci pour votre aide."
+  },
+  {
+   "id": "conv-008",
+   "en": "You're welcome",
+   "fr": "De rien",
+   "ex_en": "You're welcome. It was a pleasure.",
+   "ex_fr": "De rien. C'était un plaisir."
+  },
+  {
+   "id": "conv-009",
+   "en": "Excuse me",
+   "fr": "Excusez-moi (pour attirer l'attention)",
+   "ex_en": "Excuse me, where is the restroom?",
+   "ex_fr": "Excusez-moi, où sont les toilettes ?"
+  },
+  {
+   "id": "conv-010",
+   "en": "I'm sorry",
+   "fr": "Je suis désolé",
+   "ex_en": "I'm sorry, I'm late.",
+   "ex_fr": "Je suis désolé, je suis en retard."
+  },
+  {
+   "id": "conv-011",
+   "en": "Yes",
+   "fr": "Oui",
+   "ex_en": "Yes, I would like that.",
+   "ex_fr": "Oui, j'aimerais bien."
+  },
+  {
+   "id": "conv-012",
+   "en": "No",
+   "fr": "Non",
+   "ex_en": "No, thank you.",
+   "ex_fr": "Non, merci."
+  },
+  {
+   "id": "conv-013",
+   "en": "Maybe",
+   "fr": "Peut-être",
+   "ex_en": "Maybe tomorrow.",
+   "ex_fr": "Peut-être demain."
+  },
+  {
+   "id": "conv-014",
+   "en": "How are you?",
+   "fr": "Comment allez-vous ?",
+   "ex_en": "Hi Anna, how are you?",
+   "ex_fr": "Salut Anna, comment vas-tu ?"
+  },
+  {
+   "id": "conv-015",
+   "en": "I'm fine",
+   "fr": "Je vais bien",
+   "ex_en": "I'm fine, thank you. And you?",
+   "ex_fr": "Je vais bien, merci. Et vous ?"
+  },
+  {
+   "id": "conv-016",
+   "en": "What's your name?",
+   "fr": "Comment vous appelez-vous ?",
+   "ex_en": "Hello! What's your name?",
+   "ex_fr": "Bonjour ! Comment vous appelez-vous ?"
+  },
+  {
+   "id": "conv-017",
+   "en": "My name is Richard",
+   "fr": "Je m'appelle Richard",
+   "ex_en": "My name is Richard. I'm from France.",
+   "ex_fr": "Je m'appelle Richard. Je viens de France."
+  },
+  {
+   "id": "conv-018",
+   "en": "Nice to meet you",
+   "fr": "Enchanté",
+   "ex_en": "Nice to meet you, Anna.",
+   "ex_fr": "Enchanté, Anna."
+  },
+  {
+   "id": "conv-019",
+   "en": "Where are you from?",
+   "fr": "D'où venez-vous ?",
+   "ex_en": "Your accent is nice. Where are you from?",
+   "ex_fr": "Votre accent est joli. D'où venez-vous ?"
+  },
+  {
+   "id": "conv-020",
+   "en": "I'm from France",
+   "fr": "Je viens de France",
+   "ex_en": "I'm from France, near Paris.",
+   "ex_fr": "Je viens de France, près de Paris."
+  },
+  {
+   "id": "conv-021",
+   "en": "I don't understand",
+   "fr": "Je ne comprends pas",
+   "ex_en": "I'm sorry, I don't understand.",
+   "ex_fr": "Je suis désolé, je ne comprends pas."
+  },
+  {
+   "id": "conv-022",
+   "en": "Can you repeat that?",
+   "fr": "Pouvez-vous répéter ?",
+   "ex_en": "Can you repeat that, please?",
+   "ex_fr": "Pouvez-vous répéter, s'il vous plaît ?"
+  },
+  {
+   "id": "conv-023",
+   "en": "Can you speak more slowly?",
+   "fr": "Pouvez-vous parler plus lentement ?",
+   "ex_en": "Can you speak more slowly, please?",
+   "ex_fr": "Pouvez-vous parler plus lentement, s'il vous plaît ?"
+  },
+  {
+   "id": "conv-024",
+   "en": "I speak a little English",
+   "fr": "Je parle un peu anglais",
+   "ex_en": "I speak a little English, but I'm learning.",
+   "ex_fr": "Je parle un peu anglais, mais j'apprends."
+  },
+  {
+   "id": "conv-025",
+   "en": "What does this mean?",
+   "fr": "Qu'est-ce que ça veut dire ?",
+   "ex_en": "What does this word mean?",
+   "ex_fr": "Que veut dire ce mot ?"
+  },
+  {
+   "id": "conv-026",
+   "en": "How do you say this in English?",
+   "fr": "Comment dit-on ça en anglais ?",
+   "ex_en": "Excuse me, how do you say this in English?",
+   "ex_fr": "Excusez-moi, comment dit-on ça en anglais ?"
+  },
+  {
+   "id": "conv-027",
+   "en": "I don't know",
+   "fr": "Je ne sais pas",
+   "ex_en": "I don't know the answer.",
+   "ex_fr": "Je ne connais pas la réponse."
+  },
+  {
+   "id": "conv-028",
+   "en": "Of course",
+   "fr": "Bien sûr",
+   "ex_en": "Of course, you can sit here.",
+   "ex_fr": "Bien sûr, vous pouvez vous asseoir ici."
+  },
+  {
+   "id": "conv-029",
+   "en": "No problem",
+   "fr": "Pas de problème",
+   "ex_en": "No problem, take your time.",
+   "ex_fr": "Pas de problème, prenez votre temps."
+  },
+  {
+   "id": "conv-030",
+   "en": "I need help",
+   "fr": "J'ai besoin d'aide",
+   "ex_en": "Excuse me, I need help.",
+   "ex_fr": "Excusez-moi, j'ai besoin d'aide."
+  },
+  {
+   "id": "conv-031",
+   "en": "Can you help me?",
+   "fr": "Pouvez-vous m'aider ?",
+   "ex_en": "Can you help me with my bag?",
+   "ex_fr": "Pouvez-vous m'aider avec mon sac ?"
+  },
+  {
+   "id": "conv-032",
+   "en": "Where is the train station?",
+   "fr": "Où est la gare ?",
+   "ex_en": "Excuse me, where is the train station?",
+   "ex_fr": "Excusez-moi, où est la gare ?"
+  },
+  {
+   "id": "conv-033",
+   "en": "How much is it?",
+   "fr": "Combien ça coûte ?",
+   "ex_en": "How much is it for one night?",
+   "ex_fr": "Combien ça coûte pour une nuit ?"
+  },
+  {
+   "id": "conv-034",
+   "en": "What time is it?",
+   "fr": "Quelle heure est-il ?",
+   "ex_en": "Excuse me, what time is it?",
+   "ex_fr": "Excusez-moi, quelle heure est-il ?"
+  },
+  {
+   "id": "conv-035",
+   "en": "today",
+   "fr": "aujourd'hui",
+   "ex_en": "I'm very busy today.",
+   "ex_fr": "Je suis très occupé aujourd'hui."
+  },
+  {
+   "id": "conv-036",
+   "en": "tomorrow",
+   "fr": "demain",
+   "ex_en": "We leave tomorrow morning.",
+   "ex_fr": "Nous partons demain matin."
+  },
+  {
+   "id": "conv-037",
+   "en": "yesterday",
+   "fr": "hier",
+   "ex_en": "I arrived yesterday.",
+   "ex_fr": "Je suis arrivé hier."
+  },
+  {
+   "id": "conv-038",
+   "en": "now",
+   "fr": "maintenant",
+   "ex_en": "I have to leave now.",
+   "ex_fr": "Je dois partir maintenant."
+  },
+  {
+   "id": "conv-039",
+   "en": "I would like a glass of water",
+   "fr": "Je voudrais un verre d'eau",
+   "ex_en": "I would like a glass of water, please.",
+   "ex_fr": "Je voudrais un verre d'eau, s'il vous plaît."
+  },
+  {
+   "id": "conv-040",
+   "en": "Have a nice day",
+   "fr": "Bonne journée",
+   "ex_en": "Thank you, have a nice day!",
+   "ex_fr": "Merci, bonne journée !"
+  },
+  {
+   "id": "conv-041",
+   "en": "Good afternoon.",
+   "fr": "Bon après-midi."
+  },
+  {
+   "id": "conv-042",
+   "en": "Good night.",
+   "fr": "Bonne nuit."
+  },
+  {
+   "id": "conv-043",
+   "en": "See you tomorrow.",
+   "fr": "À demain."
+  },
+  {
+   "id": "conv-044",
+   "en": "How's it going?",
+   "fr": "Comment ça va ?"
+  },
+  {
+   "id": "conv-045",
+   "en": "Not bad, thanks.",
+   "fr": "Pas mal, merci."
+  },
+  {
+   "id": "conv-046",
+   "en": "And you?",
+   "fr": "Et vous ?"
+  },
+  {
+   "id": "conv-047",
+   "en": "Do you speak French?",
+   "fr": "Parlez-vous français ?"
+  },
+  {
+   "id": "conv-048",
+   "en": "I'm French.",
+   "fr": "Je suis français."
+  },
+  {
+   "id": "conv-049",
+   "en": "I live in Paris.",
+   "fr": "J'habite à Paris."
+  },
+  {
+   "id": "conv-050",
+   "en": "How old are you?",
+   "fr": "Quel âge avez-vous ?"
+  },
+  {
+   "id": "conv-051",
+   "en": "I'm on vacation.",
+   "fr": "Je suis en vacances."
+  },
+  {
+   "id": "conv-052",
+   "en": "I'm here for work.",
+   "fr": "Je suis ici pour le travail."
+  },
+  {
+   "id": "conv-053",
+   "en": "Where is the restroom?",
+   "fr": "Où sont les toilettes ?"
+  },
+  {
+   "id": "conv-054",
+   "en": "Is it far?",
+   "fr": "Est-ce loin ?"
+  },
+  {
+   "id": "conv-055",
+   "en": "It's over there.",
+   "fr": "C'est là-bas."
+  },
+  {
+   "id": "conv-056",
+   "en": "What is this?",
+   "fr": "Qu'est-ce que c'est ?"
+  },
+  {
+   "id": "conv-057",
+   "en": "I like it.",
+   "fr": "Ça me plaît."
+  },
+  {
+   "id": "conv-058",
+   "en": "I don't like it.",
+   "fr": "Ça ne me plaît pas."
+  },
+  {
+   "id": "conv-059",
+   "en": "I'm thirsty.",
+   "fr": "J'ai soif."
+  },
+  {
+   "id": "conv-060",
+   "en": "I'm cold.",
+   "fr": "J'ai froid."
+  },
+  {
+   "id": "conv-061",
+   "en": "Just a moment, please.",
+   "fr": "Un instant, je vous prie."
+  },
+  {
+   "id": "conv-062",
+   "en": "That's right.",
+   "fr": "C'est exact."
+  },
+  {
+   "id": "conv-063",
+   "en": "I think so.",
+   "fr": "Je crois que oui."
+  },
+  {
+   "id": "conv-064",
+   "en": "I don't think so.",
+   "fr": "Je ne crois pas."
+  },
+  {
+   "id": "conv-065",
+   "en": "Me too.",
+   "fr": "Moi aussi."
+  },
+  {
+   "id": "conv-066",
+   "en": "Really?",
+   "fr": "Vraiment ?"
+  },
+  {
+   "id": "conv-067",
+   "en": "What happened?",
+   "fr": "Que s'est-il passé ?"
+  },
+  {
+   "id": "conv-068",
+   "en": "Do you have a pen?",
+   "fr": "Avez-vous un stylo ?"
+  },
+  {
+   "id": "conv-069",
+   "en": "Could you write it down?",
+   "fr": "Pourriez-vous l'écrire ?"
+  },
+  {
+   "id": "conv-070",
+   "en": "Good luck!",
+   "fr": "Bonne chance !"
+  }
+ ]
 }

@@ -153,6 +153,156 @@
    "id": "trans-030",
    "en": "How long does it take to get there?",
    "fr": "Combien de temps faut-il pour y aller ?"
+  },
+  {
+   "id": "trans-031",
+   "en": "A round-trip ticket to Boston, please.",
+   "fr": "Un aller-retour pour Boston, s'il vous plaît."
+  },
+  {
+   "id": "trans-032",
+   "en": "How much is a one-way ticket?",
+   "fr": "Combien coûte un aller simple ?"
+  },
+  {
+   "id": "trans-033",
+   "en": "Is this the right platform for New York?",
+   "fr": "Est-ce le bon quai pour New York ?"
+  },
+  {
+   "id": "trans-034",
+   "en": "Does this train stop in Philadelphia?",
+   "fr": "Ce train s'arrête-t-il à Philadelphie ?"
+  },
+  {
+   "id": "trans-035",
+   "en": "How many stops is it?",
+   "fr": "C'est à combien d'arrêts ?"
+  },
+  {
+   "id": "trans-036",
+   "en": "What's the next stop?",
+   "fr": "Quel est le prochain arrêt ?"
+  },
+  {
+   "id": "trans-037",
+   "en": "I need to get off here.",
+   "fr": "Je dois descendre ici."
+  },
+  {
+   "id": "trans-038",
+   "en": "Which bus goes to the beach?",
+   "fr": "Quel bus va à la plage ?"
+  },
+  {
+   "id": "trans-039",
+   "en": "How often do the buses run?",
+   "fr": "Les bus passent tous les combien ?"
+  },
+  {
+   "id": "trans-040",
+   "en": "When is the last train?",
+   "fr": "À quelle heure est le dernier train ?"
+  },
+  {
+   "id": "trans-041",
+   "en": "Is it within walking distance?",
+   "fr": "Peut-on y aller à pied ?"
+  },
+  {
+   "id": "trans-042",
+   "en": "Cross the street and keep going.",
+   "fr": "Traversez la rue et continuez."
+  },
+  {
+   "id": "trans-043",
+   "en": "Take the second street on the right.",
+   "fr": "Prenez la deuxième rue à droite."
+  },
+  {
+   "id": "trans-044",
+   "en": "It's across from the post office.",
+   "fr": "C'est en face de la poste."
+  },
+  {
+   "id": "trans-045",
+   "en": "It's two blocks from here.",
+   "fr": "C'est à deux rues d'ici."
+  },
+  {
+   "id": "trans-046",
+   "en": "You're going the wrong way.",
+   "fr": "Vous allez dans le mauvais sens."
+  },
+  {
+   "id": "trans-047",
+   "en": "Turn around and go back.",
+   "fr": "Faites demi-tour et revenez."
+  },
+  {
+   "id": "trans-048",
+   "en": "Can I pay with my phone?",
+   "fr": "Puis-je payer avec mon téléphone ?"
+  },
+  {
+   "id": "trans-049",
+   "en": "Could you turn on the meter?",
+   "fr": "Pourriez-vous mettre le compteur ?"
+  },
+  {
+   "id": "trans-050",
+   "en": "Can you wait for me here?",
+   "fr": "Pouvez-vous m'attendre ici ?"
+  },
+  {
+   "id": "trans-051",
+   "en": "I'd like to return the car tomorrow.",
+   "fr": "Je voudrais rendre la voiture demain."
+  },
+  {
+   "id": "trans-052",
+   "en": "Do I need to fill up the tank?",
+   "fr": "Dois-je faire le plein ?"
+  },
+  {
+   "id": "trans-053",
+   "en": "Fill it up, please.",
+   "fr": "Le plein, s'il vous plaît."
+  },
+  {
+   "id": "trans-054",
+   "en": "Is this a toll road?",
+   "fr": "Est-ce une route à péage ?"
+  },
+  {
+   "id": "trans-055",
+   "en": "What's the speed limit here?",
+   "fr": "Quelle est la limitation de vitesse ici ?"
+  },
+  {
+   "id": "trans-056",
+   "en": "I got a parking ticket.",
+   "fr": "J'ai eu une amende de stationnement."
+  },
+  {
+   "id": "trans-057",
+   "en": "The road is closed.",
+   "fr": "La route est fermée."
+  },
+  {
+   "id": "trans-058",
+   "en": "We're stuck in traffic.",
+   "fr": "Nous sommes coincés dans les embouteillages."
+  },
+  {
+   "id": "trans-059",
+   "en": "Can you drop me off at the station?",
+   "fr": "Pouvez-vous me déposer à la gare ?"
+  },
+  {
+   "id": "trans-060",
+   "en": "I'll pick you up at six.",
+   "fr": "Je passe vous prendre à six heures."
   }
  ]
 }

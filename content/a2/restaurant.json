@@ -153,6 +153,156 @@
    "id": "resto-030",
    "en": "Enjoy your meal!",
    "fr": "Bon appétit !"
+  },
+  {
+   "id": "resto-031",
+   "en": "I'd like to book a table for four at eight.",
+   "fr": "Je voudrais réserver une table pour quatre à vingt heures."
+  },
+  {
+   "id": "resto-032",
+   "en": "Do you have a table by the window?",
+   "fr": "Avez-vous une table près de la fenêtre ?"
+  },
+  {
+   "id": "resto-033",
+   "en": "Can we sit outside?",
+   "fr": "Pouvons-nous nous asseoir dehors ?"
+  },
+  {
+   "id": "resto-034",
+   "en": "Is this table free?",
+   "fr": "Cette table est-elle libre ?"
+  },
+  {
+   "id": "resto-035",
+   "en": "What's in this dish?",
+   "fr": "Qu'y a-t-il dans ce plat ?"
+  },
+  {
+   "id": "resto-036",
+   "en": "What comes with it?",
+   "fr": "Avec quoi est-ce servi ?"
+  },
+  {
+   "id": "resto-037",
+   "en": "I'll have the same.",
+   "fr": "Je vais prendre la même chose."
+  },
+  {
+   "id": "resto-038",
+   "en": "Could I have it without onions?",
+   "fr": "Pourrais-je l'avoir sans oignons ?"
+  },
+  {
+   "id": "resto-039",
+   "en": "Can I have the dressing on the side?",
+   "fr": "Puis-je avoir la sauce à part ?"
+  },
+  {
+   "id": "resto-040",
+   "en": "I'd like it medium.",
+   "fr": "Je le voudrais à point."
+  },
+  {
+   "id": "resto-041",
+   "en": "A glass of red wine, please.",
+   "fr": "Un verre de vin rouge, s'il vous plaît."
+  },
+  {
+   "id": "resto-042",
+   "en": "Could we see the wine list?",
+   "fr": "Pourrions-nous voir la carte des vins ?"
+  },
+  {
+   "id": "resto-043",
+   "en": "Can I get a refill?",
+   "fr": "Puis-je être resservi ?"
+  },
+  {
+   "id": "resto-044",
+   "en": "Could I have some ice?",
+   "fr": "Pourrais-je avoir des glaçons ?"
+  },
+  {
+   "id": "resto-045",
+   "en": "We're still waiting for our drinks.",
+   "fr": "Nous attendons toujours nos boissons."
+  },
+  {
+   "id": "resto-046",
+   "en": "Could you bring us some napkins?",
+   "fr": "Pourriez-vous nous apporter des serviettes en papier ?"
+  },
+  {
+   "id": "resto-047",
+   "en": "Could I have another fork?",
+   "fr": "Pourrais-je avoir une autre fourchette ?"
+  },
+  {
+   "id": "resto-048",
+   "en": "Is everything all right?",
+   "fr": "Tout se passe bien ?"
+  },
+  {
+   "id": "resto-049",
+   "en": "It's a little too salty.",
+   "fr": "C'est un peu trop salé."
+  },
+  {
+   "id": "resto-050",
+   "en": "Could you heat this up?",
+   "fr": "Pourriez-vous réchauffer ceci ?"
+  },
+  {
+   "id": "resto-051",
+   "en": "We'd like to share a dessert.",
+   "fr": "Nous aimerions partager un dessert."
+  },
+  {
+   "id": "resto-052",
+   "en": "Just a coffee, please.",
+   "fr": "Juste un café, s'il vous plaît."
+  },
+  {
+   "id": "resto-053",
+   "en": "Can I take the leftovers home?",
+   "fr": "Puis-je emporter les restes ?"
+  },
+  {
+   "id": "resto-054",
+   "en": "Could I have a box for this?",
+   "fr": "Pourrais-je avoir une boîte pour ceci ?"
+  },
+  {
+   "id": "resto-055",
+   "en": "It's on me.",
+   "fr": "C'est moi qui invite."
+  },
+  {
+   "id": "resto-056",
+   "en": "Let's split the bill.",
+   "fr": "Partageons l'addition."
+  },
+  {
+   "id": "resto-057",
+   "en": "Do you take reservations?",
+   "fr": "Prenez-vous les réservations ?"
+  },
+  {
+   "id": "resto-058",
+   "en": "What time do you close?",
+   "fr": "À quelle heure fermez-vous ?"
+  },
+  {
+   "id": "resto-059",
+   "en": "Is there a restroom here?",
+   "fr": "Y a-t-il des toilettes ici ?"
+  },
+  {
+   "id": "resto-060",
+   "en": "We had a great time, thank you.",
+   "fr": "Nous avons passé un très bon moment, merci."
   }
  ]
 }

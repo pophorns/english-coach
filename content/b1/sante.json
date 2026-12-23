@@ -153,6 +153,156 @@
    "id": "sante-030",
    "en": "Help!",
    "fr": "Au secours !"
+  },
+  {
+   "id": "sante-031",
+   "en": "I have a cold.",
+   "fr": "J'ai un rhume."
+  },
+  {
+   "id": "sante-032",
+   "en": "I think I have the flu.",
+   "fr": "Je crois que j'ai la grippe."
+  },
+  {
+   "id": "sante-033",
+   "en": "I have a runny nose.",
+   "fr": "J'ai le nez qui coule."
+  },
+  {
+   "id": "sante-034",
+   "en": "I feel nauseous.",
+   "fr": "J'ai la nausée."
+  },
+  {
+   "id": "sante-035",
+   "en": "I threw up last night.",
+   "fr": "J'ai vomi cette nuit."
+  },
+  {
+   "id": "sante-036",
+   "en": "My back hurts.",
+   "fr": "J'ai mal au dos."
+  },
+  {
+   "id": "sante-037",
+   "en": "I have a toothache.",
+   "fr": "J'ai mal aux dents."
+  },
+  {
+   "id": "sante-038",
+   "en": "I can't sleep.",
+   "fr": "Je n'arrive pas à dormir."
+  },
+  {
+   "id": "sante-039",
+   "en": "I have trouble breathing.",
+   "fr": "J'ai du mal à respirer."
+  },
+  {
+   "id": "sante-040",
+   "en": "I have chest pain.",
+   "fr": "J'ai une douleur dans la poitrine."
+  },
+  {
+   "id": "sante-041",
+   "en": "I'm diabetic.",
+   "fr": "Je suis diabétique."
+  },
+  {
+   "id": "sante-042",
+   "en": "I have high blood pressure.",
+   "fr": "J'ai de la tension."
+  },
+  {
+   "id": "sante-043",
+   "en": "I'm pregnant.",
+   "fr": "Je suis enceinte."
+  },
+  {
+   "id": "sante-044",
+   "en": "How long have you had this pain?",
+   "fr": "Depuis quand avez-vous cette douleur ?"
+  },
+  {
+   "id": "sante-045",
+   "en": "It started two days ago.",
+   "fr": "Cela a commencé il y a deux jours."
+  },
+  {
+   "id": "sante-046",
+   "en": "Are you taking any medication?",
+   "fr": "Prenez-vous des médicaments ?"
+  },
+  {
+   "id": "sante-047",
+   "en": "I need a painkiller.",
+   "fr": "J'ai besoin d'un antidouleur."
+  },
+  {
+   "id": "sante-048",
+   "en": "Do you have something for a cough?",
+   "fr": "Avez-vous quelque chose contre la toux ?"
+  },
+  {
+   "id": "sante-049",
+   "en": "Are there any side effects?",
+   "fr": "Y a-t-il des effets secondaires ?"
+  },
+  {
+   "id": "sante-050",
+   "en": "Take it with food.",
+   "fr": "Prenez-le en mangeant."
+  },
+  {
+   "id": "sante-051",
+   "en": "I need to see a dentist.",
+   "fr": "J'ai besoin de voir un dentiste."
+  },
+  {
+   "id": "sante-052",
+   "en": "I think I broke my arm.",
+   "fr": "Je crois que je me suis cassé le bras."
+  },
+  {
+   "id": "sante-053",
+   "en": "I burned my hand.",
+   "fr": "Je me suis brûlé la main."
+  },
+  {
+   "id": "sante-054",
+   "en": "He fainted.",
+   "fr": "Il s'est évanoui."
+  },
+  {
+   "id": "sante-055",
+   "en": "She's bleeding.",
+   "fr": "Elle saigne."
+  },
+  {
+   "id": "sante-056",
+   "en": "Where is the emergency room?",
+   "fr": "Où sont les urgences ?"
+  },
+  {
+   "id": "sante-057",
+   "en": "My car was broken into.",
+   "fr": "On a forcé ma voiture."
+  },
+  {
+   "id": "sante-058",
+   "en": "I've been robbed.",
+   "fr": "On m'a volé."
+  },
+  {
+   "id": "sante-059",
+   "en": "I locked myself out.",
+   "fr": "Je me suis enfermé dehors."
+  },
+  {
+   "id": "sante-060",
+   "en": "Is there a doctor who speaks French?",
+   "fr": "Y a-t-il un médecin qui parle français ?"
   }
  ]
 }

@@ -30,3 +30,33 @@ I'll send out the minutes this afternoon. | J'enverrai le compte rendu cet aprè
 Are we all on the same page? | Sommes-nous tous sur la même longueur d'onde ?
 Is there anything else we need to discuss? | Y a-t-il autre chose dont nous devons discuter ?
 Thanks, everyone. That was very productive. | Merci à tous. C'était très productif.
+Is everyone here? | Tout le monde est-il là ?
+Let's wait a few more minutes. | Attendons encore quelques minutes.
+Shall we begin? | Pouvons-nous commencer ?
+Let me introduce our new colleague. | Permettez-moi de présenter notre nouveau collègue.
+First, I'd like to give you an update. | D'abord, j'aimerais faire un point d'avancement.
+Where do we stand on this project? | Où en sommes-nous sur ce projet ?
+Can you see my screen? | Voyez-vous mon écran ?
+Could you speak up a little? | Pourriez-vous parler un peu plus fort ?
+Sorry, I was on mute. | Désolé, mon micro était coupé.
+Go ahead, please. | Allez-y, je vous en prie.
+Let me finish, please. | Laissez-moi terminer, s'il vous plaît.
+Does anyone have any questions? | Quelqu'un a-t-il des questions ?
+What are the next steps? | Quelles sont les prochaines étapes ?
+We need to make a decision today. | Nous devons prendre une décision aujourd'hui.
+Let's take a vote. | Passons au vote.
+I'm in favor of this proposal. | Je suis favorable à cette proposition.
+I have some concerns about the cost. | J'ai quelques réserves sur le coût.
+That's outside the scope of this meeting. | Cela sort du cadre de cette réunion.
+Let's take this offline. | Voyons cela en dehors de la réunion.
+Can we take a short break? | Pouvons-nous faire une courte pause ?
+We'll have to postpone the launch. | Nous allons devoir reporter le lancement.
+Who is in charge of this task? | Qui est responsable de cette tâche ?
+I'll take the lead on this. | Je prends ce sujet en main.
+Could you send me the slides? | Pourriez-vous m'envoyer les diapositives ?
+I'll keep you updated. | Je vous tiendrai informés.
+Let's set a date for the next meeting. | Fixons une date pour la prochaine réunion.
+I need to leave a little early. | Je dois partir un peu plus tôt.
+Sorry, I have to take this call. | Désolé, je dois prendre cet appel.
+We've covered everything. | Nous avons tout passé en revue.
+Let's wrap up. | Concluons.

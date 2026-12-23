@@ -30,3 +30,33 @@ I'm feeling much better today. | Je me sens beaucoup mieux aujourd'hui.
 Is it serious? | Est-ce grave ?
 I'd like to make an appointment. | Je voudrais prendre rendez-vous.
 Help! | Au secours !
+I have a cold. | J'ai un rhume.
+I think I have the flu. | Je crois que j'ai la grippe.
+I have a runny nose. | J'ai le nez qui coule.
+I feel nauseous. | J'ai la nausée.
+I threw up last night. | J'ai vomi cette nuit.
+My back hurts. | J'ai mal au dos.
+I have a toothache. | J'ai mal aux dents.
+I can't sleep. | Je n'arrive pas à dormir.
+I have trouble breathing. | J'ai du mal à respirer.
+I have chest pain. | J'ai une douleur dans la poitrine.
+I'm diabetic. | Je suis diabétique.
+I have high blood pressure. | J'ai de la tension.
+I'm pregnant. | Je suis enceinte.
+How long have you had this pain? | Depuis quand avez-vous cette douleur ?
+It started two days ago. | Cela a commencé il y a deux jours.
+Are you taking any medication? | Prenez-vous des médicaments ?
+I need a painkiller. | J'ai besoin d'un antidouleur.
+Do you have something for a cough? | Avez-vous quelque chose contre la toux ?
+Are there any side effects? | Y a-t-il des effets secondaires ?
+Take it with food. | Prenez-le en mangeant.
+I need to see a dentist. | J'ai besoin de voir un dentiste.
+I think I broke my arm. | Je crois que je me suis cassé le bras.
+I burned my hand. | Je me suis brûlé la main.
+He fainted. | Il s'est évanoui.
+She's bleeding. | Elle saigne.
+Where is the emergency room? | Où sont les urgences ?
+My car was broken into. | On a forcé ma voiture.
+I've been robbed. | On m'a volé.
+I locked myself out. | Je me suis enfermé dehors.
+Is there a doctor who speaks French? | Y a-t-il un médecin qui parle français ?

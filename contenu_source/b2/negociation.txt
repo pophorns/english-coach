@@ -30,3 +30,33 @@ We're willing to compromise on the delivery date. | Nous sommes prêts à faire 
 Could you give me a rough estimate? | Pourriez-vous me donner une estimation approximative ?
 Prices are likely to go up next year. | Les prix vont probablement augmenter l'an prochain.
 I'll think it over and let you know. | Je vais y réfléchir et je vous tiens au courant.
+Revenue is up five percent year over year. | Le chiffre d'affaires est en hausse de cinq pour cent sur un an.
+Costs have gone up by a third. | Les coûts ont augmenté d'un tiers.
+The margin is too thin. | La marge est trop faible.
+We're operating at a loss. | Nous travaillons à perte.
+The numbers don't add up. | Les chiffres ne collent pas.
+We're roughly two million short. | Il nous manque environ deux millions.
+Demand has leveled off. | La demande s'est stabilisée.
+Sales peaked in December. | Les ventes ont atteint leur maximum en décembre.
+The price includes shipping. | Le prix comprend la livraison.
+Is that price before or after tax? | Ce prix est-il hors taxes ou toutes taxes comprises ?
+Can you match their offer? | Pouvez-vous vous aligner sur leur offre ?
+We were hoping for a lower price. | Nous espérions un prix plus bas.
+That's the best we can do. | C'est le mieux que nous puissions faire.
+What if we ordered twice as many? | Et si nous en commandions deux fois plus ?
+We need a firm commitment. | Il nous faut un engagement ferme.
+We'd need a deposit up front. | Il nous faudrait un acompte à l'avance.
+We can deliver within two weeks. | Nous pouvons livrer sous deux semaines.
+There's a penalty for late delivery. | Il y a une pénalité en cas de retard de livraison.
+That's a deal breaker for us. | C'est un point bloquant pour nous.
+Let's go over the terms one more time. | Reprenons les conditions une dernière fois.
+I'm not authorized to go any lower. | Je ne suis pas autorisé à descendre plus bas.
+We need to get approval from legal. | Il nous faut l'accord du service juridique.
+Can you send us a quote by Monday? | Pouvez-vous nous envoyer un devis d'ici lundi ?
+The offer is valid for thirty days. | L'offre est valable trente jours.
+We're looking for a long-term partnership. | Nous cherchons un partenariat à long terme.
+Both sides will have to give a little. | Chacun devra faire un effort.
+Let's not rush into anything. | Ne nous précipitons pas.
+We're close to an agreement. | Nous sommes proches d'un accord.
+I think we can work something out. | Je pense que nous pouvons trouver un arrangement.
+It's a pleasure doing business with you. | C'est un plaisir de travailler avec vous.

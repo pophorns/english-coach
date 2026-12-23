@@ -73,6 +73,7 @@ outils/               scripts Python de fabrication
 - Version 1.1.0 (2026-12-19) : révisions FSRS-6 et séance du jour. Rejetée telle quelle par Richard : contenu trop élémentaire (80 expressions A1) et pas de test de niveau.
 - Version 1.2.0 (2026-12-19) : test de niveau adaptatif, bouton « Je connais déjà », 12 thèmes et 380 éléments de A1 à B2 (quotidien, voyage, professionnel). 32 tests automatiques. Vérifiée en local sur PC. À tester sur l'iPhone.
 - Version 1.3.0 (2026-12-23) : séance par thème depuis l'accueil (`#/theme/<id>`), tous niveaux, hors quota de nouveautés du jour ; bouton « Continuer ce thème ». Vérifiée en local sur PC. Version 1.3.1 : le test de niveau garde les cartes des thèmes ouverts depuis l'accueil (liste `themesChoisis`, notée à l'ouverture d'un thème à partir de la 1.3.1).
+- Version 1.4.0 (2026-12-23) : 30 phrases de plus par thème, 740 éléments au total (70 par thème A1, 60 pour les autres). Les ajouts A1 sont faits directement dans les JSON, à la fin.
 - Site : https://pophorns.github.io/english-coach/ (dépôt public `pophorns/english-coach`, GitHub Pages, branche `main`). Aucune donnée personnelle ni clé dans les fichiers ; commits avec l'adresse `noreply` de GitHub.
 - Suite : grossir le contenu au niveau trouvé par le test (plusieurs centaines d'éléments par niveau, dialogues à écouter), audio préenregistré (outil à choisir avec Richard), grammaire, conjugaison, compréhension orale, tableau de bord + sauvegarde.
 

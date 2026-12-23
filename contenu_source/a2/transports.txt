@@ -30,3 +30,33 @@ I missed my train. | J'ai raté mon train.
 The train is running twenty minutes late. | Le train a vingt minutes de retard.
 Where can I park? | Où puis-je me garer ?
 How long does it take to get there? | Combien de temps faut-il pour y aller ?
+A round-trip ticket to Boston, please. | Un aller-retour pour Boston, s'il vous plaît.
+How much is a one-way ticket? | Combien coûte un aller simple ?
+Is this the right platform for New York? | Est-ce le bon quai pour New York ?
+Does this train stop in Philadelphia? | Ce train s'arrête-t-il à Philadelphie ?
+How many stops is it? | C'est à combien d'arrêts ?
+What's the next stop? | Quel est le prochain arrêt ?
+I need to get off here. | Je dois descendre ici.
+Which bus goes to the beach? | Quel bus va à la plage ?
+How often do the buses run? | Les bus passent tous les combien ?
+When is the last train? | À quelle heure est le dernier train ?
+Is it within walking distance? | Peut-on y aller à pied ?
+Cross the street and keep going. | Traversez la rue et continuez.
+Take the second street on the right. | Prenez la deuxième rue à droite.
+It's across from the post office. | C'est en face de la poste.
+It's two blocks from here. | C'est à deux rues d'ici.
+You're going the wrong way. | Vous allez dans le mauvais sens.
+Turn around and go back. | Faites demi-tour et revenez.
+Can I pay with my phone? | Puis-je payer avec mon téléphone ?
+Could you turn on the meter? | Pourriez-vous mettre le compteur ?
+Can you wait for me here? | Pouvez-vous m'attendre ici ?
+I'd like to return the car tomorrow. | Je voudrais rendre la voiture demain.
+Do I need to fill up the tank? | Dois-je faire le plein ?
+Fill it up, please. | Le plein, s'il vous plaît.
+Is this a toll road? | Est-ce une route à péage ?
+What's the speed limit here? | Quelle est la limitation de vitesse ici ?
+I got a parking ticket. | J'ai eu une amende de stationnement.
+The road is closed. | La route est fermée.
+We're stuck in traffic. | Nous sommes coincés dans les embouteillages.
+Can you drop me off at the station? | Pouvez-vous me déposer à la gare ?
+I'll pick you up at six. | Je passe vous prendre à six heures.

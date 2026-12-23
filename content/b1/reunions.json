@@ -153,6 +153,156 @@
    "id": "reun-030",
    "en": "Thanks, everyone. That was very productive.",
    "fr": "Merci à tous. C'était très productif."
+  },
+  {
+   "id": "reun-031",
+   "en": "Is everyone here?",
+   "fr": "Tout le monde est-il là ?"
+  },
+  {
+   "id": "reun-032",
+   "en": "Let's wait a few more minutes.",
+   "fr": "Attendons encore quelques minutes."
+  },
+  {
+   "id": "reun-033",
+   "en": "Shall we begin?",
+   "fr": "Pouvons-nous commencer ?"
+  },
+  {
+   "id": "reun-034",
+   "en": "Let me introduce our new colleague.",
+   "fr": "Permettez-moi de présenter notre nouveau collègue."
+  },
+  {
+   "id": "reun-035",
+   "en": "First, I'd like to give you an update.",
+   "fr": "D'abord, j'aimerais faire un point d'avancement."
+  },
+  {
+   "id": "reun-036",
+   "en": "Where do we stand on this project?",
+   "fr": "Où en sommes-nous sur ce projet ?"
+  },
+  {
+   "id": "reun-037",
+   "en": "Can you see my screen?",
+   "fr": "Voyez-vous mon écran ?"
+  },
+  {
+   "id": "reun-038",
+   "en": "Could you speak up a little?",
+   "fr": "Pourriez-vous parler un peu plus fort ?"
+  },
+  {
+   "id": "reun-039",
+   "en": "Sorry, I was on mute.",
+   "fr": "Désolé, mon micro était coupé."
+  },
+  {
+   "id": "reun-040",
+   "en": "Go ahead, please.",
+   "fr": "Allez-y, je vous en prie."
+  },
+  {
+   "id": "reun-041",
+   "en": "Let me finish, please.",
+   "fr": "Laissez-moi terminer, s'il vous plaît."
+  },
+  {
+   "id": "reun-042",
+   "en": "Does anyone have any questions?",
+   "fr": "Quelqu'un a-t-il des questions ?"
+  },
+  {
+   "id": "reun-043",
+   "en": "What are the next steps?",
+   "fr": "Quelles sont les prochaines étapes ?"
+  },
+  {
+   "id": "reun-044",
+   "en": "We need to make a decision today.",
+   "fr": "Nous devons prendre une décision aujourd'hui."
+  },
+  {
+   "id": "reun-045",
+   "en": "Let's take a vote.",
+   "fr": "Passons au vote."
+  },
+  {
+   "id": "reun-046",
+   "en": "I'm in favor of this proposal.",
+   "fr": "Je suis favorable à cette proposition."
+  },
+  {
+   "id": "reun-047",
+   "en": "I have some concerns about the cost.",
+   "fr": "J'ai quelques réserves sur le coût."
+  },
+  {
+   "id": "reun-048",
+   "en": "That's outside the scope of this meeting.",
+   "fr": "Cela sort du cadre de cette réunion."
+  },
+  {
+   "id": "reun-049",
+   "en": "Let's take this offline.",
+   "fr": "Voyons cela en dehors de la réunion."
+  },
+  {
+   "id": "reun-050",
+   "en": "Can we take a short break?",
+   "fr": "Pouvons-nous faire une courte pause ?"
+  },
+  {
+   "id": "reun-051",
+   "en": "We'll have to postpone the launch.",
+   "fr": "Nous allons devoir reporter le lancement."
+  },
+  {
+   "id": "reun-052",
+   "en": "Who is in charge of this task?",
+   "fr": "Qui est responsable de cette tâche ?"
+  },
+  {
+   "id": "reun-053",
+   "en": "I'll take the lead on this.",
+   "fr": "Je prends ce sujet en main."
+  },
+  {
+   "id": "reun-054",
+   "en": "Could you send me the slides?",
+   "fr": "Pourriez-vous m'envoyer les diapositives ?"
+  },
+  {
+   "id": "reun-055",
+   "en": "I'll keep you updated.",
+   "fr": "Je vous tiendrai informés."
+  },
+  {
+   "id": "reun-056",
+   "en": "Let's set a date for the next meeting.",
+   "fr": "Fixons une date pour la prochaine réunion."
+  },
+  {
+   "id": "reun-057",
+   "en": "I need to leave a little early.",
+   "fr": "Je dois partir un peu plus tôt."
+  },
+  {
+   "id": "reun-058",
+   "en": "Sorry, I have to take this call.",
+   "fr": "Désolé, je dois prendre cet appel."
+  },
+  {
+   "id": "reun-059",
+   "en": "We've covered everything.",
+   "fr": "Nous avons tout passé en revue."
+  },
+  {
+   "id": "reun-060",
+   "en": "Let's wrap up.",
+   "fr": "Concluons."
   }
  ]
 }

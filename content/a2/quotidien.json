@@ -153,6 +153,156 @@
    "id": "quot-030",
    "en": "Take care!",
    "fr": "Prenez soin de vous !"
+  },
+  {
+   "id": "quot-031",
+   "en": "What time do you get up?",
+   "fr": "À quelle heure vous levez-vous ?"
+  },
+  {
+   "id": "quot-032",
+   "en": "I usually get up at seven.",
+   "fr": "Je me lève généralement à sept heures."
+  },
+  {
+   "id": "quot-033",
+   "en": "I go to work by car.",
+   "fr": "Je vais au travail en voiture."
+  },
+  {
+   "id": "quot-034",
+   "en": "I have to go grocery shopping.",
+   "fr": "Je dois aller faire les courses."
+  },
+  {
+   "id": "quot-035",
+   "en": "Whose turn is it to cook?",
+   "fr": "C'est à qui de faire la cuisine ?"
+  },
+  {
+   "id": "quot-036",
+   "en": "Can you give me a hand?",
+   "fr": "Pouvez-vous me donner un coup de main ?"
+  },
+  {
+   "id": "quot-037",
+   "en": "I'm going to bed early tonight.",
+   "fr": "Je vais me coucher tôt ce soir."
+  },
+  {
+   "id": "quot-038",
+   "en": "Did you have a good day?",
+   "fr": "Avez-vous passé une bonne journée ?"
+  },
+  {
+   "id": "quot-039",
+   "en": "What did you do yesterday?",
+   "fr": "Qu'avez-vous fait hier ?"
+  },
+  {
+   "id": "quot-040",
+   "en": "We stayed home and watched a movie.",
+   "fr": "Nous sommes restés à la maison et avons regardé un film."
+  },
+  {
+   "id": "quot-041",
+   "en": "I'm busy right now.",
+   "fr": "Je suis occupé en ce moment."
+  },
+  {
+   "id": "quot-042",
+   "en": "I'll be right back.",
+   "fr": "Je reviens tout de suite."
+  },
+  {
+   "id": "quot-043",
+   "en": "I forgot my keys.",
+   "fr": "J'ai oublié mes clés."
+  },
+  {
+   "id": "quot-044",
+   "en": "My phone is dead.",
+   "fr": "Mon téléphone n'a plus de batterie."
+  },
+  {
+   "id": "quot-045",
+   "en": "Can I borrow your charger?",
+   "fr": "Puis-je emprunter votre chargeur ?"
+  },
+  {
+   "id": "quot-046",
+   "en": "Where did you buy it?",
+   "fr": "Où l'avez-vous acheté ?"
+  },
+  {
+   "id": "quot-047",
+   "en": "Do you take credit cards?",
+   "fr": "Acceptez-vous les cartes bancaires ?"
+  },
+  {
+   "id": "quot-048",
+   "en": "I'd like to return this.",
+   "fr": "Je voudrais rendre cet article."
+  },
+  {
+   "id": "quot-049",
+   "en": "Is this on sale?",
+   "fr": "Est-ce en promotion ?"
+  },
+  {
+   "id": "quot-050",
+   "en": "Where is the fitting room?",
+   "fr": "Où est la cabine d'essayage ?"
+  },
+  {
+   "id": "quot-051",
+   "en": "It doesn't fit.",
+   "fr": "Ce n'est pas la bonne taille."
+  },
+  {
+   "id": "quot-052",
+   "en": "How was your weekend?",
+   "fr": "Comment s'est passé votre week-end ?"
+  },
+  {
+   "id": "quot-053",
+   "en": "We went to the beach.",
+   "fr": "Nous sommes allés à la plage."
+  },
+  {
+   "id": "quot-054",
+   "en": "I have a day off tomorrow.",
+   "fr": "J'ai un jour de congé demain."
+  },
+  {
+   "id": "quot-055",
+   "en": "What's the weather like?",
+   "fr": "Quel temps fait-il ?"
+  },
+  {
+   "id": "quot-056",
+   "en": "It's freezing outside.",
+   "fr": "Il gèle dehors."
+  },
+  {
+   "id": "quot-057",
+   "en": "Do you have any plans tonight?",
+   "fr": "Avez-vous quelque chose de prévu ce soir ?"
+  },
+  {
+   "id": "quot-058",
+   "en": "Let me know when you're ready.",
+   "fr": "Dites-moi quand vous êtes prêt."
+  },
+  {
+   "id": "quot-059",
+   "en": "I'm on my way.",
+   "fr": "Je suis en route."
+  },
+  {
+   "id": "quot-060",
+   "en": "See you in a bit.",
+   "fr": "À tout à l'heure."
   }
  ]
 }

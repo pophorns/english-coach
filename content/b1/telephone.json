@@ -153,6 +153,156 @@
    "id": "tel-030",
    "en": "Thanks in advance for your help.",
    "fr": "Merci d'avance pour votre aide."
+  },
+  {
+   "id": "tel-031",
+   "en": "Hello, this is Richard speaking.",
+   "fr": "Bonjour, Richard à l'appareil."
+  },
+  {
+   "id": "tel-032",
+   "en": "Is this a good time to talk?",
+   "fr": "Est-ce le bon moment pour parler ?"
+  },
+  {
+   "id": "tel-033",
+   "en": "I'm returning your call.",
+   "fr": "Je vous rappelle suite à votre appel."
+  },
+  {
+   "id": "tel-034",
+   "en": "I tried to reach you yesterday.",
+   "fr": "J'ai essayé de vous joindre hier."
+  },
+  {
+   "id": "tel-035",
+   "en": "Can you hear me now?",
+   "fr": "M'entendez-vous maintenant ?"
+  },
+  {
+   "id": "tel-036",
+   "en": "Could you say that again?",
+   "fr": "Pourriez-vous répéter ?"
+  },
+  {
+   "id": "tel-037",
+   "en": "We got cut off.",
+   "fr": "Nous avons été coupés."
+  },
+  {
+   "id": "tel-038",
+   "en": "The line is busy.",
+   "fr": "La ligne est occupée."
+  },
+  {
+   "id": "tel-039",
+   "en": "He's on another call.",
+   "fr": "Il est déjà en ligne."
+  },
+  {
+   "id": "tel-040",
+   "en": "She's in a meeting right now.",
+   "fr": "Elle est en réunion en ce moment."
+  },
+  {
+   "id": "tel-041",
+   "en": "Can I take a message?",
+   "fr": "Puis-je prendre un message ?"
+  },
+  {
+   "id": "tel-042",
+   "en": "I'll let him know you called.",
+   "fr": "Je lui dirai que vous avez appelé."
+  },
+  {
+   "id": "tel-043",
+   "en": "What's the best number to reach you?",
+   "fr": "À quel numéro peut-on vous joindre ?"
+  },
+  {
+   "id": "tel-044",
+   "en": "I'll text you the address.",
+   "fr": "Je vous envoie l'adresse par SMS."
+  },
+  {
+   "id": "tel-045",
+   "en": "Let's set up a call for next week.",
+   "fr": "Organisons un appel la semaine prochaine."
+  },
+  {
+   "id": "tel-046",
+   "en": "I'll send you a calendar invite.",
+   "fr": "Je vous envoie une invitation pour l'agenda."
+  },
+  {
+   "id": "tel-047",
+   "en": "Did you get my email?",
+   "fr": "Avez-vous reçu mon e-mail ?"
+  },
+  {
+   "id": "tel-048",
+   "en": "It must have gone to your spam folder.",
+   "fr": "Il a dû arriver dans vos courriers indésirables."
+  },
+  {
+   "id": "tel-049",
+   "en": "I can't open the attachment.",
+   "fr": "Je n'arrive pas à ouvrir la pièce jointe."
+  },
+  {
+   "id": "tel-050",
+   "en": "Could you resend it?",
+   "fr": "Pourriez-vous le renvoyer ?"
+  },
+  {
+   "id": "tel-051",
+   "en": "I've copied my manager on this email.",
+   "fr": "J'ai mis mon responsable en copie de cet e-mail."
+  },
+  {
+   "id": "tel-052",
+   "en": "As discussed on the phone, here is the quote.",
+   "fr": "Comme convenu par téléphone, voici le devis."
+  },
+  {
+   "id": "tel-053",
+   "en": "I'm writing to confirm our appointment.",
+   "fr": "Je vous écris pour confirmer notre rendez-vous."
+  },
+  {
+   "id": "tel-054",
+   "en": "I'd like to reschedule our meeting.",
+   "fr": "J'aimerais déplacer notre réunion."
+  },
+  {
+   "id": "tel-055",
+   "en": "Unfortunately, I won't be able to attend.",
+   "fr": "Malheureusement, je ne pourrai pas être présent."
+  },
+  {
+   "id": "tel-056",
+   "en": "I apologize for the inconvenience.",
+   "fr": "Veuillez m'excuser pour la gêne occasionnée."
+  },
+  {
+   "id": "tel-057",
+   "en": "Feel free to call me anytime.",
+   "fr": "N'hésitez pas à m'appeler à tout moment."
+  },
+  {
+   "id": "tel-058",
+   "en": "I'd appreciate a quick answer.",
+   "fr": "J'apprécierais une réponse rapide."
+  },
+  {
+   "id": "tel-059",
+   "en": "Best regards.",
+   "fr": "Cordialement."
+  },
+  {
+   "id": "tel-060",
+   "en": "Talk to you soon.",
+   "fr": "À bientôt."
   }
  ]
 }

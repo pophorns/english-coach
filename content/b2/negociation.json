@@ -153,6 +153,156 @@
    "id": "nego-030",
    "en": "I'll think it over and let you know.",
    "fr": "Je vais y réfléchir et je vous tiens au courant."
+  },
+  {
+   "id": "nego-031",
+   "en": "Revenue is up five percent year over year.",
+   "fr": "Le chiffre d'affaires est en hausse de cinq pour cent sur un an."
+  },
+  {
+   "id": "nego-032",
+   "en": "Costs have gone up by a third.",
+   "fr": "Les coûts ont augmenté d'un tiers."
+  },
+  {
+   "id": "nego-033",
+   "en": "The margin is too thin.",
+   "fr": "La marge est trop faible."
+  },
+  {
+   "id": "nego-034",
+   "en": "We're operating at a loss.",
+   "fr": "Nous travaillons à perte."
+  },
+  {
+   "id": "nego-035",
+   "en": "The numbers don't add up.",
+   "fr": "Les chiffres ne collent pas."
+  },
+  {
+   "id": "nego-036",
+   "en": "We're roughly two million short.",
+   "fr": "Il nous manque environ deux millions."
+  },
+  {
+   "id": "nego-037",
+   "en": "Demand has leveled off.",
+   "fr": "La demande s'est stabilisée."
+  },
+  {
+   "id": "nego-038",
+   "en": "Sales peaked in December.",
+   "fr": "Les ventes ont atteint leur maximum en décembre."
+  },
+  {
+   "id": "nego-039",
+   "en": "The price includes shipping.",
+   "fr": "Le prix comprend la livraison."
+  },
+  {
+   "id": "nego-040",
+   "en": "Is that price before or after tax?",
+   "fr": "Ce prix est-il hors taxes ou toutes taxes comprises ?"
+  },
+  {
+   "id": "nego-041",
+   "en": "Can you match their offer?",
+   "fr": "Pouvez-vous vous aligner sur leur offre ?"
+  },
+  {
+   "id": "nego-042",
+   "en": "We were hoping for a lower price.",
+   "fr": "Nous espérions un prix plus bas."
+  },
+  {
+   "id": "nego-043",
+   "en": "That's the best we can do.",
+   "fr": "C'est le mieux que nous puissions faire."
+  },
+  {
+   "id": "nego-044",
+   "en": "What if we ordered twice as many?",
+   "fr": "Et si nous en commandions deux fois plus ?"
+  },
+  {
+   "id": "nego-045",
+   "en": "We need a firm commitment.",
+   "fr": "Il nous faut un engagement ferme."
+  },
+  {
+   "id": "nego-046",
+   "en": "We'd need a deposit up front.",
+   "fr": "Il nous faudrait un acompte à l'avance."
+  },
+  {
+   "id": "nego-047",
+   "en": "We can deliver within two weeks.",
+   "fr": "Nous pouvons livrer sous deux semaines."
+  },
+  {
+   "id": "nego-048",
+   "en": "There's a penalty for late delivery.",
+   "fr": "Il y a une pénalité en cas de retard de livraison."
+  },
+  {
+   "id": "nego-049",
+   "en": "That's a deal breaker for us.",
+   "fr": "C'est un point bloquant pour nous."
+  },
+  {
+   "id": "nego-050",
+   "en": "Let's go over the terms one more time.",
+   "fr": "Reprenons les conditions une dernière fois."
+  },
+  {
+   "id": "nego-051",
+   "en": "I'm not authorized to go any lower.",
+   "fr": "Je ne suis pas autorisé à descendre plus bas."
+  },
+  {
+   "id": "nego-052",
+   "en": "We need to get approval from legal.",
+   "fr": "Il nous faut l'accord du service juridique."
+  },
+  {
+   "id": "nego-053",
+   "en": "Can you send us a quote by Monday?",
+   "fr": "Pouvez-vous nous envoyer un devis d'ici lundi ?"
+  },
+  {
+   "id": "nego-054",
+   "en": "The offer is valid for thirty days.",
+   "fr": "L'offre est valable trente jours."
+  },
+  {
+   "id": "nego-055",
+   "en": "We're looking for a long-term partnership.",
+   "fr": "Nous cherchons un partenariat à long terme."
+  },
+  {
+   "id": "nego-056",
+   "en": "Both sides will have to give a little.",
+   "fr": "Chacun devra faire un effort."
+  },
+  {
+   "id": "nego-057",
+   "en": "Let's not rush into anything.",
+   "fr": "Ne nous précipitons pas."
+  },
+  {
+   "id": "nego-058",
+   "en": "We're close to an agreement.",
+   "fr": "Nous sommes proches d'un accord."
+  },
+  {
+   "id": "nego-059",
+   "en": "I think we can work something out.",
+   "fr": "Je pense que nous pouvons trouver un arrangement."
+  },
+  {
+   "id": "nego-060",
+   "en": "It's a pleasure doing business with you.",
+   "fr": "C'est un plaisir de travailler avec vous."
   }
  ]
 }

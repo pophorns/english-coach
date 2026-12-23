@@ -30,3 +30,33 @@ I'd like a coffee to go. | Je voudrais un café à emporter.
 How long is the wait? | Combien de temps faut-il attendre ?
 What's today's special? | Quel est le plat du jour ?
 Enjoy your meal! | Bon appétit !
+I'd like to book a table for four at eight. | Je voudrais réserver une table pour quatre à vingt heures.
+Do you have a table by the window? | Avez-vous une table près de la fenêtre ?
+Can we sit outside? | Pouvons-nous nous asseoir dehors ?
+Is this table free? | Cette table est-elle libre ?
+What's in this dish? | Qu'y a-t-il dans ce plat ?
+What comes with it? | Avec quoi est-ce servi ?
+I'll have the same. | Je vais prendre la même chose.
+Could I have it without onions? | Pourrais-je l'avoir sans oignons ?
+Can I have the dressing on the side? | Puis-je avoir la sauce à part ?
+I'd like it medium. | Je le voudrais à point.
+A glass of red wine, please. | Un verre de vin rouge, s'il vous plaît.
+Could we see the wine list? | Pourrions-nous voir la carte des vins ?
+Can I get a refill? | Puis-je être resservi ?
+Could I have some ice? | Pourrais-je avoir des glaçons ?
+We're still waiting for our drinks. | Nous attendons toujours nos boissons.
+Could you bring us some napkins? | Pourriez-vous nous apporter des serviettes en papier ?
+Could I have another fork? | Pourrais-je avoir une autre fourchette ?
+Is everything all right? | Tout se passe bien ?
+It's a little too salty. | C'est un peu trop salé.
+Could you heat this up? | Pourriez-vous réchauffer ceci ?
+We'd like to share a dessert. | Nous aimerions partager un dessert.
+Just a coffee, please. | Juste un café, s'il vous plaît.
+Can I take the leftovers home? | Puis-je emporter les restes ?
+Could I have a box for this? | Pourrais-je avoir une boîte pour ceci ?
+It's on me. | C'est moi qui invite.
+Let's split the bill. | Partageons l'addition.
+Do you take reservations? | Prenez-vous les réservations ?
+What time do you close? | À quelle heure fermez-vous ?
+Is there a restroom here? | Y a-t-il des toilettes ici ?
+We had a great time, thank you. | Nous avons passé un très bon moment, merci.

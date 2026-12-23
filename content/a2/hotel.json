@@ -153,6 +153,156 @@
    "id": "hotel-030",
    "en": "We really enjoyed our stay.",
    "fr": "Nous avons beaucoup apprécié notre séjour."
+  },
+  {
+   "id": "hotel-031",
+   "en": "I booked a room online.",
+   "fr": "J'ai réservé une chambre en ligne."
+  },
+  {
+   "id": "hotel-032",
+   "en": "Here is my confirmation number.",
+   "fr": "Voici mon numéro de confirmation."
+  },
+  {
+   "id": "hotel-033",
+   "en": "Could I see your ID, please?",
+   "fr": "Pourrais-je voir votre pièce d'identité, s'il vous plaît ?"
+  },
+  {
+   "id": "hotel-034",
+   "en": "Could you fill out this form?",
+   "fr": "Pourriez-vous remplir ce formulaire ?"
+  },
+  {
+   "id": "hotel-035",
+   "en": "Your room is on the third floor.",
+   "fr": "Votre chambre est au troisième étage."
+  },
+  {
+   "id": "hotel-036",
+   "en": "Is early check-in possible?",
+   "fr": "Est-il possible d'arriver plus tôt ?"
+  },
+  {
+   "id": "hotel-037",
+   "en": "Could I have a late check-out?",
+   "fr": "Pourrais-je libérer la chambre plus tard ?"
+  },
+  {
+   "id": "hotel-038",
+   "en": "I'd like a quiet room.",
+   "fr": "Je voudrais une chambre calme."
+  },
+  {
+   "id": "hotel-039",
+   "en": "Does the room have a view?",
+   "fr": "La chambre a-t-elle une vue ?"
+  },
+  {
+   "id": "hotel-040",
+   "en": "Is there a safe in the room?",
+   "fr": "Y a-t-il un coffre dans la chambre ?"
+  },
+  {
+   "id": "hotel-041",
+   "en": "The key card doesn't work.",
+   "fr": "La carte de la chambre ne fonctionne pas."
+  },
+  {
+   "id": "hotel-042",
+   "en": "The TV isn't working.",
+   "fr": "La télévision ne marche pas."
+  },
+  {
+   "id": "hotel-043",
+   "en": "The light in the bathroom is broken.",
+   "fr": "La lumière de la salle de bains est cassée."
+  },
+  {
+   "id": "hotel-044",
+   "en": "The room hasn't been cleaned.",
+   "fr": "La chambre n'a pas été nettoyée."
+  },
+  {
+   "id": "hotel-045",
+   "en": "Could you send someone to fix it?",
+   "fr": "Pourriez-vous envoyer quelqu'un pour le réparer ?"
+  },
+  {
+   "id": "hotel-046",
+   "en": "Could I have another pillow?",
+   "fr": "Pourrais-je avoir un autre oreiller ?"
+  },
+  {
+   "id": "hotel-047",
+   "en": "Where is breakfast served?",
+   "fr": "Où est servi le petit-déjeuner ?"
+  },
+  {
+   "id": "hotel-048",
+   "en": "Is room service available?",
+   "fr": "Y a-t-il un service en chambre ?"
+  },
+  {
+   "id": "hotel-049",
+   "en": "Do you have a laundry service?",
+   "fr": "Avez-vous un service de blanchisserie ?"
+  },
+  {
+   "id": "hotel-050",
+   "en": "Is the pool open?",
+   "fr": "La piscine est-elle ouverte ?"
+  },
+  {
+   "id": "hotel-051",
+   "en": "How do I get to the airport from here?",
+   "fr": "Comment aller à l'aéroport d'ici ?"
+  },
+  {
+   "id": "hotel-052",
+   "en": "Is there a shuttle to the airport?",
+   "fr": "Y a-t-il une navette pour l'aéroport ?"
+  },
+  {
+   "id": "hotel-053",
+   "en": "Could you book a table for us?",
+   "fr": "Pourriez-vous nous réserver une table ?"
+  },
+  {
+   "id": "hotel-054",
+   "en": "Do you have a map of the city?",
+   "fr": "Avez-vous un plan de la ville ?"
+  },
+  {
+   "id": "hotel-055",
+   "en": "Can I pay in cash?",
+   "fr": "Puis-je payer en espèces ?"
+  },
+  {
+   "id": "hotel-056",
+   "en": "Is tax included?",
+   "fr": "Les taxes sont-elles incluses ?"
+  },
+  {
+   "id": "hotel-057",
+   "en": "Could you charge it to my room?",
+   "fr": "Pourriez-vous le mettre sur ma note ?"
+  },
+  {
+   "id": "hotel-058",
+   "en": "I'm checking out tomorrow morning.",
+   "fr": "Je pars demain matin."
+  },
+  {
+   "id": "hotel-059",
+   "en": "I left something in my room.",
+   "fr": "J'ai laissé quelque chose dans ma chambre."
+  },
+  {
+   "id": "hotel-060",
+   "en": "Thank you for your help.",
+   "fr": "Merci pour votre aide."
   }
  ]
 }

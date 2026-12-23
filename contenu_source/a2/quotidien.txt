@@ -30,3 +30,33 @@ What's the matter? | Qu'est-ce qui ne va pas ?
 I'm not sure yet. | Je ne suis pas encore sûr.
 It depends on the weather. | Ça dépend du temps qu'il fera.
 Take care! | Prenez soin de vous !
+What time do you get up? | À quelle heure vous levez-vous ?
+I usually get up at seven. | Je me lève généralement à sept heures.
+I go to work by car. | Je vais au travail en voiture.
+I have to go grocery shopping. | Je dois aller faire les courses.
+Whose turn is it to cook? | C'est à qui de faire la cuisine ?
+Can you give me a hand? | Pouvez-vous me donner un coup de main ?
+I'm going to bed early tonight. | Je vais me coucher tôt ce soir.
+Did you have a good day? | Avez-vous passé une bonne journée ?
+What did you do yesterday? | Qu'avez-vous fait hier ?
+We stayed home and watched a movie. | Nous sommes restés à la maison et avons regardé un film.
+I'm busy right now. | Je suis occupé en ce moment.
+I'll be right back. | Je reviens tout de suite.
+I forgot my keys. | J'ai oublié mes clés.
+My phone is dead. | Mon téléphone n'a plus de batterie.
+Can I borrow your charger? | Puis-je emprunter votre chargeur ?
+Where did you buy it? | Où l'avez-vous acheté ?
+Do you take credit cards? | Acceptez-vous les cartes bancaires ?
+I'd like to return this. | Je voudrais rendre cet article.
+Is this on sale? | Est-ce en promotion ?
+Where is the fitting room? | Où est la cabine d'essayage ?
+It doesn't fit. | Ce n'est pas la bonne taille.
+How was your weekend? | Comment s'est passé votre week-end ?
+We went to the beach. | Nous sommes allés à la plage.
+I have a day off tomorrow. | J'ai un jour de congé demain.
+What's the weather like? | Quel temps fait-il ?
+It's freezing outside. | Il gèle dehors.
+Do you have any plans tonight? | Avez-vous quelque chose de prévu ce soir ?
+Let me know when you're ready. | Dites-moi quand vous êtes prêt.
+I'm on my way. | Je suis en route.
+See you in a bit. | À tout à l'heure.

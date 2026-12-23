@@ -153,6 +153,156 @@
    "id": "opin-030",
    "en": "Sorry, I didn't catch that.",
    "fr": "Désolé, je n'ai pas saisi."
+  },
+  {
+   "id": "opin-031",
+   "en": "I couldn't agree more.",
+   "fr": "Je ne pourrais pas être plus d'accord."
+  },
+  {
+   "id": "opin-032",
+   "en": "I'm afraid I don't agree.",
+   "fr": "Je crains de ne pas être d'accord."
+  },
+  {
+   "id": "opin-033",
+   "en": "That's exactly what I think.",
+   "fr": "C'est exactement ce que je pense."
+  },
+  {
+   "id": "opin-034",
+   "en": "I guess you're right.",
+   "fr": "Je suppose que vous avez raison."
+  },
+  {
+   "id": "opin-035",
+   "en": "I see it differently.",
+   "fr": "Je vois les choses autrement."
+  },
+  {
+   "id": "opin-036",
+   "en": "It seems to me that it's too early.",
+   "fr": "Il me semble que c'est trop tôt."
+  },
+  {
+   "id": "opin-037",
+   "en": "From my point of view, it's a mistake.",
+   "fr": "De mon point de vue, c'est une erreur."
+  },
+  {
+   "id": "opin-038",
+   "en": "I have mixed feelings about it.",
+   "fr": "Je suis partagé à ce sujet."
+  },
+  {
+   "id": "opin-039",
+   "en": "I doubt it will work.",
+   "fr": "Je doute que cela marche."
+  },
+  {
+   "id": "opin-040",
+   "en": "There's no doubt about it.",
+   "fr": "Cela ne fait aucun doute."
+  },
+  {
+   "id": "opin-041",
+   "en": "You have a point there.",
+   "fr": "Vous marquez un point."
+  },
+  {
+   "id": "opin-042",
+   "en": "That's beside the point.",
+   "fr": "Ce n'est pas la question."
+  },
+  {
+   "id": "opin-043",
+   "en": "Let's agree to disagree.",
+   "fr": "Restons-en là, nous ne serons pas d'accord."
+  },
+  {
+   "id": "opin-044",
+   "en": "How do you feel about it?",
+   "fr": "Quel est votre sentiment là-dessus ?"
+  },
+  {
+   "id": "opin-045",
+   "en": "What makes you say that?",
+   "fr": "Qu'est-ce qui vous fait dire cela ?"
+  },
+  {
+   "id": "opin-046",
+   "en": "Could you give me an example?",
+   "fr": "Pourriez-vous me donner un exemple ?"
+  },
+  {
+   "id": "opin-047",
+   "en": "I didn't mean to offend you.",
+   "fr": "Je ne voulais pas vous offenser."
+  },
+  {
+   "id": "opin-048",
+   "en": "Don't get me wrong.",
+   "fr": "Ne vous méprenez pas."
+  },
+  {
+   "id": "opin-049",
+   "en": "To tell you the truth, I'm not interested.",
+   "fr": "À vrai dire, cela ne m'intéresse pas."
+  },
+  {
+   "id": "opin-050",
+   "en": "As I said before, it's too risky.",
+   "fr": "Comme je l'ai déjà dit, c'est trop risqué."
+  },
+  {
+   "id": "opin-051",
+   "en": "In other words, we have no choice.",
+   "fr": "Autrement dit, nous n'avons pas le choix."
+  },
+  {
+   "id": "opin-052",
+   "en": "That reminds me of something.",
+   "fr": "Cela me rappelle quelque chose."
+  },
+  {
+   "id": "opin-053",
+   "en": "By the way, have you heard the news?",
+   "fr": "Au fait, avez-vous appris la nouvelle ?"
+  },
+  {
+   "id": "opin-054",
+   "en": "Anyway, let's get back to the subject.",
+   "fr": "Bref, revenons au sujet."
+  },
+  {
+   "id": "opin-055",
+   "en": "I'm glad to hear that.",
+   "fr": "Je suis content de l'apprendre."
+  },
+  {
+   "id": "opin-056",
+   "en": "I'm sorry to hear that.",
+   "fr": "Je suis désolé de l'apprendre."
+  },
+  {
+   "id": "opin-057",
+   "en": "That's too bad.",
+   "fr": "C'est bien dommage."
+  },
+  {
+   "id": "opin-058",
+   "en": "It makes no difference to me.",
+   "fr": "Cela ne change rien pour moi."
+  },
+  {
+   "id": "opin-059",
+   "en": "I would have done the same thing.",
+   "fr": "J'aurais fait la même chose."
+  },
+  {
+   "id": "opin-060",
+   "en": "You must be joking.",
+   "fr": "Vous plaisantez, j'espère."
   }
  ]
 }

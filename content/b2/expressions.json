@@ -153,6 +153,156 @@
    "id": "expr-030",
    "en": "Long time no see!",
    "fr": "Ça fait longtemps !"
+  },
+  {
+   "id": "expr-031",
+   "en": "I'm swamped at work.",
+   "fr": "Je suis débordé au travail."
+  },
+  {
+   "id": "expr-032",
+   "en": "Let's touch base next week.",
+   "fr": "Faisons le point la semaine prochaine."
+  },
+  {
+   "id": "expr-033",
+   "en": "I'll get the hang of it.",
+   "fr": "Je vais prendre le coup de main."
+  },
+  {
+   "id": "expr-034",
+   "en": "It's up in the air.",
+   "fr": "Rien n'est encore décidé."
+  },
+  {
+   "id": "expr-035",
+   "en": "I'm on the fence.",
+   "fr": "J'hésite encore."
+  },
+  {
+   "id": "expr-036",
+   "en": "That's the last straw.",
+   "fr": "C'est la goutte d'eau qui fait déborder le vase."
+  },
+  {
+   "id": "expr-037",
+   "en": "It cost an arm and a leg.",
+   "fr": "Ça a coûté les yeux de la tête."
+  },
+  {
+   "id": "expr-038",
+   "en": "Let's get down to business.",
+   "fr": "Passons aux choses sérieuses."
+  },
+  {
+   "id": "expr-039",
+   "en": "I'm not cut out for this.",
+   "fr": "Je ne suis pas fait pour ça."
+  },
+  {
+   "id": "expr-040",
+   "en": "He let me down.",
+   "fr": "Il m'a déçu."
+  },
+  {
+   "id": "expr-041",
+   "en": "I'll make it up to you.",
+   "fr": "Je me rattraperai."
+  },
+  {
+   "id": "expr-042",
+   "en": "I couldn't help laughing.",
+   "fr": "Je n'ai pas pu m'empêcher de rire."
+  },
+  {
+   "id": "expr-043",
+   "en": "It's a piece of cake.",
+   "fr": "C'est du gâteau."
+  },
+  {
+   "id": "expr-044",
+   "en": "Give me a break.",
+   "fr": "Laissez-moi souffler."
+  },
+  {
+   "id": "expr-045",
+   "en": "I'm running out of patience.",
+   "fr": "Je commence à perdre patience."
+  },
+  {
+   "id": "expr-046",
+   "en": "We're back to square one.",
+   "fr": "Nous revoilà à la case départ."
+  },
+  {
+   "id": "expr-047",
+   "en": "Take your time.",
+   "fr": "Prenez votre temps."
+  },
+  {
+   "id": "expr-048",
+   "en": "No wonder he's tired.",
+   "fr": "Pas étonnant qu'il soit fatigué."
+  },
+  {
+   "id": "expr-049",
+   "en": "I'll sleep on it.",
+   "fr": "Je vais y réfléchir cette nuit."
+  },
+  {
+   "id": "expr-050",
+   "en": "It serves him right.",
+   "fr": "C'est bien fait pour lui."
+  },
+  {
+   "id": "expr-051",
+   "en": "You're telling me!",
+   "fr": "À qui le dites-vous !"
+  },
+  {
+   "id": "expr-052",
+   "en": "I'm all ears.",
+   "fr": "Je suis tout ouïe."
+  },
+  {
+   "id": "expr-053",
+   "en": "That's easier said than done.",
+   "fr": "C'est plus facile à dire qu'à faire."
+  },
+  {
+   "id": "expr-054",
+   "en": "I'll look it up.",
+   "fr": "Je vais chercher ça."
+  },
+  {
+   "id": "expr-055",
+   "en": "Hold on, let me think.",
+   "fr": "Attendez, laissez-moi réfléchir."
+  },
+  {
+   "id": "expr-056",
+   "en": "It's out of the question.",
+   "fr": "C'est hors de question."
+  },
+  {
+   "id": "expr-057",
+   "en": "I messed up.",
+   "fr": "J'ai fait une bêtise."
+  },
+  {
+   "id": "expr-058",
+   "en": "Let's catch up soon.",
+   "fr": "Prenons vite le temps de nous donner des nouvelles."
+  },
+  {
+   "id": "expr-059",
+   "en": "I'm just kidding.",
+   "fr": "Je plaisante."
+  },
+  {
+   "id": "expr-060",
+   "en": "Fingers crossed!",
+   "fr": "Croisons les doigts !"
   }
  ]
 }

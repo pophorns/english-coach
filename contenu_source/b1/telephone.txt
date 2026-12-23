@@ -30,3 +30,33 @@ I'll be out of the office until Monday. | Je serai absent du bureau jusqu'à lun
 Please keep me posted. | Tenez-moi au courant, s'il vous plaît.
 I'll get back to you as soon as possible. | Je reviens vers vous dès que possible.
 Thanks in advance for your help. | Merci d'avance pour votre aide.
+Hello, this is Richard speaking. | Bonjour, Richard à l'appareil.
+Is this a good time to talk? | Est-ce le bon moment pour parler ?
+I'm returning your call. | Je vous rappelle suite à votre appel.
+I tried to reach you yesterday. | J'ai essayé de vous joindre hier.
+Can you hear me now? | M'entendez-vous maintenant ?
+Could you say that again? | Pourriez-vous répéter ?
+We got cut off. | Nous avons été coupés.
+The line is busy. | La ligne est occupée.
+He's on another call. | Il est déjà en ligne.
+She's in a meeting right now. | Elle est en réunion en ce moment.
+Can I take a message? | Puis-je prendre un message ?
+I'll let him know you called. | Je lui dirai que vous avez appelé.
+What's the best number to reach you? | À quel numéro peut-on vous joindre ?
+I'll text you the address. | Je vous envoie l'adresse par SMS.
+Let's set up a call for next week. | Organisons un appel la semaine prochaine.
+I'll send you a calendar invite. | Je vous envoie une invitation pour l'agenda.
+Did you get my email? | Avez-vous reçu mon e-mail ?
+It must have gone to your spam folder. | Il a dû arriver dans vos courriers indésirables.
+I can't open the attachment. | Je n'arrive pas à ouvrir la pièce jointe.
+Could you resend it? | Pourriez-vous le renvoyer ?
+I've copied my manager on this email. | J'ai mis mon responsable en copie de cet e-mail.
+As discussed on the phone, here is the quote. | Comme convenu par téléphone, voici le devis.
+I'm writing to confirm our appointment. | Je vous écris pour confirmer notre rendez-vous.
+I'd like to reschedule our meeting. | J'aimerais déplacer notre réunion.
+Unfortunately, I won't be able to attend. | Malheureusement, je ne pourrai pas être présent.
+I apologize for the inconvenience. | Veuillez m'excuser pour la gêne occasionnée.
+Feel free to call me anytime. | N'hésitez pas à m'appeler à tout moment.
+I'd appreciate a quick answer. | J'apprécierais une réponse rapide.
+Best regards. | Cordialement.
+Talk to you soon. | À bientôt.
