@@ -4,7 +4,7 @@ import { tout, poser, lire, ecrire } from './db.js';
 import { chargerContenu } from './contenu.js';
 import { composerSeance, creerCartes, noter, debutDuJour, JOUR } from './planif.js';
 import { dire, arreter } from './voix.js';
-import { elementsAApprendre, ecarter, lireEcartes } from './parcours.js';
+import { elementsAApprendre, ecarter, lireEcartes, noterThemeChoisi } from './parcours.js';
 
 const NOTES = [
   { note: 1, texte: 'À revoir', classe: 'n1' },
@@ -62,6 +62,7 @@ export async function afficherSeance(vue, { supplement = 0, theme = null } = {})
   let cartes = await tout('cartes');
   let proposables;
   if (leTheme) {
+    await noterThemeChoisi(theme);
     const ecartes = await lireEcartes();
     cartes = cartes.filter((c) => c.theme === theme);
     proposables = leTheme.elements.filter((e) => !ecartes.has(e.id));
