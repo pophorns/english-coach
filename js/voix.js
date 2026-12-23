@@ -6,8 +6,22 @@ import { lire, ecrire, supprimer } from './db.js';
 // de l'iPhone (Cloches, Zarvox, Murmure…) ne sont jamais choisies.
 const VOIX_PREFEREES = ['Samantha', 'Ava', 'Allison', 'Susan', 'Evan', 'Nathan', 'Tom', 'Aaron', 'Nicky', 'Zoe', 'Google US English', 'Microsoft Aria', 'Microsoft Jenny', 'Microsoft Zira', 'Microsoft David'];
 
-// Voix « gadgets » de l'iPhone, écartées de la liste proposée.
-const VOIX_GADGETS = ['Albert', 'Bad News', 'Bahh', 'Bells', 'Boing', 'Bubbles', 'Cellos', 'Good News', 'Jester', 'Organ', 'Superstar', 'Trinoids', 'Whisper', 'Wobble', 'Zarvox'];
+// Voix humaines connues d'Apple (premier mot du nom), tous accents anglais.
+// On liste celles qu'on garde plutôt que celles qu'on écarte : les voix de robot et les voix
+// gadgets de l'iPhone ont des noms traduits (« Cloches », « Murmure »…) impossibles à prévoir.
+// Écartées exprès : Fred, Junior, Kathy, Ralph, Albert et les voix « Eloquence »
+// (Eddy, Flo, Grandma, Grandpa, Reed, Rocko, Sandy, Shelley), qui sonnent synthétique.
+const VOIX_HUMAINES = new Set([
+  'Samantha', 'Ava', 'Allison', 'Susan', 'Evan', 'Nathan', 'Tom', 'Aaron', 'Nicky', 'Zoe', 'Joelle', 'Noelle', 'Alex', 'Victoria',
+  'Daniel', 'Kate', 'Oliver', 'Serena', 'Arthur', 'Martha', 'Jamie', 'Stephanie', 'Fiona',
+  'Karen', 'Lee', 'Catherine', 'Gordon', 'Matilda', 'Moira', 'Tessa', 'Rishi', 'Veena', 'Isha', 'Sangeeta',
+]);
+
+// Vrai pour une voix humaine connue. Sur PC (essais), les voix Microsoft et Google sont gardées.
+export function estHumaine(nom) {
+  if (/^(Microsoft|Google) /.test(nom)) return true;
+  return VOIX_HUMAINES.has(nom.split(/[ (]/)[0]);
+}
 
 let voixChoisie = null;
 let lecteur = null;
@@ -48,12 +62,12 @@ const pret = lire('kv', 'voix')
   })
   .catch(() => {});
 
-// Voix anglaises du téléphone, américaines d'abord, sans les voix gadgets.
+// Voix anglaises humaines du téléphone, américaines d'abord.
 export function listerVoix() {
   if (!('speechSynthesis' in window)) return [];
   return speechSynthesis
     .getVoices()
-    .filter((v) => langue(v).startsWith('en') && !VOIX_GADGETS.some((g) => v.name.startsWith(g)))
+    .filter((v) => langue(v).startsWith('en') && estHumaine(v.name))
     .sort((a, b) => (langue(b) === 'en-us') - (langue(a) === 'en-us') || langue(a).localeCompare(langue(b)) || a.name.localeCompare(b.name));
 }
 
