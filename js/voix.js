@@ -39,7 +39,8 @@ function choisirVoix() {
     voixChoisie = dispo.find((v) => v.voiceURI === preference.uri) || dispo.find((v) => v.name === preference.nom) || null;
     if (voixChoisie) return;
   }
-  const toutes = dispo.filter((v) => langue(v) === 'en-us');
+  // Choix automatique parmi les voix proposées à l'écran « Voix » (humaines, meilleure qualité).
+  const toutes = listerVoix().filter((v) => langue(v) === 'en-us');
   for (const nom of VOIX_PREFEREES) {
     const v = toutes.find((x) => x.name.startsWith(nom));
     if (v) {
@@ -62,12 +63,31 @@ const pret = lire('kv', 'voix')
   })
   .catch(() => {});
 
-// Voix anglaises humaines du téléphone, américaines d'abord.
+// Qualité d'une voix d'après son nom : 2 = Premium, 1 = Améliorée, 0 = ordinaire.
+function qualite(nom) {
+  if (/premium/i.test(nom)) return 2;
+  if (/enhanced|am[ée]lior/i.test(nom)) return 1;
+  return 0;
+}
+
+// Retire les doublons : une seule voix par prénom et par accent, la meilleure qualité d'abord.
+// (L'iPhone présente souvent la même voix deux fois.) Calcul pur, testé.
+export function sansDoublons(voix) {
+  const gardees = new Map();
+  for (const v of voix) {
+    const cle = v.name.split(/[ (]/)[0].toLowerCase() + '|' + langue(v);
+    // Les voix Microsoft et Google commencent toutes par le même mot : on compare le nom entier.
+    const cleFinale = /^(Microsoft|Google) /.test(v.name) ? v.name.toLowerCase() + '|' + langue(v) : cle;
+    const deja = gardees.get(cleFinale);
+    if (!deja || qualite(v.name) > qualite(deja.name)) gardees.set(cleFinale, v);
+  }
+  return [...gardees.values()];
+}
+
+// Voix anglaises humaines du téléphone, sans doublons, américaines d'abord.
 export function listerVoix() {
   if (!('speechSynthesis' in window)) return [];
-  return speechSynthesis
-    .getVoices()
-    .filter((v) => langue(v).startsWith('en') && estHumaine(v.name))
+  return sansDoublons(speechSynthesis.getVoices().filter((v) => langue(v).startsWith('en') && estHumaine(v.name)))
     .sort((a, b) => (langue(b) === 'en-us') - (langue(a) === 'en-us') || langue(a).localeCompare(langue(b)) || a.name.localeCompare(b.name));
 }
 

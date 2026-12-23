@@ -28,11 +28,14 @@ export async function afficherVoix(vue) {
     c.append(el('p', '', 'Voix utilisée : ' + (actuelle ? actuelle.name : 'celle du téléphone par défaut') + (choisie ? '' : ' (choix automatique)')));
     if (!voix.length) c.append(el('p', 'aide', 'Aucune voix anglaise trouvée sur cet appareil.'));
 
+    // Même voix = même identifiant, ou même prénom et même accent (cas d'un doublon retiré de la liste).
+    const prenom = (x) => x.name.split(/[ (]/)[0] + '|' + x.lang.replace('_', '-').toLowerCase();
+    const estActuelle = (v) => !!actuelle && (v.voiceURI === actuelle.voiceURI || (!/^(Microsoft|Google) /.test(v.name) && prenom(v) === prenom(actuelle)));
     for (const v of voix) {
       const code = v.lang.replace('_', '-').toLowerCase();
       const ligne = el('div', 'voix-ligne');
       const texte = el('div', 'voix-nom');
-      texte.append(el('div', 'theme-titre', v.name + (actuelle && v.voiceURI === actuelle.voiceURI ? ' ✓' : '')), el('div', 'aide', 'Accent ' + (ACCENTS[code] || v.lang)));
+      texte.append(el('div', 'theme-titre', v.name + (estActuelle(v) ? ' ✓' : '')), el('div', 'aide', 'Accent ' + (ACCENTS[code] || v.lang)));
       const actions = el('div', 'actions');
       actions.append(
         bouton('Écouter', 'petit', () => essayer(v, PHRASE)),
