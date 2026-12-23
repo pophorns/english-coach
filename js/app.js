@@ -20,11 +20,14 @@ const ecrans = {
 
 async function naviguer() {
   const chemin = location.hash.replace(/^#/, '') || '/';
+  // Adresse du type #/theme/hotel : séance sur un seul thème.
+  const theme = chemin.startsWith('/theme/') ? decodeURIComponent(chemin.slice(7)) : null;
   arreter(); // coupe tout son en cours en changeant d'écran
   vue.innerHTML = '';
   window.scrollTo(0, 0);
   try {
-    await (ecrans[chemin] || afficherAccueil)(vue);
+    if (theme) await afficherSeance(vue, { theme });
+    else await (ecrans[chemin] || afficherAccueil)(vue);
   } catch (e) {
     console.error(e);
     vue.innerHTML = '';

@@ -4,7 +4,7 @@ import { tout, poser, lire, ecrire } from './db.js';
 import { chargerContenu } from './contenu.js';
 import { composerSeance, creerCartes, noter, debutDuJour, JOUR } from './planif.js';
 import { dire, arreter } from './voix.js';
-import { elementsAApprendre, ecarter } from './parcours.js';
+import { elementsAApprendre, ecarter, lireEcartes } from './parcours.js';
 
 const NOTES = [
   { note: 1, texte: 'À revoir', classe: 'n1' },
@@ -53,11 +53,22 @@ function bouton(texte, classe, action) {
 }
 
 // supplement : nombre de nouveautés en plus du quota du jour (bouton « en apprendre plus »).
-export async function afficherSeance(vue, { supplement = 0 } = {}) {
+// theme : identifiant d'un thème choisi sur l'accueil. La séance ne porte alors que sur
+// ce thème, quel que soit son niveau, et ne touche pas au quota de nouveautés du jour.
+export async function afficherSeance(vue, { supplement = 0, theme = null } = {}) {
   const contenu = await chargerContenu();
-  const cartes = await tout('cartes');
-  const dejaFaits = supplement ? 0 : await nouveauxDuJour();
-  const proposables = await elementsAApprendre(contenu);
+  const leTheme = theme ? contenu.themes.find((t) => t.id === theme) : null;
+  if (theme && !leTheme) throw new Error('Thème inconnu : ' + theme);
+  let cartes = await tout('cartes');
+  let proposables;
+  if (leTheme) {
+    const ecartes = await lireEcartes();
+    cartes = cartes.filter((c) => c.theme === theme);
+    proposables = leTheme.elements.filter((e) => !ecartes.has(e.id));
+  } else {
+    proposables = await elementsAApprendre(contenu);
+  }
+  const dejaFaits = supplement || leTheme ? 0 : await nouveauxDuJour();
   const { revues, nouveaux } = composerSeance({
     cartes,
     elements: proposables,
@@ -123,12 +134,12 @@ export async function afficherSeance(vue, { supplement = 0 } = {}) {
   // --- Découverte d'un nouvel élément ---
   function afficherDecouverte(e) {
     const c = el('section', 'carte fiche');
-    c.append(el('div', 'etiquette', `Nouveau · ${e.niveau}`), el('div', 'anglais', e.en), el('div', 'francais', e.fr), boutonsEcoute(e), blocExemple(e));
+    c.append(el('div', 'etiquette', leTheme ? `Nouveau · ${leTheme.titre} · ${e.niveau}` : `Nouveau · ${e.niveau}`), el('div', 'anglais', e.en), el('div', 'francais', e.fr), boutonsEcoute(e), blocExemple(e));
     c.append(
       bouton('Continuer', 'principal large', async () => {
         const [ecoute, prod] = creerCartes(e, Date.now());
         await poser('cartes', [ecoute, prod]);
-        await compterNouveau();
+        if (!leTheme) await compterNouveau();
         stats.decouvertes++;
         faits++;
         // La carte d'écoute revient un peu plus loin dans la même séance.
@@ -213,7 +224,8 @@ export async function afficherSeance(vue, { supplement = 0 } = {}) {
     const minutes = Math.max(1, Math.round((Date.now() - stats.debut) / 60000));
     const c = el('section', 'carte fiche');
     if (!stats.reponses && !stats.decouvertes && !stats.ecartes) {
-      c.append(el('h1', '', 'Rien à réviser pour l\'instant'), el('p', 'aide', 'Toutes vos révisions du jour sont faites. Revenez demain.'));
+      if (leTheme) c.append(el('h1', '', leTheme.titre), el('p', 'aide', 'Vous avez vu toutes les phrases de ce thème. Elles reviendront dans vos révisions.'));
+      else c.append(el('h1', '', 'Rien à réviser pour l\'instant'), el('p', 'aide', 'Toutes vos révisions du jour sont faites. Revenez demain.'));
     } else {
       const taux = stats.reponses ? Math.round((stats.reussies / stats.reponses) * 100) : 100;
       const finDemain = debutDuJour(Date.now()) + 2 * JOUR;
@@ -227,6 +239,8 @@ export async function afficherSeance(vue, { supplement = 0 } = {}) {
         el('li', '', `Demain : ${demain} carte${demain > 1 ? 's' : ''} à réviser`)
       );
       c.append(liste);
+      // Thème choisi : on peut enchaîner tout de suite sur les phrases suivantes.
+      if (leTheme && reserve.length) c.append(bouton('Continuer ce thème', 'large', () => afficherSeance(vue, { theme })));
     }
     const retour = el('a', 'bouton principal large', 'Retour à l\'accueil');
     retour.href = '#/';

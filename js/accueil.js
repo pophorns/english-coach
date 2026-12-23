@@ -68,16 +68,17 @@ export async function afficherAccueil(vue) {
   const parElement = new Map();
   for (const c of cartes) if (c.type === 'ecoute') parElement.set(c.element, c);
   const themes = el('section', 'carte');
-  themes.append(el('h2', '', 'Thèmes'));
+  themes.append(el('h2', '', 'Thèmes'), el('p', 'aide', 'Touchez un thème pour le travailler, quel que soit son niveau.'));
   for (const t of contenu.themes) {
     const horsParcours = contenu.niveaux.indexOf(t.niveau) < rangDepart;
     const vus = t.elements.filter((e) => parElement.has(e.id)).length;
     const connus = t.elements.filter((e) => ecartes.has(e.id)).length;
     const maitrises = t.elements.filter((e) => parElement.has(e.id) && estMaitrisee(parElement.get(e.id))).length;
-    const ligne = el('div', 'theme');
-    ligne.append(el('div', 'theme-titre', `${t.titre} (${t.niveau})`));
+    const ligne = el('a', 'theme');
+    ligne.href = '#/theme/' + t.id;
+    ligne.append(el('div', 'theme-titre', `${t.titre} (${t.niveau}) ›`));
     const detail = horsParcours && !vus
-      ? 'Sous votre niveau de départ : non proposé'
+      ? 'Sous votre niveau de départ : absent de la séance du jour'
       : `${vus} / ${t.elements.length} découverts · ${pluriel(maitrises, 'maîtrisé')}` + (connus ? ` · ${pluriel(connus, 'déjà connu')}` : '');
     ligne.append(el('div', 'aide', detail));
     const barre = el('div', 'barre');
